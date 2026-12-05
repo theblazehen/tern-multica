@@ -47,16 +47,17 @@ func NewStore() Store {
 	return Store{Path: DefaultPath(os.LookupEnv, home)}
 }
 
-// DefaultPath is tern-multica's own login file: $XDG_CONFIG_HOME/tern-multica/login.json when XDG_CONFIG_HOME
-// is an absolute path, else on Windows <os.UserConfigDir()>\tern-multica\login.json, else
-// ~/.config/tern-multica/login.json. It is never the multica CLI's config.
+// DefaultPath is tern-multica's own login file, on every OS: $XDG_CONFIG_HOME/tern-multica/login.json when
+// XDG_CONFIG_HOME is an absolute path; else on Windows %APPDATA%\tern-multica\login.json (what
+// os.UserConfigDir returns there); else ~/.config/tern-multica/login.json (macOS included). It is never
+// the multica CLI's config. env is the environment (os.LookupEnv; injectable so tests stay hermetic).
 func DefaultPath(env func(string) (string, bool), home string) string {
 	if v, ok := env("XDG_CONFIG_HOME"); ok && filepath.IsAbs(strings.TrimSpace(v)) {
 		return filepath.Join(strings.TrimSpace(v), "tern-multica", "login.json")
 	}
 	if runtime.GOOS == "windows" {
-		if dir, err := os.UserConfigDir(); err == nil {
-			return filepath.Join(dir, "tern-multica", "login.json")
+		if v, ok := env("APPDATA"); ok && filepath.IsAbs(strings.TrimSpace(v)) {
+			return filepath.Join(strings.TrimSpace(v), "tern-multica", "login.json")
 		}
 	}
 	if home == "" {

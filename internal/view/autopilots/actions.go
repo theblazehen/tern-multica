@@ -70,12 +70,27 @@ func (v *view) confirmOverlay(c *app.Ctx) tern.Element {
 
 // async runs a store call off the input goroutine; the dialog/form shows busy until it returns.
 func (v *view) async(c *app.Ctx, work func() error, done func(err error)) {
-	go func() {
+	v.serial(func() {
 		err := work()
 		v.mu.Lock()
 		done(err)
 		v.mu.Unlock()
 		c.Redraw()
+	})
+}
+
+// serial runs fn on its own goroutine once every write started before it has finished, so writes reach
+// the server in the order they were made: Run now right after Activate must not overtake the activation
+// (the status shown is optimistic; the server refuses to run a paused autopilot). Call with v.mu held.
+func (v *view) serial(fn func()) {
+	prev, cur := v.lastWrite, make(chan struct{})
+	v.lastWrite = cur
+	go func() {
+		defer close(cur)
+		if prev != nil {
+			<-prev
+		}
+		fn()
 	}()
 }
 
@@ -131,7 +146,7 @@ func (v *view) toggleEnabled(c *app.Ctx, a *domain.Autopilot) {
 	enable := a.Status != "active"
 	id, title := a.ID, a.Title
 	set := func() {
-		go func() {
+		v.serial(func() {
 			cx, cancel := ctx()
 			defer cancel()
 			if err := c.Store.SetAutopilotEnabled(cx, id, enable); err != nil {
@@ -139,7 +154,7 @@ func (v *view) toggleEnabled(c *app.Ctx, a *domain.Autopilot) {
 				return
 			}
 			c.Toast(fmt.Sprintf("%s %s", title, map[bool]string{true: "activated", false: "paused"}[enable]), "success")
-		}()
+		})
 	}
 	if !enable {
 		set()

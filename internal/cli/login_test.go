@@ -94,6 +94,7 @@ func isolate(t *testing.T) auth.Store {
 	t.Helper()
 	home := t.TempDir()
 	t.Setenv("HOME", home)
+	t.Setenv("USERPROFILE", home) // os.UserHomeDir on Windows
 	t.Setenv("XDG_CONFIG_HOME", filepath.Join(home, "cfg"))
 	for _, k := range []string{"MULTICA_TOKEN", "MULTICA_SERVER_URL", "MULTICA_WORKSPACE_ID", "MULTICA_WORKSPACE_SLUG", "MULTICA_PROFILE",
 		"MULTICA_REALTIME_TOKEN", "MULTICA_TASK_CONFIG_ROOT", "MULTICA_APP_URL", "FRONTEND_ORIGIN", "SSH_CONNECTION", "SSH_CLIENT", "SSH_TTY"} {

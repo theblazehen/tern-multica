@@ -25,11 +25,18 @@ func openFixture(t *testing.T) *app.Ctx {
 		t.Fatal(err)
 	}
 	t.Cleanup(s.Close)
-	for deadline := time.Now().Add(10 * time.Second); ; time.Sleep(20 * time.Millisecond) {
+	// Wait until the issues and every catalog the views derive from (the viewer, statuses, members, agents,
+	// tasks, …: QueryContext reads them all) have loaded and no fetch is in flight, several polls in a row.
+	// Asserting earlier compares lists computed before and after a catalog landed (a different "Mine").
+	quiet := 0
+	for deadline := time.Now().Add(30 * time.Second); quiet < 5; time.Sleep(20 * time.Millisecond) {
 		_, a := s.Issues()
 		_, b := s.Statuses()
-		if a.Loaded && b.Loaded {
-			break
+		s.QueryContext()
+		if a.Loaded && b.Loaded && !s.Pending() {
+			quiet++
+		} else {
+			quiet = 0
 		}
 		if time.Now().After(deadline) {
 			t.Fatal("fixture did not load")

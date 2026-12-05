@@ -31,9 +31,9 @@
 //
 //	GET  /login?cli_callback=&cli_state=  the web app's CLI login: checks the callback like the web
 //	                                      (http, loopback; RFC 1918 IPv4 with -allow-private-callback)
-//	                                      and answers 302 to <callback>?token=<fake JWT>&state=<state>,
+//	                                      and answers 302 to <callback>?token=<fake session>&state=<state>,
 //	                                      so an HTTP client following redirects stands in for a browser
-//	POST /api/tokens                      needs "Authorization: Bearer <fake JWT>"; mints a mul_ token
+//	POST /api/tokens                      needs "Authorization: Bearer <fake session>"; mints a mul_ token
 //	GET  /api/me, /api/workspaces, …      accept the minted tokens
 //
 // -workspaces N (0..3, default 1) makes GET /api/workspaces list N workspaces: the fixture's, then

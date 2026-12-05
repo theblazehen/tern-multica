@@ -179,12 +179,22 @@ func TestDefaultPath(t *testing.T) {
 	env := func(m map[string]string) func(string) (string, bool) {
 		return func(k string) (string, bool) { v, ok := m[k]; return v, ok }
 	}
-	if got := DefaultPath(env(map[string]string{"XDG_CONFIG_HOME": "/x/cfg"}), "/home/maya"); got != filepath.Join("/x/cfg", "tern-multica", "login.json") {
+	home, xdg, appdata := t.TempDir(), t.TempDir(), t.TempDir() // absolute on every OS
+	// An absolute XDG_CONFIG_HOME wins everywhere, Windows included.
+	if got := DefaultPath(env(map[string]string{"XDG_CONFIG_HOME": xdg, "APPDATA": appdata}), home); got != filepath.Join(xdg, "tern-multica", "login.json") {
 		t.Errorf("XDG: %s", got)
 	}
-	if runtime.GOOS != "windows" {
-		if got := DefaultPath(env(map[string]string{"XDG_CONFIG_HOME": "relative"}), "/home/maya"); got != "/home/maya/.config/tern-multica/login.json" {
-			t.Errorf("home: %s", got)
+	// Otherwise (unset or relative): %APPDATA% on Windows, ~/.config elsewhere (macOS too).
+	want := filepath.Join(home, ".config", "tern-multica", "login.json")
+	if runtime.GOOS == "windows" {
+		want = filepath.Join(appdata, "tern-multica", "login.json")
+	}
+	for _, m := range []map[string]string{{"APPDATA": appdata}, {"XDG_CONFIG_HOME": "relative", "APPDATA": appdata}} {
+		if got := DefaultPath(env(m), home); got != want {
+			t.Errorf("%v: %s, want %s", m, got, want)
 		}
+	}
+	if got := DefaultPath(env(nil), ""); got != "" {
+		t.Errorf("no home: %q", got)
 	}
 }

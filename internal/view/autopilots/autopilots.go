@@ -44,7 +44,8 @@ const (
 )
 
 type view struct {
-	mu sync.Mutex
+	mu        sync.Mutex
+	lastWrite chan struct{} // closed when the latest write started by serial finishes
 
 	focus focus
 	scope string

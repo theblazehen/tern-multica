@@ -1,0 +1,9 @@
+# gitleaks: the default rules, plus one allowlisted file. tools/fakeserver/login.go is a local test
+# server; an earlier version of it held a made-up browser session token shaped like a JWT, which the
+# history scan still sees. It never was a credential.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "fake credentials of the local test server (tools/fakeserver)"
+paths = ['''^tools/fakeserver/login\.go$''']

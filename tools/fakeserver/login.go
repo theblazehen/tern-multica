@@ -12,9 +12,9 @@ import (
 	"time"
 )
 
-// fakeJWT is the browser session token the fake web app hands to the CLI callback. It only opens
-// POST /api/tokens (and, like a real session, the API).
-const fakeJWT = "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmYWtlc2VydmVyIn0.ZmFrZXNpZ25hdHVyZQ"
+// fakeSession is the browser session token the fake web app hands to the CLI callback (a real server
+// sends a JWT; any opaque string works for the flow). It opens POST /api/tokens and, like a session, the API.
+const fakeSession = "fakeserver-browser-session"
 
 // accepts reports whether a bearer token may use the API: the -token value (any non-empty token when it is
 // unset), a token minted by POST /api/tokens, or the session token.
@@ -25,7 +25,7 @@ func (s *server) accepts(tok string) bool {
 	s.mu.Lock()
 	minted := s.minted[tok]
 	s.mu.Unlock()
-	return s.token == "" || tok == s.token || minted || tok == fakeJWT
+	return s.token == "" || tok == s.token || minted || tok == fakeSession
 }
 
 // login is the web app's /login?cli_callback=…&cli_state=… for the CLI: a signed-in browser is sent back to
@@ -42,7 +42,7 @@ func (s *server) login(w http.ResponseWriter, r *http.Request) {
 		sep = "&"
 	}
 	log.Printf("login: redirecting the browser to the CLI callback")
-	http.Redirect(w, r, cb+sep+"token="+url.QueryEscape(fakeJWT)+"&state="+url.QueryEscape(state), http.StatusFound)
+	http.Redirect(w, r, cb+sep+"token="+url.QueryEscape(fakeSession)+"&state="+url.QueryEscape(state), http.StatusFound)
 }
 
 // validCallback mirrors packages/views/auth/cli-callback.ts validateCliCallback.
@@ -77,13 +77,13 @@ func rfc1918(host string) bool {
 	return o[0] == 10 || (o[0] == 172 && o[1] >= 16 && o[1] <= 31) || (o[0] == 192 && o[1] == 168)
 }
 
-// tokens is POST /api/tokens: only a browser session (the fake JWT) may mint a personal access token.
+// tokens is POST /api/tokens: only a browser session (the fake session token) may mint a personal access token.
 func (s *server) tokens(w http.ResponseWriter, r *http.Request, bearer string) int {
 	if r.Method != http.MethodPost {
 		writeJSON(w, http.StatusMethodNotAllowed, map[string]string{"error": "method not allowed"})
 		return http.StatusMethodNotAllowed
 	}
-	if bearer != fakeJWT {
+	if bearer != fakeSession {
 		writeJSON(w, http.StatusUnauthorized, map[string]string{"error": "invalid token"})
 		return http.StatusUnauthorized
 	}
