@@ -73,19 +73,7 @@ func Run(ctx context.Context, st *store.Store, opts Options) error {
 	if err != nil {
 		return err
 	}
-
-	regMu.Lock()
-	names := make([]string, 0, len(styles))
-	for n := range styles {
-		names = append(names, n)
-	}
-	sort.Strings(names) // deterministic cascade order
-	sheets := make([][2]string, 0, len(names))
-	for _, n := range names {
-		sheets = append(sheets, [2]string{n, styles[n]})
-	}
-	regMu.Unlock()
-	for _, sh := range sheets {
+	for _, sh := range Stylesheets() {
 		if err := sf.Stylesheet(sh[0], sh[1]); err != nil {
 			fmt.Fprintln(os.Stderr, "style", sh[0]+":", err)
 		}
@@ -300,4 +288,21 @@ func windowKey(o Options) string {
 		return "default"
 	}
 	return key
+}
+
+// Stylesheets are the registered sheets (RegisterStyle) as (name, css) pairs in install order (sorted by
+// name, a deterministic cascade). Run installs them; so does the sign-in page, which runs before it.
+func Stylesheets() [][2]string {
+	regMu.Lock()
+	defer regMu.Unlock()
+	names := make([]string, 0, len(styles))
+	for n := range styles {
+		names = append(names, n)
+	}
+	sort.Strings(names)
+	sheets := make([][2]string, 0, len(names))
+	for _, n := range names {
+		sheets = append(sheets, [2]string{n, styles[n]})
+	}
+	return sheets
 }

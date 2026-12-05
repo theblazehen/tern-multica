@@ -19,11 +19,25 @@
 //	slow=<d>  delay every response by d
 //	flaky=<p> fail a fraction p (0..1) of requests with 503
 //
-// Other switches: -token (the only accepted bearer token; "" accepts any), -ws ok|reject|none|drop=<d>
-// (drop closes every socket d after auth; reconnects are accepted), -empty (zero issues and
-// projects), -weird (retitle a few issues: very long, emoji, RTL, CJK, combining marks),
-// schedule step "<after>=delete:<NW-N>" deletes an issue (and emits issue:deleted).
-// Requests whose X-Workspace-ID/Slug do not match the fixture get 404 {"error":"workspace not found"}.
+// Other switches: -token (the only accepted bearer token besides the personal tokens minted by the
+// sign-in below; "" accepts any), -ws ok|reject|none|drop=<d> (drop closes every socket d after auth;
+// reconnects are accepted), -empty (zero issues and projects), -weird (retitle a few issues: very long,
+// emoji, RTL, CJK, combining marks), schedule step "<after>=delete:<NW-N>" deletes an issue (and emits
+// issue:deleted). Requests whose X-Workspace-ID/Slug do not match the fixture get 404
+// {"error":"workspace not found"}.
+//
+// Browser sign-in (`tern-multica login --server-url URL --app-url URL`), the same origin serving the web
+// app and the API:
+//
+//	GET  /login?cli_callback=&cli_state=  the web app's CLI login: checks the callback like the web
+//	                                      (http, loopback; RFC 1918 IPv4 with -allow-private-callback)
+//	                                      and answers 302 to <callback>?token=<fake JWT>&state=<state>,
+//	                                      so an HTTP client following redirects stands in for a browser
+//	POST /api/tokens                      needs "Authorization: Bearer <fake JWT>"; mints a mul_ token
+//	GET  /api/me, /api/workspaces, …      accept the minted tokens
+//
+// -workspaces N (0..3, default 1) makes GET /api/workspaces list N workspaces: the fixture's, then
+// made-up ones (only the fixture's has data).
 package main
 
 import (
@@ -57,10 +71,14 @@ type server struct {
 	token  string
 	wsMode string
 
+	workspaces   int  // how many workspaces GET /api/workspaces lists
+	allowPrivate bool // accept RFC 1918 IPv4 callbacks (ALLOW_PRIVATE_CLI_CALLBACK)
+
 	mu      sync.Mutex
 	mode    string
 	clients map[chan api.Event]struct{}
 	n       int
+	minted  map[string]bool // personal access tokens issued by POST /api/tokens
 }
 
 func main() {
@@ -68,10 +86,12 @@ func main() {
 	addr := flag.String("addr", "127.0.0.1:8787", "listen address")
 	failMode := flag.String("fail", "ok", "failure mode at start (see package doc)")
 	schedule := flag.String("schedule", "", "comma-separated <duration>=<mode|delete:NW-N> steps, relative to start")
-	token := flag.String("token", "", "the only accepted bearer token (empty: any non-empty token)")
+	token := flag.String("token", "", "the only accepted bearer token besides minted ones (empty: any non-empty token)")
 	wsMode := flag.String("ws", "ok", "websocket: ok, reject, none, drop=<duration>")
 	empty := flag.Bool("empty", false, "serve an empty workspace (no issues, no projects)")
 	weird := flag.Bool("weird", false, "retitle a few issues with long/emoji/RTL/CJK/combining titles")
+	workspaces := flag.Int("workspaces", 1, "how many workspaces GET /api/workspaces lists (0..3; only the fixture's has data)")
+	allowPrivate := flag.Bool("allow-private-callback", false, "accept RFC 1918 IPv4 sign-in callbacks, like a server with ALLOW_PRIVATE_CLI_CALLBACK=true")
 	flag.Parse()
 
 	src, err := *dir, error(nil)
@@ -84,24 +104,35 @@ func main() {
 	if err != nil {
 		log.Fatal(err)
 	}
-	s := &server{rp: rp, wsID: rp.Meta().WorkspaceID, token: *token, wsMode: *wsMode,
-		mode: *failMode, clients: map[chan api.Event]struct{}{}}
-	if b, err := s.replay(http.MethodGet, "/api/workspaces/"+s.wsID, nil); err == nil {
-		var w struct{ Slug string }
-		_ = json.Unmarshal(b, &w)
-		s.wsSlug = w.Slug
-	}
+	s := newServer(rp, *token, *wsMode, *failMode)
+	s.workspaces, s.allowPrivate = max(0, min(*workspaces, 3)), *allowPrivate
 	if *weird {
 		s.retitle()
 	}
 	go s.fanout()
 	s.runSchedule(*schedule)
 
+	log.Printf("fakeserver: %s on http://%s (workspace %s, mode %s, ws %s, %d workspace(s) listed)", *dir, *addr, s.wsID, s.mode, s.wsMode, s.workspaces)
+	log.Fatal(http.ListenAndServe(*addr, s.mux()))
+}
+
+func newServer(rp *fixture.Replay, token, wsMode, mode string) *server {
+	s := &server{rp: rp, wsID: rp.Meta().WorkspaceID, token: token, wsMode: wsMode, mode: mode, workspaces: 1,
+		clients: map[chan api.Event]struct{}{}, minted: map[string]bool{}}
+	if b, err := s.replay(http.MethodGet, "/api/workspaces/"+s.wsID, nil); err == nil {
+		var w struct{ Slug string }
+		_ = json.Unmarshal(b, &w)
+		s.wsSlug = w.Slug
+	}
+	return s
+}
+
+func (s *server) mux() http.Handler {
 	mux := http.NewServeMux()
 	mux.HandleFunc("/ws", s.ws)
+	mux.HandleFunc("/login", s.login)
 	mux.HandleFunc("/", s.api)
-	log.Printf("fakeserver: %s on http://%s (workspace %s, mode %s, ws %s)", *dir, *addr, s.wsID, s.mode, s.wsMode)
-	log.Fatal(http.ListenAndServe(*addr, mux))
+	return mux
 }
 
 // emptyCopy writes a copy of the fixture without issues, projects, inbox, chat, autopilots, views and
@@ -251,7 +282,10 @@ func (s *server) handle(w http.ResponseWriter, r *http.Request, mode string) int
 		return http.StatusNotFound
 	}
 	tok, _ := strings.CutPrefix(r.Header.Get("Authorization"), "Bearer ")
-	if tok == "" || (s.token != "" && tok != s.token) {
+	if r.URL.Path == "/api/tokens" || r.URL.Path == "/api/tokens/" {
+		return s.tokens(w, r, tok)
+	}
+	if !s.accepts(tok) {
 		writeJSON(w, http.StatusUnauthorized, map[string]string{"error": "invalid token"})
 		return http.StatusUnauthorized
 	}
@@ -287,6 +321,9 @@ func (s *server) handle(w http.ResponseWriter, r *http.Request, mode string) int
 			writeJSON(w, http.StatusServiceUnavailable, map[string]string{"error": "flaky (fakeserver)"})
 			return http.StatusServiceUnavailable
 		}
+	}
+	if r.Method == http.MethodGet && (r.URL.Path == "/api/workspaces" || r.URL.Path == "/api/workspaces/") && s.workspaces != 1 {
+		return s.listWorkspaces(w)
 	}
 	if id, slug := r.Header.Get("X-Workspace-ID"), r.Header.Get("X-Workspace-Slug"); (id != "" && id != s.wsID) || (id == "" && slug != "" && slug != s.wsSlug) {
 		if !strings.HasPrefix(r.URL.Path, "/api/me") && r.URL.Path != "/api/workspaces" {
@@ -345,7 +382,7 @@ func (s *server) ws(w http.ResponseWriter, r *http.Request) {
 		Payload struct{ Token string } `json:"payload"`
 	}
 	_ = json.Unmarshal(data, &auth)
-	if name == "reject" || api.TokenKind(auth.Payload.Token) == "mat" || (s.token != "" && auth.Payload.Token != s.token) {
+	if name == "reject" || api.TokenKind(auth.Payload.Token) == "mat" || !s.accepts(auth.Payload.Token) {
 		_ = conn.Write(ctx, websocket.MessageText, []byte(`{"error":"invalid token"}`))
 		log.Printf("ws: rejected")
 		return

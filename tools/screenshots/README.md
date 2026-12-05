@@ -3,6 +3,8 @@
 The images in the project README and [`docs/images/`](../../docs/images) are shot by these scripts from the
 synthetic demo workspace in [`fixtures/demo`](../../fixtures/demo) (Northwind, ticket NW-42 pinned). Nothing
 talks to a Multica server, and the coding agent beside the app is a stand-in that draws a made-up transcript.
+The sign-in scenes run the app signed out against [`tools/fakeserver`](../fakeserver), which serves the same
+fixture and plays the web app's sign-in, with a stand-in browser.
 
 | File | What it does |
 | --- | --- |
@@ -11,6 +13,7 @@ talks to a Multica server, and the coding agent beside the app is a stand-in tha
 | [`scenes.py`](scenes.py) | The README scenes, one function each. |
 | [`publish.py`](publish.py) | Resizes the PNGs, compresses them to WebP in `docs/images/` and assembles the animated tour. |
 | [`mock_agent.py`](mock_agent.py) | The fake coding agent pane (a fixed chat transcript and a composer, drawn through TSP). |
+| [`signin_pane.py`](signin_pane.py) | The sign-in scenes' pane command: starts `bin/fakeserver`, runs tern-multica with a throwaway config directory (signed out) and sets `$BROWSER` to a stand-in that loads the sign-in link after a delay. |
 
 ## Requirements
 
@@ -28,7 +31,7 @@ talks to a Multica server, and the coding agent beside the app is a stand-in tha
 From the repository root:
 
 ```sh
-go build -o bin/ ./cmd/tern-multica
+go build -o bin/ ./cmd/tern-multica ./tools/fakeserver
 python3 tools/screenshots/scenes.py              # every scene, light and dark, into out/screenshots/
 python3 tools/screenshots/scenes.py board inbox  # just these
 python3 tools/screenshots/publish.py             # out/screenshots/*.png -> docs/images/*.webp

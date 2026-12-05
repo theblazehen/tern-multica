@@ -27,10 +27,25 @@ Multica has three kinds of bearer token, and tern-multica works with each, withi
 | Token | What it is | What works |
 | --- | --- | --- |
 | `mul_…` | personal access token (Settings → API tokens) | everything your role allows, including inbox, chat, your saved views and pins, and realtime |
-| `mat_…` | agent task token, injected by the Multica daemon as `MULTICA_TOKEN` into an agent's run | issues, board, projects, autopilots and the rest, acting as that agent. The server refuses the inbox and chat (they belong to a person), and human-only routes return 403. Saved views and pins work only while the triggering person's run is live, so they usually look empty. `/ws` rejects it: the app polls instead, unless `--realtime-token mul_…` (or a `mul_` token in the multica CLI config for the same workspace) is available for the socket |
-| JWT | a browser session token | as `mul_` |
+| `mat_…` | agent task token, injected by the Multica daemon as `MULTICA_TOKEN` into an agent's run | issues, board, projects, autopilots and the rest, acting as that agent. The server refuses the inbox and chat (they belong to a person), and human-only routes return 403. Saved views and pins work only while the triggering person's run is live, so they usually look empty. `/ws` rejects it: the app polls instead, unless `--realtime-token mul_…` (or a `mul_` token for the same workspace in the saved sign-in or the multica CLI config) is available for the socket |
+| JWT | a browser session token | as `mul_`. The browser sign-in holds one only long enough to mint a `mul_` token, and never stores it |
 
 The app never prints a token: `api.Config.String()` and `tern-multica doctor` show only the kind.
+
+### Browser sign-in
+
+`tern-multica login` and the in-pane **Sign in with browser** use the server's existing CLI login, exactly
+as `multica login` does (`internal/auth`); nothing new is needed on the server:
+
+| Step | Endpoint | Notes |
+| --- | --- | --- |
+| open in the browser | web app `GET <app>/login?cli_callback=http://localhost:<port>/callback&cli_state=<state>` | the web app accepts only an `http` loopback callback, or an RFC 1918 IPv4 one when the server sets `ALLOW_PRIVATE_CLI_CALLBACK=true`; after sign-in it sends the browser to `<callback>?token=<JWT>&state=<state>` |
+| receive | `GET /callback` on a one-shot `tcp4` listener on `127.0.0.1:0` (`0.0.0.0` with `--callback-host`) | the 16-byte random `state` must match; 5-minute timeout |
+| mint | `POST /api/tokens` with `Authorization: Bearer <JWT>`, `{"name": "tern-multica (<hostname>)", "expires_in_days": 90}` | → 201 `{…, "token": "mul_…"}`; humans only (machine credentials get 403) |
+| verify | `GET /api/me` with the new token | the JWT is then dropped |
+| workspace | `GET /api/workspaces` | an array of workspaces the user belongs to |
+
+`login --token` checks a pasted `mul_` token with `GET /api/me` before saving it.
 
 ## Errors and retries
 
@@ -251,7 +266,8 @@ Not implemented, mostly because a terminal surface cannot do them well or they a
 - file uploads (comments, chat) and attachment previews; attachments are listed with their download links
 - emoji reactions are shown but cannot be added or removed
 - issue wakeups, environments, plugin panels and connected apps
-- copying to the clipboard (Tern exposes no clipboard; copy actions show the text to select instead)
+- copying to the clipboard, except where Tern copies a field itself (the sign-in link); elsewhere copy
+  actions show the text to select instead
 - stopping, cancelling or rerunning agent runs (by design)
 - workspace settings, member and agent management
 - browser-only flows: OAuth installs, cookie-based auth

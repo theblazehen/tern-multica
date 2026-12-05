@@ -34,9 +34,10 @@ mise run build
 tern split @focused right --cwd "$PWD" -- ./bin/tern-multica --source fixture:fixtures/demo
 ```
 
-Against a real server, sign in as described in `tern-multica --help` (for example
-`MULTICA_TOKEN=mul_xxxxxxxx MULTICA_WORKSPACE_SLUG=northwind ./bin/tern-multica`), and use
-`mise run doctor` when something does not connect.
+Against a real server, sign in with `./bin/tern-multica login` (or as described in
+`tern-multica --help`, e.g. `MULTICA_TOKEN=mul_xxxxxxxx MULTICA_WORKSPACE_SLUG=northwind`), and use
+`mise run doctor` when something does not connect. To work on the sign-in itself without an account,
+point `login` and the app at `tools/fakeserver` ([Testing](docs/testing.md#running-the-real-binary-against-a-fake-server)).
 
 ## Tasks
 

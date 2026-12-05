@@ -6,6 +6,7 @@ import (
 	"fmt"
 	"net"
 	"net/url"
+	"strings"
 	"testing"
 
 	"github.com/theblazehen/tern-multica/internal/api"
@@ -42,5 +43,8 @@ func TestExplain(t *testing.T) {
 	}
 	if p := Explain(dns); p.Fix != "Can’t connect: the name does not resolve. Check MULTICA_SERVER_URL (or --server-url) and your network. Retrying automatically." {
 		t.Errorf("dns fix %q", p.Fix)
+	}
+	if p := Explain(apiErr(401, "invalid token")); !strings.Contains(p.Fix, "tern-multica login") {
+		t.Errorf("401 fix: %q", p.Fix)
 	}
 }

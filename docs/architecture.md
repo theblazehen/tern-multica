@@ -5,6 +5,7 @@ and how to add a view or a shell.
 
 - [Package map](#package-map)
 - [Data flow](#data-flow)
+- [Signing in](#signing-in)
 - [The store](#the-store)
 - [Writes](#writes)
 - [Realtime and polling](#realtime-and-polling)
@@ -21,8 +22,10 @@ and how to add a view or a shell.
 ```text
 cmd/tern-multica            main: cli.Main() with every view and shell registered (internal/all)
 cmd/tern-multica/record     records a read-only fixture of a live workspace; also a /ws probe
-internal/cli                flags, `doctor` / `version` subcommands, opens the store, runs the app
-internal/doctor             --help text, the sign-in page, `tern-multica doctor`
+internal/cli                flags, `login` / `logout` / `doctor` / `version` subcommands, the sign-in loop, opens the store, runs the app
+internal/auth               browser sign-in (the multica CLI's flow), the saved login file, token and workspace rules; no UI
+internal/signin             the interactive in-pane sign-in page (a Tern surface of its own, before the app's)
+internal/doctor             --help text, the plain-text sign-in steps, `tern-multica doctor`
 internal/api                REST client, config discovery, errors and retries, the /ws realtime client, event types
 internal/domain             Multica API types (JSON tags match the server; unknown fields are ignored)
 internal/store              cached resources, change notifications, optimistic writes, realtime/polling, local pins
@@ -52,15 +55,47 @@ Multica /ws  ──► api.Realtime ──► store.Apply (write or invalidate) 
 key / pointer ──► shell.Key ──► view.Key ──► store mutation (optimistic) ──► api.Client ──► Multica
 ```
 
-- **`internal/api`** knows HTTP and nothing about the UI. `api.DiscoverConfig` resolves flags, environment
-  and the multica CLI config ([Usage](usage.md#signing-in)). `Client` sets the bearer token and workspace
-  headers, decodes errors into `*api.Error`, and retries idempotent requests on 429/503. `Realtime`
-  maintains the websocket.
+- **`internal/api`** knows HTTP and nothing about the UI. `api.DiscoverConfig` resolves flags, environment,
+  the saved sign-in and the multica CLI config ([Usage](usage.md#signing-in)). `Client` sets the bearer
+  token and workspace headers, decodes errors into `*api.Error`, and retries idempotent requests on
+  429/503. `Realtime` maintains the websocket.
 - **`internal/store`** is the only thing views read from. It has no UI imports.
 - **Views** read snapshots from the store during `Render`, never block on the network, and draw their own
   loading, empty and error states. They call store mutations from key and pointer handlers.
 - **Shells** lay views out and route keys; the **event loop** in `internal/app` re-renders when the store
   changes.
+
+## Signing in
+
+```text
+cli.Main ─► preflight: api.DiscoverConfig + GET /api/me ─ ok ─► store.Open ─► app.Run
+                │ ErrNoToken, ErrNoWorkspace, 401 (typed, errors.Is)
+                ▼
+   in Tern: signin.Run (its own surface) ─► auth.Flow / paste a token ─► workspace ─► auth.Store.Save
+                │                                     result applied as flags for this process ─► loop
+   outside Tern or --plain: doctor.SignInText, exit 2
+```
+
+- **`internal/auth`** has no Tern or UI imports, and `internal/api` imports it (not the other way round).
+  `auth.Start` binds the one-shot callback listener (`ResolveCallbackBinding`, the multica CLI's rules), and
+  builds `<app>/login?cli_callback=…&cli_state=…`; `Flow.Wait` takes the browser's JWT from the callback,
+  mints a 90-day `mul_` token (`POST /api/tokens`), verifies it (`GET /api/me`) and drops the JWT. The
+  browser opener and the `http.Client` are injectable. `auth.Store` is the login file
+  (`$XDG_CONFIG_HOME/tern-multica/login.json`, `0600` in a `0700` directory, written to a temporary file
+  and renamed). `ChooseWorkspace` holds the one / several / none rule.
+- **Discovery** fills each setting from flag, environment, the saved login, the multica CLI config, then the
+  defaults. The saved login is skipped entirely when a flag or the environment names another server, so a
+  token never reaches a server that did not issue it; the same check guards borrowing its token for the
+  websocket. `Config.Saved` tells `doctor` what happened.
+- **`internal/signin`** is a small state machine (choose → app URL when unknown → waiting → workspace →
+  done; or paste a token) drawn on its own screen surface with the app's stylesheets. Background work
+  (the flow, token checks, workspace lists) updates the model under a mutex and asks for a redraw; a
+  1 s ticker drives the countdown. On success it saves the login and returns a `Result`, which `cli`
+  applies as flags, so the same process continues into `store.Open` and `app.Run`, which opens the app's
+  surface in the same pane.
+- **`tern-multica login`** (`internal/cli/login.go`) runs the same flow from a shell: it prints the link
+  and the SSH or LAN notes, prompts for the web app URL and the workspace on stdin, and never prints a
+  token.
 
 ## The store
 

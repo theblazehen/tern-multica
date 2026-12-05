@@ -97,7 +97,7 @@ run = "go run ./tools/gendemo"
 [tasks.screenshots]
 description = "Shoot the README screenshots from the demo fixture into docs/images (needs Tern, uv, ImageMagick 7; TERN_BIN if tern is not on PATH)"
 depends = ["build"]
-run = "python3 tools/screenshots/scenes.py && python3 tools/screenshots/publish.py"
+run = "go build -o bin/ ./tools/fakeserver && python3 tools/screenshots/scenes.py && python3 tools/screenshots/publish.py"
 
 [tasks.doctor]
 description = "Check the Multica server, token, workspace and Tern connection"

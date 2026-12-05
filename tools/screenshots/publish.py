@@ -37,6 +37,9 @@ IMAGES = [
     ("companion/companion", "companion", 960),
     ("compact/compact", "compact", 960),
     ("strip/strip", "strip", 960),
+    ("signin/signin", "signin", 960),
+    ("signin-flow/signin-waiting", "signin-waiting", 960),
+    ("signin-flow/signin-workspace", "signin-workspace", 960),
 ]
 TOUR = ("tour", "tour", 1280, 220)  # scenario, published name, width, frame delay in 1/100 s
 

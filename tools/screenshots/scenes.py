@@ -161,6 +161,37 @@ def strip():
     return sc.shot("strip")
 
 
+# -- sign-in: signed out, against tools/fakeserver (signin_pane.py) ---------------------------------
+SIGNIN = (865, 860)
+
+
+@scene
+def signin():
+    """The sign-in page a signed-out pane opens on, companion width."""
+    sc = GoScenario("signin", size=SIGNIN)
+    sc.signin()
+    return sc.shot("signin")
+
+
+@scene
+def signin_compact():
+    """The same page in a ~430 px column beside the coding agent."""
+    sc = GoScenario("signin-compact", size=SIGNIN)
+    sc.beside_agent(signin=True)
+    return sc.shot("signin-compact")
+
+
+@scene
+def signin_flow():
+    """Sign in with browser: the waiting page with the link, the workspace choice (three workspaces), then the
+    app in the same pane. The stand-in browser comes back 4 s after the link opens."""
+    sc = GoScenario("signin-flow", size=SIGNIN)
+    sc.signin("--workspaces", "3", "--browser-delay", "4")
+    sc.key("Enter", settle_ms=1200).shot("signin-waiting")
+    sc.sync(4500).shot("signin-workspace")
+    return sc.key("Enter").sync(2500).shot("signin-done")
+
+
 # -- the animated tour: pin a ticket, navigate, peek on the board, open the detail ----------------
 @scene
 def tour():

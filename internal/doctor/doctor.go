@@ -1,6 +1,7 @@
-// Package doctor holds what a stranger meets before the app works: the --help text, the full-screen
-// "how to sign in" page shown when no credentials are found, and `tern-multica doctor`, which checks
-// the server, the token kind (never the token), the workspace, realtime and Tern's TSP.
+// Package doctor holds what a stranger meets on the command line: the --help text, the plain-text "how to
+// sign in" page printed when no credentials are found outside Tern (inside Tern, internal/signin shows the
+// interactive sign-in page), and `tern-multica doctor`, which checks the sign-in (never printing the token),
+// the server, the workspace, realtime and Tern's TSP.
 package doctor
 
 import (
@@ -14,9 +15,9 @@ import (
 	"time"
 
 	"github.com/stencil-hq/tern-sdk/go/tern"
-	"github.com/stencil-hq/tern-sdk/go/tern/ui"
 
 	"github.com/theblazehen/tern-multica/internal/api"
+	"github.com/theblazehen/tern-multica/internal/auth"
 	"github.com/theblazehen/tern-multica/internal/kit"
 )
 
@@ -30,16 +31,25 @@ next to your coding agent. Talks to the Multica HTTP API only; never touches you
 
 Usage:
   tern-multica [flags]          run inside a Tern pane (e.g. tern split @focused right -- tern-multica)
-  tern-multica doctor [flags]   check server, token kind, workspace, realtime and Tern (prints, exits)
+  tern-multica login [flags]    sign in with your browser and choose a workspace (--help for its flags)
+  tern-multica logout           remove the saved sign-in from this machine
+  tern-multica doctor [flags]   check sign-in, server, workspace, realtime and Tern (prints, exits)
   tern-multica version          print the version and exit (also --version)
   tern-multica --plain          print one plain-text page and exit (also what happens outside Tern)
 
-Sign in (first match wins per setting):
+Sign in:
+  tern-multica login            opens Multica in your browser, saves a personal access token (90 days)
+                                and your workspace in `+savedPath()+`.
+                                No browser here (SSH)? It prints a link to open anywhere (--no-browser).
+                                Started without a sign-in, the app shows the same "Sign in with browser"
+                                page in its pane and continues into your workspace.
+  Other ways (first match wins per setting):
   1. flags        --token mul_…  --server-url URL  --workspace-id UUID | --workspace-slug SLUG
   2. environment  MULTICA_TOKEN, MULTICA_SERVER_URL, MULTICA_WORKSPACE_ID | MULTICA_WORKSPACE_SLUG
-  3. multica CLI  ~/.multica/config.json (after `+"`multica login`"+`; --profile NAME or MULTICA_PROFILE
+  3. tern-multica login's saved sign-in (used only for the server it was saved for)
+  4. multica CLI  ~/.multica/config.json (after `+"`multica login`"+`; --profile NAME or MULTICA_PROFILE
                   picks ~/.multica/profiles/NAME/config.json)
-  Server defaults to `+api.DefaultServerURL+`. Create a personal access token (mul_…) in Multica:
+  Server defaults to `+api.DefaultServerURL+`. A personal access token (mul_…) comes from Multica:
   Settings → API tokens. An agent task token (mat_…) works for issues, but the server keeps the
   inbox and chat for people (and an agent has no saved views or pins of its own); realtime then
   falls back to polling.
@@ -61,78 +71,30 @@ Trouble? Run `+"`tern-multica doctor`"+`. Docs: https://github.com/theblazehen/t
 `)
 }
 
-// SignInText is the plain-text explanation for a startup configuration error.
+// savedPath is where `tern-multica login` saves, for the help text (~ for the home directory).
+func savedPath() string {
+	p := auth.NewStore().Path
+	if home, err := os.UserHomeDir(); err == nil && home != "" && strings.HasPrefix(p, home+string(os.PathSeparator)) {
+		p = "~" + p[len(home):]
+	}
+	return p
+}
+
+// SignInText is the plain-text explanation for a startup configuration error (outside Tern, or --plain).
 func SignInText(err error) string {
 	var b strings.Builder
 	fmt.Fprintf(&b, "tern-multica can't start: %v\n\n", err)
-	b.WriteString("Sign in with a Multica personal access token:\n")
-	b.WriteString("  1. In Multica, open Settings → API tokens and create a token (it starts with mul_).\n")
-	b.WriteString("  2. Tell tern-multica, any one of:\n")
-	b.WriteString("       export MULTICA_TOKEN=mul_…  MULTICA_WORKSPACE_ID=<uuid>  (MULTICA_SERVER_URL for self-hosted)\n")
-	b.WriteString("       tern-multica --token mul_… --workspace-id <uuid> [--server-url https://…]\n")
-	b.WriteString("       multica login   (the multica CLI's ~/.multica/config.json is read as a fallback)\n")
-	b.WriteString("  3. Start it again. `tern-multica doctor` checks the setup; `tern-multica --help` lists every flag.\n")
-	b.WriteString("  To look around without an account: tern-multica --source fixture:fixtures/demo (from the source tree).\n")
+	b.WriteString("Sign in with your browser:\n")
+	b.WriteString("  tern-multica login\n")
+	b.WriteString("then start tern-multica again. No browser here (SSH, a container)? It prints a link to open on any\n")
+	b.WriteString("computer (`tern-multica login --no-browser` only prints it).\n\n")
+	b.WriteString("Other ways to sign in:\n")
+	b.WriteString("  tern-multica login --token   paste a personal access token (mul_…, from Settings → API tokens)\n")
+	b.WriteString("  export MULTICA_TOKEN=mul_…  MULTICA_WORKSPACE_SLUG=<slug>  (+ MULTICA_SERVER_URL when self-hosted)\n")
+	b.WriteString("  multica login                the multica CLI's ~/.multica/config.json is read as a fallback\n\n")
+	b.WriteString("`tern-multica doctor` checks the setup; `tern-multica --help` lists every flag.\n")
+	b.WriteString("To look around without an account: tern-multica --source fixture:fixtures/demo (from the source tree).\n")
 	return b.String()
-}
-
-// signInView is the same page for Tern: a card with the steps as code chips.
-func signInView(err error) tern.View {
-	code := func(s string) ui.Span { return ui.Span{T: s, S: "code"} }
-	plain := func(s string) ui.Span { return ui.Span{T: s} }
-	line := func(key string, spans ...ui.Span) tern.Element {
-		return ui.Text{Common: ui.Common{Key: key}, Wrap: ui.WrapWord, Spans: spans}
-	}
-	steps := ui.Col{Common: ui.Common{Key: "steps"}, Gap: ui.GapSM, Children: []tern.Element{
-		line("s1", ui.Span{T: "1  ", S: "strong"}, plain("In Multica, open "), ui.Span{T: "Settings → API tokens", S: "strong"}, plain(" and create a personal access token (it starts with "), code("mul_"), plain(").")),
-		line("s2", ui.Span{T: "2  ", S: "strong"}, plain("Give it to tern-multica, any one of:")),
-		line("w1", plain("     "), code("export MULTICA_TOKEN=mul_… MULTICA_WORKSPACE_ID=<uuid>"), ui.Span{T: "  (+ MULTICA_SERVER_URL when self-hosted)", S: "muted"}),
-		line("w2", plain("     "), code("tern-multica --token mul_… --workspace-id <uuid>")),
-		line("w3", plain("     "), code("multica login"), ui.Span{T: "  the multica CLI's ~/.multica/config.json is read as a fallback (--profile NAME)", S: "muted"}),
-		line("s3", ui.Span{T: "3  ", S: "strong"}, plain("Start this pane again. "), code("tern-multica doctor"), plain(" checks the setup.")),
-	}}
-	card := ui.Card{Common: ui.Common{Key: "signin", Tone: ui.ToneWarning, Max: &ui.Bounds{W: ui.Ch(96)}},
-		Head: ui.Spans(ui.Span{T: "Sign in to Multica", S: "title strong"}),
-		Children: []tern.Element{
-			line("why", plain("tern-multica shows your Multica workspace next to your agent. It needs a token and a workspace to talk to the Multica API.")),
-			steps,
-			line("err", ui.Span{T: "Why it stopped: " + err.Error(), S: "muted"}),
-			line("try", ui.Span{T: "No account at hand? From the source tree: ", S: "muted"}, code("tern-multica --source fixture:fixtures/demo"), ui.Span{T: " (demo data).", S: "muted"}),
-			line("quit", ui.Span{T: "q", S: "key"}, ui.Span{T: " closes this page.", S: "muted"}),
-		}}
-	return tern.View{Main: ui.Col{Common: ui.Common{Key: "page"}, Gap: ui.GapLG, Children: []tern.Element{card}}}
-}
-
-// StartupFailed explains a startup error (usually: no credentials) and returns the exit code. Inside Tern
-// it draws a full-screen sign-in page until q/Esc/Enter (exit code still ExitConfig, so scripts notice);
-// outside Tern it prints the same text to stderr.
-func StartupFailed(ctx context.Context, err error) int {
-	s, cerr := tern.Connect(ctx, tern.Options{App: "tern-multica"})
-	if cerr != nil {
-		fmt.Fprint(os.Stderr, SignInText(err))
-		return ExitConfig
-	}
-	defer s.Close()
-	sf, oerr := s.Open(tern.SurfaceOptions{Mode: tern.Screen, Title: "Multica: sign in", Font: tern.FontSans, Closable: true})
-	if oerr != nil {
-		_ = s.Close()
-		fmt.Fprint(os.Stderr, SignInText(err))
-		return ExitConfig
-	}
-	view := signInView(err)
-	_ = sf.Render(view)
-	_ = s.Run(ctx, func(in tern.Input) error {
-		switch ev := in.(type) {
-		case tern.Key:
-			if ev.Name == "q" || ev.Name == "esc" || ev.Name == "escape" || ev.Name == "enter" || (ev.Ctrl && (ev.Name == "c" || ev.Name == "d")) {
-				return tern.ErrStop
-			}
-		case *tern.Resize:
-			_ = sf.Render(view)
-		}
-		return nil
-	})
-	return ExitConfig
 }
 
 // check is one doctor line.
@@ -148,15 +110,22 @@ func Run(ctx context.Context, f api.ConfigFlags, w io.Writer) int {
 	defer func() { printChecks(w, checks) }()
 
 	cfg, err := api.DiscoverConfig(f)
+	names := map[string][2]string{"server_url": {"MULTICA_SERVER_URL", "--server-url"}, "token": {"MULTICA_TOKEN", "--token"},
+		"workspace_id": {"MULTICA_WORKSPACE_ID", "--workspace-id"}, "workspace_slug": {"MULTICA_WORKSPACE_SLUG", "--workspace-slug"}}
 	origin := func(k string) string {
-		if o := cfg.Origin[k]; o != "" {
-			return " (from " + o + ")"
+		switch o := cfg.Origin[k]; {
+		case o == "":
+			return ""
+		case strings.HasPrefix(o, "login:"):
+			return " (from your saved sign-in)" // the login line names the file
+		default:
+			return " (from " + api.DescribeOrigin(o, names[k][0], names[k][1]) + ")"
 		}
-		return ""
 	}
+	add(loginCheck(cfg))
 	add("server", "ok", cfg.ServerURL+origin("server_url"))
 	if cfg.Token == "" {
-		add("token", "fail", "none found: set MULTICA_TOKEN, pass --token or run `multica login`")
+		add("token", "fail", "none found: run `tern-multica login` (or set MULTICA_TOKEN)")
 	} else {
 		st, note := "ok", ""
 		switch api.TokenKind(cfg.Token) {
@@ -176,7 +145,7 @@ func Run(ctx context.Context, f api.ConfigFlags, w io.Writer) int {
 		ws = cfg.WorkspaceSlug
 	}
 	if ws == "" {
-		add("workspace", "fail", "none: set MULTICA_WORKSPACE_ID or MULTICA_WORKSPACE_SLUG (or --workspace-id)")
+		add("workspace", "fail", "none chosen: run `tern-multica login` to choose one (or set MULTICA_WORKSPACE_SLUG)")
 	}
 	add(ternCheck(ctx))
 	if err != nil {
@@ -234,6 +203,39 @@ func explain(err error) string {
 	}
 	p := kit.Explain(err)
 	return p.Title + ". " + p.Fix + " [" + err.Error() + "]"
+}
+
+// loginCheck says where the credential comes from (the saved sign-in, the environment, a flag or the multica
+// CLI config) and its kind, never the token, and whether a saved sign-in was skipped.
+func loginCheck(cfg api.Config) (string, string, string) {
+	kind := map[string]string{"mul": "personal access token", "mat": "agent task token", "jwt": "session token"}[api.TokenKind(cfg.Token)]
+	if kind == "" {
+		kind = "token"
+	}
+	o := cfg.Origin["token"]
+	var detail string
+	switch {
+	case cfg.Token == "":
+		detail = "not signed in: run `tern-multica login`"
+		if cfg.Saved.Ignored != "" {
+			detail += " (the saved sign-in is not used: " + cfg.Saved.Ignored + ")"
+		}
+		return "login", "fail", detail
+	case strings.HasPrefix(o, "login:"):
+		detail = kind + " from tern-multica login (" + cfg.Saved.Path + ")"
+		if !cfg.Saved.SavedAt.IsZero() {
+			detail += fmt.Sprintf(", saved %s; browser sign-ins last %d days", cfg.Saved.SavedAt.Local().Format("2006-01-02"), auth.TokenDays)
+		}
+	default:
+		detail = kind + " from " + api.DescribeOrigin(o, "the environment (MULTICA_TOKEN)", "the --token flag")
+		if cfg.Saved.Used {
+			detail += ", which wins over your tern-multica login"
+		}
+	}
+	if cfg.Saved.Ignored != "" {
+		return "login", "warn", detail + "; the saved sign-in is not used: " + cfg.Saved.Ignored
+	}
+	return "login", "ok", detail
 }
 
 func ternCheck(ctx context.Context) (string, string, string) {

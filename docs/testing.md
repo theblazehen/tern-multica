@@ -31,13 +31,16 @@ against the demo fixture through the production store and the in-memory replay
 
 | Area | Examples |
 | --- | --- |
-| `internal/api` | config discovery order (flags, env, CLI config, profiles, the agent-token realtime fallback), error mapping, retry and `Retry-After` handling, the websocket handshake, auth rejection and reconnect reporting against `httptest` servers |
+| `internal/api` | config discovery order (flags, env, the saved sign-in, CLI config, profiles, the agent-token realtime fallback) including the rule that a saved sign-in is never used with another server, error mapping, retry and `Retry-After` handling, the websocket handshake, auth rejection and reconnect reporting against `httptest` servers |
+| `internal/auth` | callback host validation (loopback and RFC 1918 accepted, hostnames refused) and binding choice, token prefixes, the browser flow against an `httptest` API (missing token and wrong state refused, one-shot callback, timeout, cancel, mint refused, the JWT never reused), the login file (round trip, `0600`/`0700`, atomic replace, removal), the workspace rule |
+| `internal/cli`, `internal/signin` | `tern-multica login` end to end against a fake web app and API (`--no-browser` link, the web app URL question, the numbered workspace prompt, `--token` forms and prefix check), `logout`, the startup check that turns a 401 into the sign-in page; the in-pane page's states (choose, app URL, waiting with the link and SSH hint, paste a token, workspace picker, no workspace) and what each saves |
 | `internal/store`, `internal/store/query` | lazy loading and invalidation, back-off after failures, optimistic writes and rollback, event application, pins on disk, the filter / sort / group engine against the web app's semantics, shared snapshots and goroutine stability |
 | `internal/fixture` | replay of recorded responses and of writes, emitted events |
 | `internal/kit`, `internal/theme` | glyph and tone mapping, label palette slots and text colour, initials, row variants, error explanations, stylesheet structure |
 | views | run-confirm rules, date parsing, autopilot cron and form validation, agent presence, list batches and filters, board moves and swimlanes, time in status, layout budgets, legends matching what keys do |
 | shells | mode selection and boundaries, navigation order, state kept across resizes, nav overflow, folder building and rail fitting, pane focus and key routing, the reading pane's debounce |
-| `internal/doctor` | each check against fake servers, exit codes, and that no token is ever printed |
+| `internal/doctor` | each check against fake servers (the `login` line too, with a saved sign-in and with one skipped for another server), exit codes, and that no token is ever printed |
+| `tools/fakeserver` | the browser sign-in end to end against the fake: an HTTP client following redirects stands in for the browser |
 
 ## The key walk
 
@@ -83,9 +86,23 @@ Failure modes (`-fail` at start or as `-schedule` steps): `401`, `403`, `429` (w
 brand-new workspace; `-weird` for very long, emoji, right-to-left, CJK and combining-mark titles; `-token` to
 accept only one token. Requests for another workspace get 404.
 
+It also plays the web app's part in the browser sign-in: `GET /login?cli_callback=…&cli_state=…` checks
+the callback like the web app (http, loopback; RFC 1918 IPv4 with `-allow-private-callback`) and
+redirects to it with a fake session token, `POST /api/tokens` mints a `mul_` token for that session
+token only, and the minted tokens work everywhere. `-workspaces 0..3` lists that many workspaces. With
+the real binary and no browser:
+
+```sh
+go run ./tools/fakeserver -addr 127.0.0.1:8787 -token mul_only -workspaces 3 &
+XDG_CONFIG_HOME=$(mktemp -d) sh -c 'tern-multica login --no-browser --server-url http://127.0.0.1:8787 --app-url http://127.0.0.1:8787; tern-multica doctor'
+curl -sL '<the printed link>'   # in another shell: the stand-in browser; then answer the workspace question
+```
+
 Use it to check first-run and failure behaviour: the sign-in page, error cards that name the problem and
 the fix, back-off instead of request storms, `Reconnecting` and `Polling` in the data-source indicator,
-and recovery when the server comes back.
+and recovery when the server comes back. The screenshot scenes `signin`, `signin-compact` and
+`signin-flow` (`tools/screenshots`) drive the in-pane sign-in in headless Tern this way, with `$BROWSER`
+set to a stand-in that loads the link.
 
 ## Manual checks in Tern
 
@@ -111,6 +128,7 @@ Layout and styling need a real Tern. A useful pass:
 - **Management mode renders several times** when a not-yet-loaded issue opens, because its detail
   sections arrive separately.
 - The create form's date fields do not preselect their value on open as the issue panel's prompts do.
-- There is no in-app sign-in: tokens come from flags, the environment or the multica CLI config.
+- The browser sign-in is tested against the fake server and the real web app's hand-off page, but a
+  complete sign-in against a real server needs a person in the browser.
 - Writes are covered against `httptest` servers and the fixture replay; see
   [API coverage](api-coverage.md#how-well-this-is-verified).

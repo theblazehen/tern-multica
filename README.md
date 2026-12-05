@@ -224,24 +224,48 @@ go build -o bin/ ./cmd/tern-multica     # or: mise run build
 
 ### Sign in
 
-tern-multica needs a server URL, a token and a workspace. For each setting it uses the first of:
-
-1. flags: `--server-url`, `--token`, `--workspace-id` or `--workspace-slug`;
-2. environment: `MULTICA_SERVER_URL`, `MULTICA_TOKEN`, `MULTICA_WORKSPACE_ID` or `MULTICA_WORKSPACE_SLUG`;
-3. the multica CLI's config, read only: `~/.multica/config.json` as written by
-   `multica login` (`--profile NAME` or `MULTICA_PROFILE` picks `~/.multica/profiles/NAME/config.json`).
-
-The server defaults to `https://api.multica.ai`. If you already use the multica CLI, `multica login` is
-all you need. Otherwise create a personal access token in Multica under **Settings → API tokens** and:
+Sign in with your browser, the same way `multica login` does:
 
 ```sh
-export MULTICA_TOKEN=mul_xxxxxxxx
-export MULTICA_WORKSPACE_SLUG=your-workspace                  # or MULTICA_WORKSPACE_ID=<uuid>
-export MULTICA_SERVER_URL=https://multica.example.com         # only when self-hosted
-tern-multica doctor                                            # check the setup
+tern-multica login
 ```
 
-Prefer the environment or the CLI config over `--token`, which can end up in your shell history.
+Multica opens in your browser; once you sign in there, tern-multica saves a personal access token and
+asks which workspace to show (one workspace is picked by itself). Or just start `tern-multica` in a pane:
+signed out, it opens on a **Sign in with browser** page and continues straight into your workspace.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/signin-dark.webp">
+  <img src="docs/images/signin-light.webp" width="480" alt="The sign-in page in a pane: Sign in with browser (selected) and Paste a token, with the other ways to sign in below">
+</picture>
+
+- **No browser here** (SSH, a container)? The page and `tern-multica login --no-browser` show the link to
+  open on any computer. Over SSH they also print the port forward to run first:
+  `ssh -L <port>:127.0.0.1:<port> <user>@<remote-host>`. A browser on another machine of your LAN can
+  call back to `--callback-host <this machine's LAN IP>` when the server sets
+  `ALLOW_PRIVATE_CLI_CALLBACK=true`.
+- **Self-hosted?** Pass `--server-url https://multica.example.com` (or set `MULTICA_SERVER_URL`).
+  tern-multica asks where the web app is when it can't tell (`--app-url` or `MULTICA_APP_URL` skip
+  the question); on Multica Cloud it knows.
+- **Workspace:** `--workspace-slug northwind` skips the question; run `tern-multica login` again to switch.
+- **Where it is kept:** `~/.config/tern-multica/login.json` (`$XDG_CONFIG_HOME`; on Windows your user
+  config folder), readable by you only. It is used only with the server it was saved for. The multica
+  CLI's own config is never touched.
+- **Lifetime:** the token lasts 90 days, like the multica CLI's. `tern-multica logout` deletes it from
+  this machine; revoke it in Multica under **Settings → API tokens**.
+
+#### Other ways to sign in
+
+For each setting tern-multica uses the first of: flags (`--server-url`, `--token`, `--workspace-id` or
+`--workspace-slug`), the environment (`MULTICA_SERVER_URL`, `MULTICA_TOKEN`, `MULTICA_WORKSPACE_ID` or
+`MULTICA_WORKSPACE_SLUG`), the saved sign-in, then the multica CLI's config (`~/.multica/config.json`
+after `multica login`, read only; `--profile NAME` picks a profile). So:
+
+```sh
+tern-multica login --token                                    # paste a token from Settings → API tokens
+export MULTICA_TOKEN=mul_xxxxxxxx MULTICA_WORKSPACE_SLUG=northwind   # or the environment
+tern-multica doctor                                           # check the setup
+```
 
 **Personal token (`mul_…`) or agent token (`mat_…`)?** Use a personal token. An agent task token (the one
 the Multica daemon sets as `MULTICA_TOKEN` inside an agent's run) works for issues, the board, projects,
@@ -251,7 +275,8 @@ autopilots and the rest, acting as that agent, but:
 - saved views and Multica's sidebar pins usually look empty, since an agent has none of its own;
 - writes are attributed to the agent;
 - the websocket refuses the token, so the app polls every 15 s. `--realtime-token mul_…` (or
-  `MULTICA_REALTIME_TOKEN`) gives it a personal token for the socket alone.
+  `MULTICA_REALTIME_TOKEN`) gives it a personal token for the socket alone; a saved sign-in for the same
+  server and workspace is used for that automatically.
 
 ### Run it in a pane
 
@@ -332,27 +357,29 @@ The dialog offers **Apply and start**, **Apply, don't start** (the change withou
 
 ## Troubleshooting
 
-Start with `tern-multica doctor`. It checks the server URL and token (and where each came from), the
-token's kind, Tern, reachability, the workspace, inbox and chat access, and the websocket, one line each,
-without ever printing the token:
+Start with `tern-multica doctor`. It checks where the sign-in comes from (the saved sign-in, the
+environment, a flag or the multica CLI config) and the token's kind, the server, Tern, reachability, the
+workspace, inbox and chat access, and the websocket, one line each, without ever printing the token:
 
 ```text
 tern-multica doctor
-  [ok  ] server        https://api.multica.ai (from env)
-  [ok  ] token         personal access token (mul_) (from cli-config:…)
+  [ok  ] login         personal access token from tern-multica login (~/.config/tern-multica/login.json), saved 2026-12-05; browser sign-ins last 90 days
+  [ok  ] server        https://api.multica.ai (from your saved sign-in)
+  [ok  ] token         personal access token (mul_) (from your saved sign-in)
   [ok  ] tern          TSP available: …
   [ok  ] reachability  answered in 84ms
   [ok  ] signed in as  Maya Chen
-  [ok  ] workspace     Northwind (…, prefix NW)
+  [ok  ] workspace     Northwind (…, prefix NW) (from your saved sign-in)
   [ok  ] inbox/chat    available
   [ok  ] realtime      websocket connected and authenticated
 ```
 
 | Symptom | What to do |
 | --- | --- |
-| **Sign in to Multica** page | no token or workspace found; see [Sign in](#sign-in) |
-| It prints text and exits | not in a Tern pane, or in a multiplexer without TSP pass-through |
-| "Multica rejected the token" | the token is wrong, expired or revoked; create a new one |
+| **Sign in to Multica** page | not signed in, or the token expired: choose **Sign in with browser**; see [Sign in](#sign-in) |
+| It prints text and exits | not in a Tern pane (run `tern-multica login` first), or in a multiplexer without TSP pass-through |
+| "Multica rejected the token" | the token is wrong, expired or revoked; run `tern-multica login` |
+| The saved sign-in is not used | `MULTICA_SERVER_URL` or `--server-url` names another server; `doctor` says so |
 | Inbox or Chat needs a personal token | you are using an agent token (`mat_`) |
 | The status dot says `Polling` | no websocket (agent token, or refused); data still refreshes every 15 s |
 | Wrong layout | force one with `--mode compact`, `companion` or `management` |
@@ -370,8 +397,8 @@ More in [docs/usage.md](docs/usage.md#troubleshooting).
   different write semantics may behave differently, so please report anything that looks off.
 - **Mostly tested in headless Tern.** Layouts and screenshots are checked in Tern's headless renderer;
   if something looks different in your Tern window, please open an issue.
-- No in-app sign-in, no file uploads, no adding emoji reactions, and no workspace, member or agent
-  management. The full list of gaps is in [docs/api-coverage.md](docs/api-coverage.md#known-gaps).
+- No file uploads, no adding emoji reactions, and no workspace, member or agent management. The full
+  list of gaps is in [docs/api-coverage.md](docs/api-coverage.md#known-gaps).
 
 This is a community project, not an official Multica client.
 

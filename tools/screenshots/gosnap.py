@@ -8,7 +8,8 @@
 
 The pane command is `<TM_BIN> --source fixture:fixtures/demo --window demo [args]`, run from the
 repository root. TM_BIN defaults to bin/tern-multica (build it with `go build -o bin/ ./cmd/tern-multica`).
-The demo source never talks to a server and keeps every write in memory.
+The demo source never talks to a server and keeps every write in memory. The sign-in scenes instead run
+signin_pane.py: tern-multica signed out, against bin/fakeserver (`go build -o bin/ ./tools/fakeserver`).
 """
 from __future__ import annotations
 
@@ -30,10 +31,16 @@ class GoScenario(Scenario):
         self.run_in_pane(self.cmd(*args), settle_ms)
         return self
 
-    def beside_agent(self, *args: str) -> "GoScenario":
-        """The mock agent on the left, tern-multica in the right half of the window."""
+    def signin(self, *args: str, settle_ms: int = 2500) -> "GoScenario":
+        """Start tern-multica signed out (the sign-in page) against a local fakeserver; see signin_pane.py."""
+        cmd = " ".join(shlex.quote(a) for a in ("python3", "tools/screenshots/signin_pane.py", *args))
+        self.run_in_pane(cmd, settle_ms)
+        return self
+
+    def beside_agent(self, *args: str, signin: bool = False) -> "GoScenario":
+        """The mock agent on the left, tern-multica (signed out with signin=True) in the right half."""
         self.agent().raw("split right").raw("ready")
-        return self.app(*args).sync(800)
+        return (self.signin(*args) if signin else self.app(*args)).sync(800)
 
     def under_agent(self, *args: str, shrink: int = 3) -> "GoScenario":
         """The mock agent on top, tern-multica in a strip below, made shorter by `shrink` resize steps."""

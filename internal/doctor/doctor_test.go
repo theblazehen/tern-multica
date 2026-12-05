@@ -7,10 +7,12 @@ import (
 	"flag"
 	"net/http"
 	"net/http/httptest"
+	"path/filepath"
 	"strings"
 	"testing"
 
 	"github.com/theblazehen/tern-multica/internal/api"
+	"github.com/theblazehen/tern-multica/internal/auth"
 )
 
 func fakeMultica(t *testing.T, inboxStatus int) *httptest.Server {
@@ -43,8 +45,10 @@ func fakeMultica(t *testing.T, inboxStatus int) *httptest.Server {
 }
 
 func TestDoctor(t *testing.T) {
-	t.Setenv("HOME", t.TempDir()) // no multica CLI config fallback
-	for _, k := range []string{"MULTICA_TOKEN", "MULTICA_SERVER_URL", "MULTICA_WORKSPACE_ID", "MULTICA_WORKSPACE_SLUG", "MULTICA_PROFILE", "MULTICA_REALTIME_TOKEN", "MULTICA_TASK_CONFIG_ROOT"} {
+	home := t.TempDir()
+	t.Setenv("HOME", home) // no multica CLI config fallback
+	t.Setenv("XDG_CONFIG_HOME", filepath.Join(home, "cfg"))
+	for _, k := range []string{"MULTICA_TOKEN", "MULTICA_SERVER_URL", "MULTICA_WORKSPACE_ID", "MULTICA_WORKSPACE_SLUG", "MULTICA_PROFILE", "MULTICA_REALTIME_TOKEN", "MULTICA_TASK_CONFIG_ROOT", "MULTICA_APP_URL", "FRONTEND_ORIGIN"} {
 		t.Setenv(k, "")
 	}
 	good := fakeMultica(t, http.StatusOK)
@@ -55,9 +59,9 @@ func TestDoctor(t *testing.T) {
 		code  int
 		wants []string
 	}{
-		{"no token", api.ConfigFlags{}, ExitConfig, []string{"[FAIL] token", "none found", "[FAIL] workspace"}},
+		{"no token", api.ConfigFlags{}, ExitConfig, []string{"[FAIL] login         not signed in: run `tern-multica login`", "[FAIL] token", "none found: run `tern-multica login`", "[FAIL] workspace"}},
 		{"good", api.ConfigFlags{ServerURL: good.URL, Token: "mul_good", WorkspaceID: "ws-1"}, 0,
-			[]string{"[ok  ] token         personal access token (mul_) (from flag)", "[ok  ] signed in as  Ada", "Lab (ws-1, prefix LAB)", "[ok  ] inbox/chat", "[warn] realtime", "[warn] tern"}},
+			[]string{"[ok  ] login         personal access token from the --token flag", "[ok  ] token         personal access token (mul_) (from --token)", "[ok  ] signed in as  Ada", "Lab (ws-1, prefix LAB)", "[ok  ] inbox/chat", "[warn] realtime", "[warn] tern"}},
 		{"bad token", api.ConfigFlags{ServerURL: good.URL, Token: "mul_bad", WorkspaceID: "ws-1"}, 1, []string{"[FAIL] reachability", "Multica rejected the token"}},
 		{"wrong workspace", api.ConfigFlags{ServerURL: good.URL, Token: "mul_good", WorkspaceID: "nope"}, 1, []string{"[FAIL] workspace", "Workspace not available"}},
 		{"agent token", api.ConfigFlags{ServerURL: agent.URL, Token: "mat_agent", WorkspaceID: "ws-1"}, 0,
@@ -83,18 +87,45 @@ func TestDoctor(t *testing.T) {
 	}
 }
 
+func TestDoctorSavedLogin(t *testing.T) {
+	home := t.TempDir()
+	t.Setenv("HOME", home)
+	t.Setenv("XDG_CONFIG_HOME", filepath.Join(home, "cfg"))
+	for _, k := range []string{"MULTICA_TOKEN", "MULTICA_SERVER_URL", "MULTICA_WORKSPACE_ID", "MULTICA_WORKSPACE_SLUG", "MULTICA_PROFILE", "MULTICA_REALTIME_TOKEN", "MULTICA_TASK_CONFIG_ROOT", "MULTICA_APP_URL", "FRONTEND_ORIGIN"} {
+		t.Setenv(k, "")
+	}
+	good := fakeMultica(t, http.StatusOK)
+	st := auth.NewStore()
+	if err := st.Save(auth.Login{ServerURL: good.URL, Token: "mul_good", WorkspaceID: "ws-1"}); err != nil {
+		t.Fatal(err)
+	}
+	var b bytes.Buffer
+	if code := Run(context.Background(), api.ConfigFlags{}, &b); code != 0 || !strings.Contains(b.String(), "[ok  ] login         personal access token from tern-multica login ("+st.Path+"), saved ") ||
+		!strings.Contains(b.String(), "Lab (ws-1, prefix LAB) (from your saved sign-in") || strings.Contains(b.String(), "mul_good") {
+		t.Errorf("exit %d:\n%s", code, b.String())
+	}
+	// Another server asked for: the saved token is not used (nor sent), and doctor says why.
+	b.Reset()
+	if code := Run(context.Background(), api.ConfigFlags{ServerURL: "http://127.0.0.1:1"}, &b); code != ExitConfig || !strings.Contains(b.String(), "the saved sign-in is not used: saved for "+good.URL+", but --server-url is http://127.0.0.1:1") {
+		t.Errorf("exit %d:\n%s", code, b.String())
+	}
+}
+
 func TestSignInTextAndUsage(t *testing.T) {
-	txt := SignInText(errors.New("no Multica token: set MULTICA_TOKEN, pass --token, or log in with the multica CLI"))
-	for _, w := range []string{"Settings → API tokens", "export MULTICA_TOKEN=mul_…", "--token mul_…", "multica login", "tern-multica doctor"} {
+	txt := SignInText(errors.New("not signed in to Multica (no token found)"))
+	for _, w := range []string{"Sign in with your browser", "  tern-multica login\n", "--no-browser", "tern-multica login --token", "Settings → API tokens", "export MULTICA_TOKEN=mul_…", "multica login", "tern-multica doctor"} {
 		if !strings.Contains(txt, w) {
 			t.Errorf("sign-in text lacks %q", w)
 		}
+	}
+	if strings.Index(txt, "tern-multica login") > strings.Index(txt, "MULTICA_TOKEN") {
+		t.Error("the browser sign-in must come first")
 	}
 	fs := flag.NewFlagSet("x", flag.ContinueOnError)
 	fs.String("shell", "adaptive", "layout")
 	var b bytes.Buffer
 	Usage(&b, fs)
-	for _, w := range []string{"tern-multica doctor", "MULTICA_TOKEN", "-shell", "management", "Keys"} {
+	for _, w := range []string{"tern-multica login [flags]", "tern-multica logout", "tern-multica doctor", "MULTICA_TOKEN", "-shell", "management", "Keys"} {
 		if !strings.Contains(b.String(), w) {
 			t.Errorf("usage lacks %q", w)
 		}

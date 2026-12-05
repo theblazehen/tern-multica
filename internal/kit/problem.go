@@ -48,7 +48,7 @@ func Explain(err error) Problem {
 	switch {
 	case errors.Is(err, api.ErrUnauthorized):
 		return Problem{ProblemAuth, "Multica rejected the token",
-			"The token is missing, expired or revoked. Create a personal access token in Multica (Settings → API tokens), set MULTICA_TOKEN or pass --token, and restart this pane. `tern-multica doctor` checks the setup."}
+			"The token is missing, expired or revoked. Run `tern-multica login` to sign in again with your browser, then restart this pane. `tern-multica doctor` checks the setup."}
 	case isAPI && (ae.Status == 403 || ae.Status == 404) && strings.Contains(msg, "workspace"):
 		return Problem{ProblemWorkspace, "Workspace not available",
 			"The server does not know this workspace or you are not a member. Check MULTICA_WORKSPACE_ID (or MULTICA_WORKSPACE_SLUG, --workspace-id) against the workspace in the Multica web app."}
