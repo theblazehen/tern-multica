@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-15T02:07:07Z",
+  "created_at": "2026-10-15T01:32:37Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-15T01:32:37Z",
+  "error": null,
+  "id": "2ade7871-4531-4f70-81ce-7691ca4c1369",
+  "issue_id": "894dbcb1-edaa-4083-8d0b-269e813072cd",
+  "issue_identifier": "NW-59",
+  "issue_title": "Rate limits and pagination",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #92 and moved NW-59 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-15T01:32:37Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Rate limits and pagination",
+  "usage": [
+   {
+    "cache_read_tokens": 1428000,
+    "cache_write_tokens": 173400,
+    "input_tokens": 1360,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 30600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

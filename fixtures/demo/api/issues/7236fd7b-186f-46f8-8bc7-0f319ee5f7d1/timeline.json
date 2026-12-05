@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-25T13:17:39Z",
+  "details": {},
+  "id": "83241034-ab5e-4ab3-8b5d-b48e8e5f5009",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-25T13:18:39Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "88e55175-c498-422e-828c-194329a7163d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-04T19:47:20Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "b28e967b-8be3-4bf0-88b9-29af05fde98a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-14T02:17:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "eef29690-38cb-411d-8834-babdc05bbf6e",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-18T16:49:18Z",
+  "details": {},
+  "id": "13df1c52-efa8-4f30-8513-c52c436accc3",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#477](https://github.com/northwind-demo/web/pull/477).\n\n**Changes**\n- Trim unused CSS from the landing bundle\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-10-18T16:50:18Z",
+  "id": "428fa0bc-7e69-4fb6-8940-349425763d15",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-18T16:50:18Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-10-18T17:29:50Z",
+  "id": "e767e7d7-0c45-42b2-800e-f5cb51dd7ca0",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-18T17:29:50Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-18T17:31:50Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "d5058b54-0e45-4542-8f66-4a9b8395d0e1",
+  "type": "activity"
+ }
+]

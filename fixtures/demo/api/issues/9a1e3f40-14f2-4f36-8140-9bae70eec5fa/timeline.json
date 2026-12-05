@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-04T12:26:53Z",
+  "details": {},
+  "id": "ba8687ce-b463-4cc8-851c-5fabf6730da0",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-04T12:27:53Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "98156bed-b0f1-4a28-837f-6f9e7d3d4f97",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-08T20:40:49Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "9d0ea0fa-697b-4452-8c49-0d9ecbb01c4c",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-13T04:54:45Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "83b9a720-9d64-4019-84e3-1e441c04bacd",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-15T08:43:11Z",
+  "details": {},
+  "id": "eb8e405a-a10f-4c79-8243-41e23787f156",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#488](https://github.com/northwind-demo/web/pull/488).\n\n**Changes**\n- Annual plan banner for returning visitors\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-11-15T08:44:11Z",
+  "id": "1408ac71-0b1e-4105-8521-84bc304cb2ba",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-15T08:44:11Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-11-15T08:59:43Z",
+  "id": "90156762-32f8-41d2-82c4-7f1475c0fff5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-15T08:59:43Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-15T09:01:43Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "95aa3183-7a4c-42e1-88a0-058b2775f3fd",
+  "type": "activity"
+ }
+]

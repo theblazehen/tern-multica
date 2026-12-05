@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 176,
+   "author_login": "northwind-bot",
+   "branch": "nw-188-onboarding-progress-checklist-in-the",
+   "changed_files": 13,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": null,
+   "deletions": 69,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/490",
+   "id": "fc763f07-c001-472d-84f2-0a3d898832c1",
+   "link_source": "branch",
+   "merged_at": null,
+   "number": 490,
+   "pr_created_at": "2026-12-03T08:56:00Z",
+   "pr_updated_at": "2026-12-03T08:56:00Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "open",
+   "title": "Onboarding: progress checklist in the sidebar",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

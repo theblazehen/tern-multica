@@ -1,0 +1,44 @@
+{
+ "tasks": [
+  {
+   "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "attempt": 1,
+   "attribution": {
+    "initiator": {
+     "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+     "name": "Tomas Berg"
+    },
+    "precise": true,
+    "source": "direct_human"
+   },
+   "completed_at": null,
+   "created_at": "2026-12-03T12:50:00Z",
+   "delivered_comment_ids": [],
+   "dispatched_at": "2026-12-03T12:50:00Z",
+   "error": null,
+   "id": "0b9cf300-a99d-4e62-8449-cbfe836c6f2e",
+   "issue_id": "3fd8a487-c2ca-429a-8531-fb325425eccd",
+   "issue_identifier": "NW-262",
+   "issue_title": "Migrate background jobs to the new queue workers",
+   "kind": "assignment",
+   "max_attempts": 2,
+   "priority": 0,
+   "result": null,
+   "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+   "started_at": "2026-12-03T12:50:00Z",
+   "status": "running",
+   "trigger_summary": "Assigned: Migrate background jobs to the new queue workers",
+   "usage": [
+    {
+     "cache_read_tokens": 2940000,
+     "cache_write_tokens": 357000,
+     "input_tokens": 2800,
+     "model": "anthropic/claude-sonnet-4-5",
+     "output_tokens": 63000,
+     "provider": "claude"
+    }
+   ],
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

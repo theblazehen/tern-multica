@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest a new view, key, layout or integration.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: The workflow or problem behind the request. "When my agent finishes a task I want to …" is more useful than a solution on its own.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like tern-multica to do?
+      description: The behaviour you have in mind. Mention the layout mode (compact, companion, management) if it matters.
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Optional. Other ways you have tried or considered, including the Multica web app.
+    validations:
+      required: false
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "`tern-multica doctor` output"
+      description: Optional, but helpful when the request depends on your server or setup. Never paste a token; redact private server URLs and workspace names.
+      render: text
+    validations:
+      required: false

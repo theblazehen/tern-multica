@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#482](https://github.com/northwind-demo/web/pull/482).\n\n**Changes**\n- Customer logos are blurry on retina displays\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-11-09T00:43:13Z",
+  "id": "f0a39b6a-6b74-4f4b-8965-1fa0063cf21c",
+  "issue_id": "f02fb15f-8c9c-4e67-8e94-68e983f6bae1",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "63506a90-7582-48e7-8e94-106a9bec2e7d",
+  "type": "comment",
+  "updated_at": "2026-11-09T00:43:13Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "author_type": "member",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-11-09T00:49:22Z",
+  "id": "cfff9d59-5ffd-4f95-8ae6-e6cf7e55caa5",
+  "issue_id": "f02fb15f-8c9c-4e67-8e94-68e983f6bae1",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-09T00:49:22Z"
+ }
+]

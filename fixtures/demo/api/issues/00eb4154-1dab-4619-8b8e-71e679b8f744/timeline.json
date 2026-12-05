@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-17T09:56:19Z",
+  "details": {},
+  "id": "eff92cee-0ab7-48b3-8a76-19ba61243deb",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-17T09:57:19Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "89900952-f989-4e38-8260-77b4f3892b8b",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-27T18:32:31Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "2da7c509-35de-43c9-8ddc-086e3559e52e",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks related to last week's dependency bump.",
+  "created_at": "2026-10-10T04:33:48Z",
+  "id": "b3b42adc-20da-47ba-8aa8-98418b523d2c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-10T04:33:48Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-13T07:26:48Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "2ce77e06-1d56-43ad-8784-b78e4853b05e",
+  "type": "activity"
+ }
+]

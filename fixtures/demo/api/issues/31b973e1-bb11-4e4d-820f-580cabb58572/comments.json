@@ -1,0 +1,36 @@
+[
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Looks related to last week's dependency bump.",
+  "created_at": "2026-10-23T12:56:39Z",
+  "id": "dad63bf7-5cf6-4328-84fb-66998a1cfe5a",
+  "issue_id": "31b973e1-bb11-4e4d-820f-580cabb58572",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-23T12:56:39Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "author_type": "member",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-11-20T18:35:10Z",
+  "id": "82b95e89-3195-4e88-8433-f658a466e9de",
+  "issue_id": "31b973e1-bb11-4e4d-820f-580cabb58572",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-20T18:35:10Z"
+ }
+]

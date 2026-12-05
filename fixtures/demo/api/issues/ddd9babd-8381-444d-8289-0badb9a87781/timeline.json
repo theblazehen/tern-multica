@@ -1,0 +1,106 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-03T22:18:40Z",
+  "details": {},
+  "id": "f16c1527-4f1f-4fe2-8a33-d359c6cf2564",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-03T22:19:40Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "794869d7-5051-4952-8bcd-2217506f1442",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-10T08:03:31Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "86fb4c09-4a0d-433e-83a6-5cbaba4812bf",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-11-11T09:33:26Z",
+  "id": "1c7390cb-e853-4a16-8a92-5b9fe1c33ac5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-11T09:33:26Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Not for the first version. I'll note it as a follow-up.",
+  "created_at": "2026-11-11T11:10:26Z",
+  "id": "a6bd5c3f-70f6-4180-8e08-49cdf2438683",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-11T11:10:26Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-16T17:48:23Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "5bd5e31b-67a4-4ff9-84f6-811633fa8102",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-11-19T22:39:46Z",
+  "id": "17bff09d-3ae7-4534-81fd-419a860d91ee",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-19T22:39:46Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T22:40:48Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "1a2cc9a0-fd17-4cb4-8c78-9af403dddd5a",
+  "type": "activity"
+ }
+]

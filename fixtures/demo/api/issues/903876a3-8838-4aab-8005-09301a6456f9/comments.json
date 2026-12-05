@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#479](https://github.com/northwind-demo/web/pull/479).\n\n**Changes**\n- Document how to add a new landing page\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-10-28T11:48:49Z",
+  "id": "5d482df4-b974-4154-8b4c-83885e32f41d",
+  "issue_id": "903876a3-8838-4aab-8005-09301a6456f9",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "a5240d7b-12ba-4560-8eb2-04c60a649291",
+  "type": "comment",
+  "updated_at": "2026-10-28T11:48:49Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-10-28T12:07:06Z",
+  "id": "f28ab21c-3057-4a9c-84be-33bd07887e39",
+  "issue_id": "903876a3-8838-4aab-8005-09301a6456f9",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-28T12:07:06Z"
+ }
+]

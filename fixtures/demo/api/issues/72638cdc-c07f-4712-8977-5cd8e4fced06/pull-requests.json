@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 317,
+   "author_login": "priya",
+   "branch": "nw-138-soft-delete-and-restore-for-projects",
+   "changed_files": 1,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-18T04:36:53Z",
+   "deletions": 108,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/platform/pull/874",
+   "id": "5a5d00c7-fcc0-4007-82d6-b1e6a19a1899",
+   "link_source": "branch",
+   "merged_at": "2026-11-18T04:36:53Z",
+   "number": 874,
+   "pr_created_at": "2026-11-18T00:50:08Z",
+   "pr_updated_at": "2026-11-18T04:36:53Z",
+   "provider": "github",
+   "repo_name": "platform",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Soft delete and restore for projects",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

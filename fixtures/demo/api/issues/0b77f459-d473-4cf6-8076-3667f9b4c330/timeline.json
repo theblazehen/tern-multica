@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-13T01:45:02Z",
+  "details": {},
+  "id": "ad13823c-4b65-4081-8ddf-111d09da708b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-13T01:46:02Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "6353ca12-06c3-42cd-8c00-badd3111cb83",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-25T22:38:12Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "0a1ffd87-f1a3-4206-89c1-6f90a71fca4f",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-07T19:31:23Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "92aa33ca-4fcc-41ac-811d-b89303871eeb",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T05:45:19Z",
+  "details": {},
+  "id": "a292cdba-a97a-45ae-8185-6bf9da8ecf1b",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#870](https://github.com/northwind-demo/platform/pull/870).\n\n**Changes**\n- Split the monolith's notification module into a service\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-11-14T05:46:19Z",
+  "id": "315b73f4-7ead-4e3f-8fd3-e8f5d1ab2421",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T05:46:19Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-11-14T05:55:58Z",
+  "id": "261117b3-5a08-4205-8982-0d68f0c2618a",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T05:55:58Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T05:57:58Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "7ab224f6-5d24-449e-8d1d-2742662eea20",
+  "type": "activity"
+ }
+]

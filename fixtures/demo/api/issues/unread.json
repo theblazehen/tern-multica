@@ -1,0 +1,25 @@
+{
+ "items": [
+  {
+   "created_at": "2026-12-03T12:00:00Z",
+   "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+   "outcome": "completed"
+  },
+  {
+   "created_at": "2026-12-03T13:25:00Z",
+   "issue_id": "731390b1-f0a2-4af6-8276-9900458d0ad6",
+   "outcome": "failed"
+  },
+  {
+   "created_at": "2026-12-03T13:28:00Z",
+   "issue_id": "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+   "outcome": "running"
+  },
+  {
+   "created_at": "2026-12-03T09:00:00Z",
+   "issue_id": "4f877453-bece-4e8d-8a0c-dbb81b820e11",
+   "outcome": "completed"
+  }
+ ],
+ "next_cursor": null
+}

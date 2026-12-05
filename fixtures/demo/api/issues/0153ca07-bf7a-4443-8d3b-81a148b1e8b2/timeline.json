@@ -1,0 +1,79 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-18T07:23:33Z",
+  "details": {},
+  "id": "3719249a-a32e-45c3-8376-017f8e5d6e6a",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-18T07:24:33Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "4e91f458-9fac-4f99-8107-c74f85e0d34c",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T21:29:13Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "25e1ab7d-4701-428a-84fb-50d80aafde40",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-21T11:34:52Z",
+  "details": {
+   "from": "in_progress",
+   "to": "blocked"
+  },
+  "id": "99e0142f-3c06-4124-87a1-44f2c0c00aa8",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Is this still needed after the redesign?",
+  "created_at": "2026-11-22T02:03:58Z",
+  "id": "280fb3e2-81a8-44a0-8143-bfe3a8cde47f",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-22T02:03:58Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Yes, I'll add it to this PR.",
+  "created_at": "2026-11-22T02:56:49Z",
+  "id": "9e582a9f-d2a4-4a63-814a-0e002fd21ebb",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-22T02:56:49Z"
+ }
+]

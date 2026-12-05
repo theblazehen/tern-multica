@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 140,
+   "author_login": "northwind-bot",
+   "branch": "nw-59-rate-limits-and-pagination",
+   "changed_files": 12,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": null,
+   "deletions": 110,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/docs/pull/92",
+   "id": "03a77181-4c37-4ac5-8084-79ade3411816",
+   "link_source": "branch",
+   "merged_at": null,
+   "number": 92,
+   "pr_created_at": "2026-10-15T02:06:07Z",
+   "pr_updated_at": "2026-10-15T02:06:07Z",
+   "provider": "github",
+   "repo_name": "docs",
+   "repo_owner": "northwind-demo",
+   "state": "open",
+   "title": "Rate limits and pagination",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

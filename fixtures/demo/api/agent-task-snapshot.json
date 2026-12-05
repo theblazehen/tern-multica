@@ -1,0 +1,1267 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "bfa4d51c-e36b-4d6c-8882-76da4ba58f61",
+  "completed_at": null,
+  "created_at": "2026-12-03T13:57:00Z",
+  "dispatched_at": "2026-12-03T13:57:01Z",
+  "error": null,
+  "id": "508cf0aa-c996-48cc-8d35-fa8557556333",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:57:02Z",
+  "status": "running",
+  "trigger_summary": "Yes, and link every item to its issue.",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": null,
+  "created_at": "2026-12-03T13:54:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T13:54:00Z",
+  "error": null,
+  "id": "78f2e6c5-0ccc-4721-8358-b7f97acdc8c4",
+  "issue_id": "232fb30f-5d83-47f2-8579-eac7230887e0",
+  "issue_identifier": "NW-191",
+  "issue_title": "Onboarding: copy review and empty-state illustrations",
+  "kind": "comment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-12-03T13:54:00Z",
+  "status": "running",
+  "trigger_summary": "[@Pixel](mention://agent/535f4ac9-8389-4001-8cc6-85a57089a6dd) please do a copy pass and the three empty-state illustrations.",
+  "usage": [
+   {
+    "cache_read_tokens": 252000,
+    "cache_write_tokens": 30600,
+    "input_tokens": 240,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 5400,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": null,
+  "created_at": "2026-12-03T13:46:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T13:46:00Z",
+  "error": null,
+  "id": "cfd77344-5a7f-4846-8a76-6ae955d0cd3a",
+  "issue_id": "9dba163d-f31d-4869-87c3-7ffddcf3077e",
+  "issue_identifier": "NW-254",
+  "issue_title": "Checkout: retry failed card payments with exponential backoff",
+  "kind": "comment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:46:00Z",
+  "status": "running",
+  "trigger_summary": "[@Atlas](mention://agent/5aec8d8e-7eab-47f2-813a-d00364fcdca4) go ahead, the schedule in the description is agreed.",
+  "usage": [
+   {
+    "cache_read_tokens": 588000,
+    "cache_write_tokens": 71400,
+    "input_tokens": 560,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 12600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "b41c65e0-1bbe-4ae7-8ea3-68969479e3f1",
+  "completed_at": "2026-12-03T13:46:00Z",
+  "created_at": "2026-12-03T13:45:00Z",
+  "dispatched_at": "2026-12-03T13:45:00Z",
+  "error": null,
+  "id": "a4b82a55-e31a-4c59-82e4-d940ed6b3782",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:45:00Z",
+  "status": "completed",
+  "trigger_summary": "",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-03T13:43:30Z",
+  "created_at": "2026-12-03T13:40:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T13:40:30Z",
+  "error": null,
+  "id": "1a4b297a-aae6-4df8-8abe-69ae511efd0b",
+  "issue_id": "db1407eb-3a4f-459a-8040-15ca51ce5ecc",
+  "issue_identifier": "NW-269",
+  "issue_title": "Triage: Login button does nothing on Firefox 133",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:40:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Login button does nothing on Firefox 133",
+  "usage": [
+   {
+    "cache_read_tokens": 126000,
+    "cache_write_tokens": 15300,
+    "input_tokens": 120,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 2700,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "completed_at": "2026-12-03T13:41:00Z",
+  "created_at": "2026-12-03T13:40:00Z",
+  "dispatched_at": "2026-12-03T13:40:00Z",
+  "error": null,
+  "id": "5d97b7ce-c174-4b84-884f-be421dcc3a2f",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:40:00Z",
+  "status": "completed",
+  "trigger_summary": "Can analytics start before the checklist lands?",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "bfa4d51c-e36b-4d6c-8882-76da4ba58f61",
+  "completed_at": "2026-12-03T13:36:00Z",
+  "created_at": "2026-12-03T13:34:00Z",
+  "dispatched_at": "2026-12-03T13:34:00Z",
+  "error": null,
+  "id": "fc489695-b1e7-4664-8f10-b446526a306b",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:34:00Z",
+  "status": "completed",
+  "trigger_summary": "Draft the December changelog from the merged PRs.",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "name": "Sam Okafor"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": null,
+  "created_at": "2026-12-03T13:28:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T13:28:00Z",
+  "error": null,
+  "id": "85025ac4-6e3f-4bb6-83b1-60525f33fd89",
+  "issue_id": "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+  "issue_identifier": "NW-268",
+  "issue_title": "Fix crash when opening a deep link while logged out",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:28:00Z",
+  "status": "running",
+  "trigger_summary": "Assigned: Fix crash when opening a deep link while logged out",
+  "usage": [
+   {
+    "cache_read_tokens": 1344000,
+    "cache_write_tokens": 163200,
+    "input_tokens": 1280,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 28800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T13:25:00Z",
+  "created_at": "2026-12-03T13:21:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T13:21:00Z",
+  "error": "ERROR: permission denied for schema finance (SQLSTATE 42501)",
+  "failure_reason": "agent_error",
+  "id": "04e44039-11d3-4db9-8cd2-00d2603b8e44",
+  "issue_id": "731390b1-f0a2-4af6-8276-9900458d0ad6",
+  "issue_identifier": "NW-265",
+  "issue_title": "Nightly export of invoices to the data warehouse",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:21:00Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Nightly export of invoices to the data warehouse",
+  "usage": [
+   {
+    "cache_read_tokens": 168000,
+    "cache_write_tokens": 20400,
+    "input_tokens": 160,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 3600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "b41c65e0-1bbe-4ae7-8ea3-68969479e3f1",
+  "completed_at": "2026-12-03T13:23:00Z",
+  "created_at": "2026-12-03T13:20:00Z",
+  "dispatched_at": "2026-12-03T13:20:00Z",
+  "error": null,
+  "id": "878df16f-22c3-4bb5-859d-786ee4b2b0ea",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:20:00Z",
+  "status": "completed",
+  "trigger_summary": "The simulator host is back, retry please.",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "completed_at": "2026-12-03T13:11:00Z",
+  "created_at": "2026-12-03T13:10:00Z",
+  "dispatched_at": "2026-12-03T13:10:00Z",
+  "error": null,
+  "id": "f3e4eb54-9a96-4733-884f-edb768bc578c",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:10:00Z",
+  "status": "completed",
+  "trigger_summary": "What is left before we can turn on onboarding v2 for everyone?",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "b41c65e0-1bbe-4ae7-8ea3-68969479e3f1",
+  "completed_at": "2026-12-03T13:11:00Z",
+  "created_at": "2026-12-03T13:10:00Z",
+  "dispatched_at": "2026-12-03T13:10:00Z",
+  "error": "agent_error",
+  "id": "f9ba8758-9ba0-4efa-84a4-c676e224309c",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:10:00Z",
+  "status": "failed",
+  "trigger_summary": "The iOS snapshot tests failed again on main. Can you look?",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": null,
+  "created_at": "2026-12-03T12:50:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T12:50:00Z",
+  "error": null,
+  "id": "0b9cf300-a99d-4e62-8449-cbfe836c6f2e",
+  "issue_id": "3fd8a487-c2ca-429a-8531-fb325425eccd",
+  "issue_identifier": "NW-262",
+  "issue_title": "Migrate background jobs to the new queue workers",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T12:50:00Z",
+  "status": "running",
+  "trigger_summary": "Assigned: Migrate background jobs to the new queue workers",
+  "usage": [
+   {
+    "cache_read_tokens": 2940000,
+    "cache_write_tokens": 357000,
+    "input_tokens": 2800,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 63000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T11:58:00Z",
+  "created_at": "2026-12-03T11:34:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T11:34:00Z",
+  "error": null,
+  "id": "ee74d055-719f-442f-811f-cd5b7934babf",
+  "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+  "issue_identifier": "NW-42",
+  "issue_title": "Ship the v2 onboarding flow",
+  "kind": "comment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #512 with the flag wiring and the rollout config; moved NW-42 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T11:34:00Z",
+  "status": "completed",
+  "trigger_summary": "[@Atlas](mention://agent/5aec8d8e-7eab-47f2-813a-d00364fcdca4) all stage 2 PRs are merged, can you wrap this up for review?",
+  "usage": [
+   {
+    "cache_read_tokens": 1008000,
+    "cache_write_tokens": 122400,
+    "input_tokens": 960,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 21600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "5f3aca09-a0c0-4b8b-89b3-004c547fa392",
+  "completed_at": "2026-12-03T09:11:00Z",
+  "created_at": "2026-12-03T09:10:00Z",
+  "dispatched_at": "2026-12-03T09:10:00Z",
+  "error": null,
+  "id": "5cfc489e-5e5a-4123-8e3e-b9bf189779d2",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T09:10:00Z",
+  "status": "completed",
+  "trigger_summary": "Yes please, high priority.",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "5f3aca09-a0c0-4b8b-89b3-004c547fa392",
+  "completed_at": "2026-12-03T09:03:00Z",
+  "created_at": "2026-12-03T09:00:00Z",
+  "dispatched_at": "2026-12-03T09:00:00Z",
+  "error": null,
+  "id": "c760ea8b-090f-4a59-8af9-1975d829c6cc",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T09:00:00Z",
+  "status": "completed",
+  "trigger_summary": "Checkout p95 doubled this week. Any idea why?",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T08:57:00Z",
+  "created_at": "2026-12-03T08:30:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T08:30:00Z",
+  "error": null,
+  "id": "28f1fc02-da19-4675-83ff-4c3614208985",
+  "issue_id": "4f877453-bece-4e8d-8a0c-dbb81b820e11",
+  "issue_identifier": "NW-188",
+  "issue_title": "Onboarding: progress checklist in the sidebar",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #490 and moved NW-188 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T08:30:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Onboarding: progress checklist in the sidebar",
+  "usage": [
+   {
+    "cache_read_tokens": 1134000,
+    "cache_write_tokens": 137700,
+    "input_tokens": 1080,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 24300,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T07:59:00Z",
+  "created_at": "2026-12-03T07:40:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T07:40:00Z",
+  "error": null,
+  "id": "e6dd874f-7f8c-4cc3-87a3-5543f0522f8d",
+  "issue_id": "8d4f0806-15fc-4996-81f6-dde4e4b6e7d3",
+  "issue_identifier": "NW-159",
+  "issue_title": "Search: dual-write documents to the new index",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Dual-write is behind a flag; waiting for the queue migration before turning it on."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T07:40:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Search: dual-write documents to the new index",
+  "usage": [
+   {
+    "cache_read_tokens": 798000,
+    "cache_write_tokens": 96900,
+    "input_tokens": 760,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 17100,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "name": "Sam Okafor"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T07:00:00Z",
+  "created_at": "2026-12-03T06:51:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T06:51:00Z",
+  "error": "Execution failed for task ':app:compileReleaseKotlin': unresolved reference: FLAG_IMMUTABLE",
+  "failure_reason": "agent_error",
+  "id": "8e03c251-1133-4603-820b-2f7518801bbc",
+  "issue_id": "c87438d7-0242-4dd6-80a3-0f4cbe2e7bca",
+  "issue_identifier": "NW-255",
+  "issue_title": "Bump the Android target SDK to 35",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T06:51:00Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Bump the Android target SDK to 35",
+  "usage": [
+   {
+    "cache_read_tokens": 378000,
+    "cache_write_tokens": 45900,
+    "input_tokens": 360,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 8100,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-03T04:06:47Z",
+  "created_at": "2026-12-03T04:03:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T04:03:30Z",
+  "error": null,
+  "id": "e140d441-a28a-4e46-88af-61789c2389d9",
+  "issue_id": "f37038b6-eccc-477f-8a03-5a8cdbaade48",
+  "issue_identifier": "NW-266",
+  "issue_title": "Triage: CSV export misses custom fields",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T04:03:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: CSV export misses custom fields",
+  "usage": [
+   {
+    "cache_read_tokens": 126000,
+    "cache_write_tokens": 15300,
+    "input_tokens": 120,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 2700,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-03T03:06:00Z",
+  "created_at": "2026-12-03T03:00:00Z",
+  "dispatched_at": "2026-12-03T03:00:00Z",
+  "error": null,
+  "id": "86918494-491a-4075-8987-359f987bd4ed",
+  "issue_id": "",
+  "kind": "autopilot",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": {
+   "output": "Opened 3 patch-update PRs; nothing major."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T03:00:00Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot: Nightly dependency check",
+  "usage": [
+   {
+    "cache_read_tokens": 250000,
+    "cache_write_tokens": 30000,
+    "input_tokens": 300,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 6000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-02T17:16:04Z",
+  "created_at": "2026-12-02T17:12:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-02T17:12:30Z",
+  "error": null,
+  "id": "031b88ad-ed8f-4b7c-8578-6be3308bacca",
+  "issue_id": "27fd6c25-e090-4209-8cc0-8bccc56ff7cc",
+  "issue_identifier": "NW-264",
+  "issue_title": "Triage: Feature request: Slack notifications for mentions",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T17:12:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Feature request: Slack notifications for mentions",
+  "usage": [
+   {
+    "cache_read_tokens": 126000,
+    "cache_write_tokens": 15300,
+    "input_tokens": 120,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 2700,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-02T11:55:00Z",
+  "created_at": "2026-12-02T11:30:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-02T11:30:00Z",
+  "error": null,
+  "id": "cf57cb2c-dcf2-4d28-83d9-f5e9971220be",
+  "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+  "issue_identifier": "NW-243",
+  "issue_title": "Pricing page: annual and monthly toggle",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #491 and moved NW-243 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T11:30:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Pricing page: annual and monthly toggle",
+  "usage": [
+   {
+    "cache_read_tokens": 1050000,
+    "cache_write_tokens": 127500,
+    "input_tokens": 1000,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 22500,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-02T11:20:35Z",
+  "created_at": "2026-12-02T10:43:31Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-02T10:43:31Z",
+  "error": null,
+  "id": "76d435d4-4372-4e83-8b39-40cfa64f25df",
+  "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+  "issue_identifier": "NW-250",
+  "issue_title": "Webhooks reference with payload examples",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #101 and moved NW-250 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T10:43:31Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Webhooks reference with payload examples",
+  "usage": [
+   {
+    "cache_read_tokens": 1554000,
+    "cache_write_tokens": 188700,
+    "input_tokens": 1480,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 33300,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-02T05:11:21Z",
+  "created_at": "2026-12-02T05:07:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-02T05:07:30Z",
+  "error": null,
+  "id": "e752a7d3-75d3-44c5-8276-baed1319ac9a",
+  "issue_id": "d69ff15e-c113-4bf8-8d73-da80c73edac4",
+  "issue_identifier": "NW-261",
+  "issue_title": "Triage: Mentions autocomplete is slow in large workspaces",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T05:07:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Mentions autocomplete is slow in large workspaces",
+  "usage": [
+   {
+    "cache_read_tokens": 126000,
+    "cache_write_tokens": 15300,
+    "input_tokens": 120,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 2700,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-02T03:11:00Z",
+  "created_at": "2026-12-02T03:00:00Z",
+  "dispatched_at": "2026-12-02T03:00:00Z",
+  "error": null,
+  "id": "436fe0d6-6999-4d4b-84dc-9332e696a029",
+  "issue_id": "",
+  "kind": "autopilot",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": {
+   "output": "Opened 3 patch-update PRs; nothing major."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T03:00:00Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot: Nightly dependency check",
+  "usage": [
+   {
+    "cache_read_tokens": 250000,
+    "cache_write_tokens": 30000,
+    "input_tokens": 300,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 6000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-01T15:52:38Z",
+  "created_at": "2026-12-01T15:48:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-01T15:48:30Z",
+  "error": null,
+  "id": "5bf95c36-0e6e-43b2-8634-b58bac84782c",
+  "issue_id": "52939eee-b299-4c1c-81b5-d1a71361d666",
+  "issue_identifier": "NW-260",
+  "issue_title": "Triage: Issue links in emails point to the old domain",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-01T15:48:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Issue links in emails point to the old domain",
+  "usage": [
+   {
+    "cache_read_tokens": 168000,
+    "cache_write_tokens": 20400,
+    "input_tokens": 160,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 3600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "chat_session_id": "c5b6ce91-eafb-4340-8f35-41c77f8d237d",
+  "completed_at": "2026-12-01T14:04:00Z",
+  "created_at": "2026-12-01T14:00:00Z",
+  "dispatched_at": "2026-12-01T14:00:00Z",
+  "error": null,
+  "id": "35c31811-9e6e-4b65-8064-24f0740ebfcf",
+  "issue_id": "",
+  "kind": "chat",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-12-01T14:00:00Z",
+  "status": "completed",
+  "trigger_summary": "Can you check the new pricing page for contrast problems?",
+  "usage": [],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-01T08:48:40Z",
+  "created_at": "2026-12-01T08:48:00Z",
+  "dispatched_at": "2026-12-01T08:48:00Z",
+  "error": "GitHub API returned 502 while fetching the issue",
+  "failure_reason": "agent_error",
+  "id": "6c4d7242-cbe5-497b-84e6-bd993e0f37a4",
+  "issue_id": "",
+  "kind": "autopilot",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-01T08:48:00Z",
+  "status": "failed",
+  "trigger_summary": "Autopilot: Triage new issues",
+  "usage": [
+   {
+    "cache_read_tokens": 250000,
+    "cache_write_tokens": 30000,
+    "input_tokens": 300,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 6000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-01T03:07:00Z",
+  "created_at": "2026-12-01T03:00:00Z",
+  "dispatched_at": "2026-12-01T03:00:00Z",
+  "error": null,
+  "id": "14147da4-248d-4683-8603-b83329d92a07",
+  "issue_id": "",
+  "kind": "autopilot",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": {
+   "output": "Opened 3 patch-update PRs; nothing major."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-01T03:00:00Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot: Nightly dependency check",
+  "usage": [
+   {
+    "cache_read_tokens": 250000,
+    "cache_write_tokens": 30000,
+    "input_tokens": 300,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 6000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-01T01:19:55Z",
+  "created_at": "2026-12-01T01:15:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-01T01:15:30Z",
+  "error": null,
+  "id": "089fc17d-156d-40c6-87c5-43ff04452d99",
+  "issue_id": "dc51448a-9458-453e-8fa6-1b0240c6523b",
+  "issue_identifier": "NW-256",
+  "issue_title": "Triage: Feature request: bulk edit due dates",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-01T01:15:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Feature request: bulk edit due dates",
+  "usage": [
+   {
+    "cache_read_tokens": 168000,
+    "cache_write_tokens": 20400,
+    "input_tokens": 160,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 3600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-11-30T09:33:12Z",
+  "created_at": "2026-11-30T09:28:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-30T09:28:30Z",
+  "error": null,
+  "id": "9b36b11a-0bd7-437e-85d9-8e3acaf7e66b",
+  "issue_id": "39a6ccd1-1e53-4cf1-80d9-47dc9d91593a",
+  "issue_identifier": "NW-252",
+  "issue_title": "Triage: Board columns reset their width after reload",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-30T09:28:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Board columns reset their width after reload",
+  "usage": [
+   {
+    "cache_read_tokens": 168000,
+    "cache_write_tokens": 20400,
+    "input_tokens": 160,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 3600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-11-30T08:02:00Z",
+  "created_at": "2026-11-30T08:00:00Z",
+  "dispatched_at": "2026-11-30T08:00:00Z",
+  "error": "runtime went offline mid-run",
+  "failure_reason": "agent_error",
+  "id": "8bccb474-a9d5-451f-8998-3726a8c32ba8",
+  "issue_id": "",
+  "kind": "autopilot",
+  "max_attempts": 1,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-30T08:00:00Z",
+  "status": "failed",
+  "trigger_summary": "Autopilot: Weekly changelog draft",
+  "usage": [
+   {
+    "cache_read_tokens": 250000,
+    "cache_write_tokens": 30000,
+    "input_tokens": 300,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 6000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-30T06:03:55Z",
+  "created_at": "2026-11-30T05:54:24Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-30T05:54:24Z",
+  "error": null,
+  "id": "07464bc4-de80-4ceb-8be9-eb935556e47c",
+  "issue_id": "dd47410d-786f-498f-853c-ef52f7689a90",
+  "issue_identifier": "NW-247",
+  "issue_title": "Monthly revenue report for finance",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #148 and moved NW-247 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-30T05:54:24Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Monthly revenue report for finance",
+  "usage": [
+   {
+    "cache_read_tokens": 378000,
+    "cache_write_tokens": 45900,
+    "input_tokens": 360,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 8100,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-30T05:26:59Z",
+  "created_at": "2026-11-30T05:01:10Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-30T05:01:10Z",
+  "error": null,
+  "id": "bb077aea-ba2d-4751-8bfa-1ef4c403ccf8",
+  "issue_id": "ca3ed8bd-1b52-4dd7-8b05-76acd7160e1b",
+  "issue_identifier": "NW-228",
+  "issue_title": "Style guide for docs contributors",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #100 and moved NW-228 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-30T05:01:10Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Style guide for docs contributors",
+  "usage": [
+   {
+    "cache_read_tokens": 1050000,
+    "cache_write_tokens": 127500,
+    "input_tokens": 1000,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 22500,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

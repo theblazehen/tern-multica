@@ -1,0 +1,53 @@
+[
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-10-22T07:15:57Z",
+  "id": "15336ae7-806c-49d7-87d1-9a4c4d5d426f",
+  "issue_id": "f281a2b1-5030-41d6-8bb4-697ea6146574",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-22T07:15:57Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "author_type": "member",
+  "content": "Good question. Let's decide in standup.",
+  "created_at": "2026-10-22T10:05:00Z",
+  "id": "3d3aad48-482b-4f0d-8baf-35f9176f2912",
+  "issue_id": "f281a2b1-5030-41d6-8bb4-697ea6146574",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-22T10:05:00Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "author_type": "member",
+  "content": "Fixed and verified on staging. Closing.",
+  "created_at": "2026-10-22T17:02:30Z",
+  "id": "a349e285-81d5-4652-823e-80eec393a6a3",
+  "issue_id": "f281a2b1-5030-41d6-8bb4-697ea6146574",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-22T17:02:30Z"
+ }
+]

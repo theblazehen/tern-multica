@@ -1,0 +1,108 @@
+#:schema https://mise.jdx.dev/schema/mise.json
+# Developer tooling and tasks. `mise install` fetches the pinned tools; `mise tasks` lists the tasks.
+# CI pins the same tool versions (.github/workflows/ci.yml): bump both together.
+
+[tools]
+go = "1.27.4"
+golangci-lint = "2.15.0"
+actionlint = "1.7.12"
+gitleaks = "8.30.1"
+goreleaser = "2.20.4"
+"go:golang.org/x/vuln/cmd/govulncheck" = "1.10.0"
+
+[tasks.fmt]
+description = "Format all Go sources"
+run = "gofmt -w ."
+
+[tasks."fmt:check"]
+description = "Fail if any Go source is not gofmt-clean"
+run = '''
+out=$(gofmt -l .)
+if [ -n "$out" ]; then echo "not gofmt-clean:"; echo "$out"; exit 1; fi
+'''
+
+[tasks.vet]
+description = "go vet"
+run = "go vet ./..."
+
+[tasks.lint]
+description = "golangci-lint (config: .golangci.yml)"
+run = "golangci-lint run ./..."
+
+[tasks.test]
+description = "Unit tests with the race detector (needs cgo)"
+env = { CGO_ENABLED = "1" }
+run = "go test -race -timeout 15m ./..."
+
+[tasks."test:quick"]
+description = "Unit tests without the race detector"
+run = "go test ./..."
+
+[tasks.cover]
+description = "Tests with coverage; writes out/coverage.out and out/coverage.html"
+run = '''
+mkdir -p out
+go test -timeout 15m -coverprofile=out/coverage.out ./...
+go tool cover -func=out/coverage.out | tail -n 1
+go tool cover -html=out/coverage.out -o out/coverage.html
+'''
+
+[tasks.tidy]
+description = "Fail if go.mod/go.sum are not tidy"
+run = "go mod tidy -diff"
+
+[tasks.vuln]
+description = "govulncheck against the Go vulnerability database"
+run = "govulncheck ./..."
+
+[tasks.actionlint]
+description = "Lint the GitHub Actions workflows"
+run = "actionlint"
+
+[tasks.secrets]
+description = "Scan the git history and working tree for secrets"
+run = "gitleaks git --redact --no-banner . && gitleaks dir --redact --no-banner ."
+
+[tasks.build]
+description = "Build bin/tern-multica for this machine"
+env = { CGO_ENABLED = "0" }
+run = "go build -trimpath -o bin/ ./cmd/tern-multica"
+
+[tasks.build-all]
+description = "Cross-compile release-style binaries into dist/<os>_<arch>/"
+env = { CGO_ENABLED = "0" }
+run = '''
+version=$(git describe --tags --always --dirty 2>/dev/null || echo dev)
+for target in linux/amd64 linux/arm64 darwin/amd64 darwin/arm64 windows/amd64; do
+  goos=${target%/*}; goarch=${target#*/}
+  echo "building $goos/$goarch"
+  GOOS=$goos GOARCH=$goarch go build -trimpath \
+    -ldflags "-s -w -X github.com/theblazehen/tern-multica/internal/cli.version=$version" \
+    -o "dist/${goos}_${goarch}/" ./cmd/tern-multica
+done
+'''
+
+[tasks.release-check]
+description = "Validate .goreleaser.yaml and build a local snapshot release into dist/"
+run = "goreleaser check && goreleaser release --snapshot --clean"
+
+[tasks.demo]
+description = "Run against the synthetic demo workspace (no server, no token); pass extra flags after --"
+run = "go run ./cmd/tern-multica --source fixture:fixtures/demo"
+
+[tasks.gen-demo]
+description = "Regenerate the synthetic demo fixture in fixtures/demo"
+run = "go run ./tools/gendemo"
+
+[tasks.screenshots]
+description = "Shoot the README screenshots from the demo fixture into docs/images (needs Tern, uv, ImageMagick 7; TERN_BIN if tern is not on PATH)"
+depends = ["build"]
+run = "python3 tools/screenshots/scenes.py && python3 tools/screenshots/publish.py"
+
+[tasks.doctor]
+description = "Check the Multica server, token, workspace and Tern connection"
+run = "go run ./cmd/tern-multica doctor"
+
+[tasks.ci]
+description = "Run the CI checks that do not need the network"
+depends = ["fmt:check", "vet", "lint", "tidy", "test"]

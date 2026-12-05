@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 262,
+   "author_login": "northwind-bot",
+   "branch": "nw-125-convert-remaining-png-illustrations-t",
+   "changed_files": 6,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-14T10:59:34Z",
+   "deletions": 105,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/485",
+   "id": "cd5d9313-6799-4e75-8e3c-8cde84724873",
+   "link_source": "branch",
+   "merged_at": "2026-11-14T10:59:34Z",
+   "number": 485,
+   "pr_created_at": "2026-11-14T10:13:38Z",
+   "pr_updated_at": "2026-11-14T10:59:34Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Convert remaining PNG illustrations to SVG",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

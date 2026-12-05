@@ -1,0 +1,93 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-13T08:47:08Z",
+  "details": {},
+  "id": "2320a388-7c5c-4890-85ca-c9300cc0e0f5",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-13T08:48:08Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "556c1cf2-e55e-4fad-8f39-13d418d6a20d",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can we ship this without the settings toggle first?",
+  "created_at": "2026-09-23T07:29:11Z",
+  "id": "ec9ff906-dc25-4835-89a2-45b00a8451ca",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-23T07:29:11Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Good question. Let's decide in standup.",
+  "created_at": "2026-09-23T08:21:05Z",
+  "id": "9eb8df96-fb2e-4411-89bd-d102f86a32d4",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-23T08:21:05Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-26T00:17:18Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "f3c5e411-dee1-4cd0-8a97-0ee4057f1586",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-10-14T23:16:04Z",
+  "id": "4dd94dc2-a6fe-412a-8b30-87f4e760e61d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-14T23:16:04Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-14T23:32:34Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "d9362b84-813f-4662-8b5d-028a5e5c3b46",
+  "type": "activity"
+ }
+]

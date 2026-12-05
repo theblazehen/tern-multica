@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 271,
+   "author_login": "northwind-bot",
+   "branch": "nw-73-clean-up-test-customers-in-the-sandbo",
+   "changed_files": 5,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-10-27T20:41:51Z",
+   "deletions": 76,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/billing/pull/143",
+   "id": "df406394-9016-4e0d-8c01-19c3a5da23cf",
+   "link_source": "branch",
+   "merged_at": "2026-10-27T20:41:51Z",
+   "number": 143,
+   "pr_created_at": "2026-10-27T16:01:56Z",
+   "pr_updated_at": "2026-10-27T20:41:51Z",
+   "provider": "github",
+   "repo_name": "billing",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Clean up test customers in the sandbox account",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

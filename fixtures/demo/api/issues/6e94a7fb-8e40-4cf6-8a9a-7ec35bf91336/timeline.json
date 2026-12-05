@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-20T01:28:17Z",
+  "details": {},
+  "id": "0a030595-5c18-4cb3-870b-daf084b2ee5b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-20T01:29:17Z",
+  "details": {
+   "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "to_type": "member"
+  },
+  "id": "b0a02c20-0d24-40d3-835d-85d742ce0844",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-26T21:52:57Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "6e61b229-c500-46ad-8464-690bc5d344be",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-11-06T04:20:12Z",
+  "id": "57986a85-8578-4b4a-821a-c2ca4dac8250",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-06T04:20:12Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-06T04:29:57Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "3a65d40f-d6fe-4963-88e5-e9a16cbbbeca",
+  "type": "activity"
+ }
+]

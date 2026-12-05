@@ -1,0 +1,62 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-12-02T18:00:00Z",
+  "details": {},
+  "id": "a8f447da-3149-41e6-8a11-c141c2182525",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-12-02T18:01:00Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "c4afd988-17d6-47dc-8e56-48fccab1c681",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T13:10:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "4f024be8-2e55-4a32-8fb7-890a07bd8caa",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T13:25:00Z",
+  "details": {},
+  "id": "14098a25-c4f3-4f15-8224-790b1f2557ca",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: the export role has no access to the `finance` schema. I stopped before writing anything.\n\n```sql\nGRANT USAGE ON SCHEMA finance TO warehouse_export;\nGRANT SELECT ON ALL TABLES IN SCHEMA finance TO warehouse_export;\n```\n\nCan someone with admin rights run this? I'll retry afterwards.",
+  "created_at": "2026-12-03T13:26:00Z",
+  "id": "99dbd55a-6a07-44e5-8266-813eed8dd5d2",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-03T13:26:00Z"
+ }
+]

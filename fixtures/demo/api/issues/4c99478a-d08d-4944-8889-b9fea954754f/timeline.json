@@ -1,0 +1,37 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T14:00:00Z",
+  "details": {},
+  "id": "6cae3dc9-7182-433c-80f7-efdb9236b118",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T14:01:00Z",
+  "details": {
+   "to_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "to_type": "member"
+  },
+  "id": "ba318a49-73b1-4352-8c32-27ca342bc1e6",
+  "type": "activity"
+ },
+ {
+  "action": "due_date_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T14:30:00Z",
+  "details": {
+   "to": "2026-12-02"
+  },
+  "id": "7f490917-097c-49a8-8dad-036663437f37",
+  "type": "activity"
+ }
+]

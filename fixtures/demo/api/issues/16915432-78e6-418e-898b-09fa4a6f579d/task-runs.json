@@ -1,0 +1,85 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-14T19:40:00Z",
+  "created_at": "2026-11-14T19:22:20Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-14T19:22:20Z",
+  "error": null,
+  "id": "a75c1cb9-27ec-4c9a-837e-349f4b3b3d12",
+  "issue_id": "16915432-78e6-418e-898b-09fa4a6f579d",
+  "issue_identifier": "NW-56",
+  "issue_title": "Broken link checker in CI",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #91 and moved NW-56 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-14T19:22:20Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Broken link checker in CI",
+  "usage": [
+   {
+    "cache_read_tokens": 714000,
+    "cache_write_tokens": 86700,
+    "input_tokens": 680,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 15300,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-14T04:36:44Z",
+  "created_at": "2026-11-14T04:34:25Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-14T04:34:25Z",
+  "error": "tests failed: 2 failing in the affected package",
+  "failure_reason": "agent_error",
+  "id": "34de5b23-0f64-49b8-878a-63f41c99a11f",
+  "issue_id": "16915432-78e6-418e-898b-09fa4a6f579d",
+  "issue_identifier": "NW-56",
+  "issue_title": "Broken link checker in CI",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-14T04:34:25Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Broken link checker in CI",
+  "usage": [
+   {
+    "cache_read_tokens": 84000,
+    "cache_write_tokens": 10200,
+    "input_tokens": 80,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 1800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

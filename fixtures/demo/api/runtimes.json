@@ -1,0 +1,62 @@
+[
+ {
+  "created_at": "2026-08-25T14:00:00Z",
+  "custom_name": null,
+  "daemon_id": "62463b93-a134-42bd-8f15-342e345defac",
+  "device_info": "build-01 · claude/2.3.0",
+  "id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "last_seen_at": "2026-12-03T13:59:40Z",
+  "launch_header": "claude -p --output-format stream-json",
+  "max_concurrent_tasks": null,
+  "metadata": {
+   "capabilities": [
+    "skill-bundles-v1",
+    "local-worktree-v1",
+    "rpc-v1"
+   ],
+   "cli_version": "0.13.0",
+   "launched_by": "",
+   "version": "claude/2.3.0"
+  },
+  "name": "Claude Code (build-01)",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "profile_id": null,
+  "provider": "claude",
+  "runtime_mode": "local",
+  "shared_with": [],
+  "status": "online",
+  "updated_at": "2026-12-03T13:59:40Z",
+  "visibility": "public",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "created_at": "2026-09-30T14:00:00Z",
+  "custom_name": null,
+  "daemon_id": "1417b87b-d09f-4d36-8864-90197afaa9db",
+  "device_info": "design-mac · codex/0.58.0",
+  "id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "last_seen_at": "2026-12-03T13:59:40Z",
+  "launch_header": "codex exec --json",
+  "max_concurrent_tasks": null,
+  "metadata": {
+   "capabilities": [
+    "skill-bundles-v1",
+    "local-worktree-v1",
+    "rpc-v1"
+   ],
+   "cli_version": "0.13.0",
+   "launched_by": "",
+   "version": "codex/0.58.0"
+  },
+  "name": "Codex (design-mac)",
+  "owner_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "profile_id": null,
+  "provider": "codex",
+  "runtime_mode": "local",
+  "shared_with": [],
+  "status": "online",
+  "updated_at": "2026-12-03T13:59:40Z",
+  "visibility": "public",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

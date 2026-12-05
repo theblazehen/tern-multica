@@ -1,0 +1,116 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-08T11:28:48Z",
+  "details": {},
+  "id": "2d34f8ff-2f2d-4ab6-8caa-f83dab4723ed",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-08T11:29:48Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "bed42780-dec2-4d37-88c2-76417d374bc2",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-18T21:26:42Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "eb0132c0-3cee-4ac4-88e5-8ce03a1f8d4a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-29T07:24:37Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "0a5847ba-1f09-48d4-8250-20e73da4cc2b",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can reproduce on staging with the steps above.",
+  "created_at": "2026-10-01T06:14:32Z",
+  "id": "799fc4b1-a42d-4811-86cc-6ae350f9922e",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-01T06:14:32Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-04T11:47:22Z",
+  "details": {},
+  "id": "caec5d9b-0472-421e-8073-dfa2aa5482a5",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#861](https://github.com/northwind-demo/platform/pull/861).\n\n**Changes**\n- Attachment uploads over 25 MB fail without an error\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-10-04T11:48:22Z",
+  "id": "9606a921-1cf7-4ba4-8e8b-e0905e9759f8",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-04T11:48:22Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Approved. Please squash before merging.",
+  "created_at": "2026-10-04T12:21:34Z",
+  "id": "d727120e-3713-4d35-8719-cdff3c18a005",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-04T12:21:34Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-04T12:23:34Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "c5fb1f02-af5b-4f94-82f8-25497e937e20",
+  "type": "activity"
+ }
+]

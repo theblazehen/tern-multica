@@ -1,0 +1,149 @@
+[
+ {
+  "created_at": "2026-11-03T14:00:00Z",
+  "definition_version": 1,
+  "display": {
+   "grouping": "status",
+   "sortBy": "updated_at",
+   "sortDirection": "asc",
+   "viewMode": "list"
+  },
+  "id": "c57eac92-47a9-4749-80e8-fbc89b80ec12",
+  "name": "Waiting on review",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "query": {
+   "statusFilters": [
+    "in_review",
+    "blocked"
+   ]
+  },
+  "revision": 1,
+  "scope_id": null,
+  "scope_type": "workspace",
+  "scope_variant": null,
+  "updated_at": "2026-11-30T14:00:00Z",
+  "visibility": "workspace",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "created_at": "2026-11-03T14:00:00Z",
+  "definition_version": 1,
+  "display": {
+   "grouping": "status",
+   "sortBy": "priority",
+   "sortDirection": "asc",
+   "viewMode": "board"
+  },
+  "id": "cf0b159f-435f-4d09-8a1b-6377138b8a3e",
+  "name": "Agent work in flight",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "query": {
+   "assigneeFilters": [
+    {
+     "id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+     "type": "agent"
+    },
+    {
+     "id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+     "type": "agent"
+    }
+   ],
+   "statusFilters": [
+    "in_progress",
+    "in_review",
+    "blocked"
+   ]
+  },
+  "revision": 1,
+  "scope_id": null,
+  "scope_type": "workspace",
+  "scope_variant": "agents",
+  "updated_at": "2026-11-30T14:00:00Z",
+  "visibility": "workspace",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "created_at": "2026-11-03T14:00:00Z",
+  "definition_version": 1,
+  "display": {
+   "sortBy": "due_date",
+   "sortDirection": "asc",
+   "viewMode": "list"
+  },
+  "id": "05f2874d-cd10-41f2-8ce1-78e0a4f4301f",
+  "name": "My open work",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "query": {
+   "negatedFilters": [
+    "status"
+   ],
+   "statusFilters": [
+    "done",
+    "cancelled"
+   ]
+  },
+  "revision": 1,
+  "scope_id": null,
+  "scope_type": "my",
+  "scope_variant": "assigned",
+  "updated_at": "2026-11-30T14:00:00Z",
+  "visibility": "private",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "created_at": "2026-11-03T14:00:00Z",
+  "definition_version": 1,
+  "display": {
+   "grouping": "priority",
+   "sortBy": "priority",
+   "sortDirection": "asc",
+   "viewMode": "list"
+  },
+  "id": "df7a580a-61d6-4d20-88d0-26aba8da4dbb",
+  "name": "Customer bugs",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "query": {
+   "labelFilters": [
+    "97db68a8-a449-4e18-8f88-3c647528d1e1"
+   ],
+   "negatedFilters": [
+    "status"
+   ],
+   "statusFilters": [
+    "done",
+    "cancelled"
+   ]
+  },
+  "revision": 1,
+  "scope_id": null,
+  "scope_type": "workspace",
+  "scope_variant": null,
+  "updated_at": "2026-11-30T14:00:00Z",
+  "visibility": "workspace",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "created_at": "2026-11-03T14:00:00Z",
+  "definition_version": 1,
+  "display": {
+   "grouping": "status",
+   "showSubIssues": true,
+   "sortBy": "position",
+   "viewMode": "board"
+  },
+  "id": "d9348d68-0ec6-40a2-8378-6f5fca069f3f",
+  "name": "Website relaunch board",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "query": {
+   "dueDateFilters": [],
+   "labelFilters": []
+  },
+  "revision": 1,
+  "scope_id": "2423259a-3d4b-461f-8253-47880fa61881",
+  "scope_type": "project",
+  "scope_variant": null,
+  "updated_at": "2026-11-30T14:00:00Z",
+  "visibility": "workspace",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

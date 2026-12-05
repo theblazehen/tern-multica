@@ -1,0 +1,48 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T08:00:00Z",
+  "details": {},
+  "id": "2f0364db-b524-449b-82b3-1c1daf1db9ef",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T08:12:10Z",
+  "details": {},
+  "id": "81309728-4062-4967-860d-8ae868713484",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T08:48:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "0d485d97-2444-449e-88af-2287ef19a8f0",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T10:00:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "e05ba184-e2b1-4b3c-868f-51f0c7b479e6",
+  "type": "activity"
+ }
+]

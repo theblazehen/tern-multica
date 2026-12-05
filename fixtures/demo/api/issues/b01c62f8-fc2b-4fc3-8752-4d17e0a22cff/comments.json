@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#140](https://github.com/northwind-demo/billing/pull/140).\n\n**Changes**\n- Usage-based add-on for agent runs\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/billing/payments\t1.903s\n```",
+  "created_at": "2026-11-05T22:00:55Z",
+  "id": "a2d695e1-d745-4d7f-8ddf-9ef779122dc0",
+  "issue_id": "b01c62f8-fc2b-4fc3-8752-4d17e0a22cff",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "08817bef-6ff1-4bbf-8ae0-00785779a0d4",
+  "type": "comment",
+  "updated_at": "2026-11-05T22:00:55Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Approved. Please squash before merging.",
+  "created_at": "2026-11-05T22:10:24Z",
+  "id": "1d5c196f-5a80-4d1c-8e0b-ece87f986d8f",
+  "issue_id": "b01c62f8-fc2b-4fc3-8752-4d17e0a22cff",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-05T22:10:24Z"
+ }
+]

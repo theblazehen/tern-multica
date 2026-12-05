@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-06T20:10:00Z",
+  "created_at": "2026-11-06T19:51:29Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-06T19:51:29Z",
+  "error": null,
+  "id": "ffd54b19-82b2-4f52-8357-aee33d535eac",
+  "issue_id": "1246a4c9-feb3-412a-8953-eed8bfd33bbb",
+  "issue_identifier": "NW-46",
+  "issue_title": "Screenshots refresh for the new UI",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #90 and moved NW-46 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-06T19:51:29Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Screenshots refresh for the new UI",
+  "usage": [
+   {
+    "cache_read_tokens": 756000,
+    "cache_write_tokens": 91800,
+    "input_tokens": 720,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 16200,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

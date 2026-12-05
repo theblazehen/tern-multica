@@ -1,0 +1,61 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-19T14:00:00Z",
+  "details": {},
+  "id": "1a63aef9-6a82-4715-8d31-d8272fe39cc9",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-19T14:01:00Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "9e407694-d3d3-4e03-8916-4c74d95c1669",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-22T02:00:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "3ebcc1fb-5fc5-4f4b-8477-cd4d9d525599",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-24T13:56:00Z",
+  "details": {},
+  "id": "b4b45587-3d13-4041-814d-ca6cdb41485e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-24T14:00:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "f288ae60-731b-4ee8-88c5-424a59d6173a",
+  "type": "activity"
+ }
+]

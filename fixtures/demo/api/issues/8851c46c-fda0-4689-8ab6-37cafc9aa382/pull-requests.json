@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 376,
+   "author_login": "northwind-bot",
+   "branch": "nw-42-ship-the-v2-onboarding-flow",
+   "changed_files": 7,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": null,
+   "deletions": 83,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/512",
+   "id": "d2849167-16df-4e05-82cc-7c43a77ce418",
+   "link_source": "branch",
+   "merged_at": null,
+   "number": 512,
+   "pr_created_at": "2026-12-03T11:57:00Z",
+   "pr_updated_at": "2026-12-03T11:57:00Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "open",
+   "title": "Ship the v2 onboarding flow",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

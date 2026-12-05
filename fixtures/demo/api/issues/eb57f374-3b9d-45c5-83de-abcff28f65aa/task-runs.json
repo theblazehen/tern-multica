@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-10T14:11:42Z",
+  "created_at": "2026-10-10T13:59:28Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-10T13:59:28Z",
+  "error": null,
+  "id": "8c5d2a48-3a58-4264-864a-3f428d9cd4d6",
+  "issue_id": "eb57f374-3b9d-45c5-83de-abcff28f65aa",
+  "issue_identifier": "NW-6",
+  "issue_title": "Move the marketing site to the new component library",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #470 and moved NW-6 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-10T13:59:28Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Move the marketing site to the new component library",
+  "usage": [
+   {
+    "cache_read_tokens": 504000,
+    "cache_write_tokens": 61200,
+    "input_tokens": 480,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 10800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

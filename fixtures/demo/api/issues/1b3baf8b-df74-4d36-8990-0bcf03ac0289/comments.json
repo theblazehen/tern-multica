@@ -1,0 +1,19 @@
+[
+ {
+  "attachments": [],
+  "author_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "author_type": "member",
+  "content": "Fixed and verified on staging. Closing.",
+  "created_at": "2026-11-21T02:59:33Z",
+  "id": "fd36c70f-6f2b-4db5-80ea-7a24f00e17f6",
+  "issue_id": "1b3baf8b-df74-4d36-8990-0bcf03ac0289",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-21T02:59:33Z"
+ }
+]

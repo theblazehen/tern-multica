@@ -1,0 +1,39 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-22T16:27:58Z",
+  "details": {},
+  "id": "590300e6-fe76-4025-8e82-dd04b6572838",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-22T16:28:58Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "49071024-946a-42ae-877f-4281330f4a7c",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-11-06T12:43:30Z",
+  "id": "6e75cb14-f3a7-4585-87dc-628d80642e7a",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-06T12:43:30Z"
+ }
+]

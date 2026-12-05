@@ -1,0 +1,17 @@
+{
+ "resources": [
+  {
+   "created_at": "2026-09-08T14:00:00Z",
+   "id": "bf348d98-ae44-438d-807a-4ef6065d2960",
+   "label": null,
+   "position": 0,
+   "project_id": "758c6fff-1c1a-47fc-8a24-0895f42af595",
+   "resource_ref": {
+    "ref": "main",
+    "url": "https://github.com/northwind-demo/mobile"
+   },
+   "resource_type": "github_repo"
+  }
+ ],
+ "total": 1
+}

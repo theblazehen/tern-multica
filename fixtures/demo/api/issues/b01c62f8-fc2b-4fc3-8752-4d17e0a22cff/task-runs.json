@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-05T21:59:55Z",
+  "created_at": "2026-11-05T21:32:07Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-05T21:32:07Z",
+  "error": null,
+  "id": "08817bef-6ff1-4bbf-8ae0-00785779a0d4",
+  "issue_id": "b01c62f8-fc2b-4fc3-8752-4d17e0a22cff",
+  "issue_identifier": "NW-32",
+  "issue_title": "Usage-based add-on for agent runs",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #140 and moved NW-32 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-05T21:32:07Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Usage-based add-on for agent runs",
+  "usage": [
+   {
+    "cache_read_tokens": 1134000,
+    "cache_write_tokens": 137700,
+    "input_tokens": 1080,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 24300,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

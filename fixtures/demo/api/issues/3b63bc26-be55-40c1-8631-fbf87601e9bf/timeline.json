@@ -1,0 +1,64 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-09T02:42:55Z",
+  "details": {},
+  "id": "c7e859e5-e898-4f0b-81a9-dd5dfaf60260",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-09T02:43:55Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "22b9aac5-9291-4c05-8423-492b440f0437",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-17T21:00:31Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "bae11294-01d0-4f98-86ba-d0acbca440f9",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-26T15:18:07Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "5b55a5a7-ef8d-43d5-84e3-6f21de783f5c",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-31T00:26:55Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "85c48764-bb71-4ad7-8560-6192c519871e",
+  "type": "activity"
+ }
+]

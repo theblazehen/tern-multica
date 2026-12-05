@@ -1,0 +1,42 @@
+[
+ {
+  "avatar_url": null,
+  "created_at": "2026-08-05T14:00:00Z",
+  "email": "",
+  "id": "bf534e48-94a8-416e-8a47-692716f26dee",
+  "name": "Maya Chen",
+  "role": "owner",
+  "user_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "avatar_url": null,
+  "created_at": "2026-08-06T14:00:00Z",
+  "email": "",
+  "id": "ca82cbe2-c27f-451d-845c-aab5ff836a76",
+  "name": "Tomas Berg",
+  "role": "admin",
+  "user_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "avatar_url": null,
+  "created_at": "2026-08-13T14:00:00Z",
+  "email": "",
+  "id": "e809eab2-ac08-498e-8b7d-96234c6c0293",
+  "name": "Priya Nair",
+  "role": "member",
+  "user_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "avatar_url": null,
+  "created_at": "2026-08-29T14:00:00Z",
+  "email": "",
+  "id": "9a001fc8-7ee0-4f9c-8b7c-c1e05cb13e7e",
+  "name": "Sam Okafor",
+  "role": "member",
+  "user_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

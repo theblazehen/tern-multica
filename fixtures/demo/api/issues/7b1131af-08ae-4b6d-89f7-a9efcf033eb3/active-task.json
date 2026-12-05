@@ -1,0 +1,44 @@
+{
+ "tasks": [
+  {
+   "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "attempt": 1,
+   "attribution": {
+    "initiator": {
+     "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+     "name": "Sam Okafor"
+    },
+    "precise": true,
+    "source": "direct_human"
+   },
+   "completed_at": null,
+   "created_at": "2026-12-03T13:28:00Z",
+   "delivered_comment_ids": [],
+   "dispatched_at": "2026-12-03T13:28:00Z",
+   "error": null,
+   "id": "85025ac4-6e3f-4bb6-83b1-60525f33fd89",
+   "issue_id": "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+   "issue_identifier": "NW-268",
+   "issue_title": "Fix crash when opening a deep link while logged out",
+   "kind": "assignment",
+   "max_attempts": 2,
+   "priority": 0,
+   "result": null,
+   "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+   "started_at": "2026-12-03T13:28:00Z",
+   "status": "running",
+   "trigger_summary": "Assigned: Fix crash when opening a deep link while logged out",
+   "usage": [
+    {
+     "cache_read_tokens": 1344000,
+     "cache_write_tokens": 163200,
+     "input_tokens": 1280,
+     "model": "anthropic/claude-sonnet-4-5",
+     "output_tokens": 28800,
+     "provider": "claude"
+    }
+   ],
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

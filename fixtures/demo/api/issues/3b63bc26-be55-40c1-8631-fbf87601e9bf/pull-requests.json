@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 294,
+   "author_login": "tomas",
+   "branch": "nw-80-retire-the-v1-rest-endpoints",
+   "changed_files": 3,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-10-31T00:26:55Z",
+   "deletions": 121,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/platform/pull/867",
+   "id": "505cebde-23cb-48b3-8a23-0222451c69d1",
+   "link_source": "branch",
+   "merged_at": "2026-10-31T00:26:55Z",
+   "number": 867,
+   "pr_created_at": "2026-10-30T23:52:44Z",
+   "pr_updated_at": "2026-10-31T00:26:55Z",
+   "provider": "github",
+   "repo_name": "platform",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Retire the v1 REST endpoints",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

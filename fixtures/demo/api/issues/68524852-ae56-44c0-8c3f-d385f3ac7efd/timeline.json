@@ -1,0 +1,64 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-29T10:49:22Z",
+  "details": {},
+  "id": "d6deb475-7c04-4ee8-89fd-bc605a8b76cb",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-29T10:50:22Z",
+  "details": {
+   "to_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "to_type": "member"
+  },
+  "id": "de7dd0c8-718e-41bd-8f67-37601091383d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-05T06:42:09Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "ef7fe0cd-bdcc-463e-8238-fc060780c7fd",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-12T02:34:56Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "c2d06ac8-29e6-4424-8c81-195ff6a5f70e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-15T12:31:20Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "1c9e7502-49e7-4c22-8692-11f63f634820",
+  "type": "activity"
+ }
+]

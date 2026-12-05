@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-25T13:36:54Z",
+  "details": {},
+  "id": "c725e9cc-ffa0-40a1-861c-cc10e3b186e7",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-25T13:37:54Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "a657c6c0-ce2c-4a45-8c5e-4c6a40976089",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-29T14:05:07Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "362d1e56-1940-456d-82a4-1b994a6c1fa5",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-02T14:33:20Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "dff14023-9ebb-47ce-8827-6dee0cb61d0b",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-04T13:59:16Z",
+  "details": {},
+  "id": "cd1363c0-927a-4f57-8c80-0de8827586b0",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#144](https://github.com/northwind-demo/billing/pull/144).\n\n**Changes**\n- Rename plan identifiers to the new names\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/billing/payments\t1.903s\n```",
+  "created_at": "2026-11-04T14:00:16Z",
+  "id": "bea79960-8881-4802-85ce-3a2e8e67fea7",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-04T14:00:16Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-11-04T14:45:26Z",
+  "id": "ec79336f-6601-4a74-82bb-f6e2615f665c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-04T14:45:26Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-04T14:47:26Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "444414a0-e8ab-4da4-8a50-596cd3952fd2",
+  "type": "activity"
+ }
+]

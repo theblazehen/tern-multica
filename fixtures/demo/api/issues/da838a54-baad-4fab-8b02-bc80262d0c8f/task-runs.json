@@ -1,0 +1,40 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-11-28T02:49:03Z",
+  "created_at": "2026-11-28T02:43:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-28T02:43:30Z",
+  "error": null,
+  "id": "ef525d22-4b4b-4124-88c0-a9f83acee394",
+  "issue_id": "da838a54-baad-4fab-8b02-bc80262d0c8f",
+  "issue_identifier": "NW-235",
+  "issue_title": "Triage: Question: can agents run on our own hardware?",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-28T02:43:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Question: can agents run on our own hardware?",
+  "usage": [
+   {
+    "cache_read_tokens": 210000,
+    "cache_write_tokens": 25500,
+    "input_tokens": 200,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 4500,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

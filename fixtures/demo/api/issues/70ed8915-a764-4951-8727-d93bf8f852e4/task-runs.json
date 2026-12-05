@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-30T01:06:38Z",
+  "created_at": "2026-10-30T01:00:22Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-30T01:00:22Z",
+  "error": null,
+  "id": "e6d50b7f-383f-48a8-8e9a-ce3d7f2f5b98",
+  "issue_id": "70ed8915-a764-4951-8727-d93bf8f852e4",
+  "issue_identifier": "NW-25",
+  "issue_title": "Preload the hero image",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #476 and moved NW-25 to In Review."
+  },
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-10-30T01:00:22Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Preload the hero image",
+  "usage": [
+   {
+    "cache_read_tokens": 252000,
+    "cache_write_tokens": 30600,
+    "input_tokens": 240,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 5400,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

@@ -1,0 +1,26 @@
+[
+ {
+  "created_at": "2026-10-24T14:00:00Z",
+  "id": "5615f3b7-cb12-44a9-8a9d-9f2a055142ae",
+  "member_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "member_type": "agent",
+  "role": "leader",
+  "squad_id": "665c0b2b-0110-4663-8f20-345d06dcfaf4"
+ },
+ {
+  "created_at": "2026-10-24T14:01:00Z",
+  "id": "8d1370e7-e46e-442e-80da-d9003c3136e6",
+  "member_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "member_type": "member",
+  "role": "on-call",
+  "squad_id": "665c0b2b-0110-4663-8f20-345d06dcfaf4"
+ },
+ {
+  "created_at": "2026-10-24T14:02:00Z",
+  "id": "eb542be2-f87f-4b8e-8aa7-07d5c36a5e96",
+  "member_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "member_type": "member",
+  "role": "backup",
+  "squad_id": "665c0b2b-0110-4663-8f20-345d06dcfaf4"
+ }
+]

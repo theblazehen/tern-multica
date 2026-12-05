@@ -1,0 +1,566 @@
+{
+ "entries": [
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-02T12:01:24Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "f82767c1-96a3-4b00-85a9-2ae92745490f",
+   "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+   "issue_identifier": "NW-250",
+   "issue_status": "done",
+   "issue_title": "Webhooks reference with payload examples"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-02T11:20:35Z",
+   "details": {},
+   "id": "4eae294d-269e-4060-896d-cc08af7cae3d",
+   "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+   "issue_identifier": "NW-250",
+   "issue_status": "done",
+   "issue_title": "Webhooks reference with payload examples"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-02T01:36:27Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "82c4af36-ff55-49f8-898b-396834ba6b26",
+   "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+   "issue_identifier": "NW-250",
+   "issue_status": "done",
+   "issue_title": "Webhooks reference with payload examples"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-12-01T14:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "f5a10b3a-eb83-40d4-8e2a-439e4c182fb9",
+   "issue_id": "ca68d164-7d6b-45b0-8d45-8b0cfe1fb1de",
+   "issue_identifier": "NW-237",
+   "issue_status": "in_review",
+   "issue_title": "Docs: quickstart for the REST API"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-01T04:46:33Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "49db2046-4605-48aa-82ec-524efb2a1a03",
+   "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+   "issue_identifier": "NW-250",
+   "issue_status": "done",
+   "issue_title": "Webhooks reference with payload examples"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-30T07:57:39Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "f9bc87f3-2406-4c09-844d-86ee25b0f1ae",
+   "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+   "issue_identifier": "NW-250",
+   "issue_status": "done",
+   "issue_title": "Webhooks reference with payload examples"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-30T07:56:39Z",
+   "details": {},
+   "id": "9d22599b-3d0a-4b74-8009-9127f631e6e0",
+   "issue_id": "b7ecfef8-2d6c-47c8-8dd4-f67a8fbf7574",
+   "issue_identifier": "NW-250",
+   "issue_status": "done",
+   "issue_title": "Webhooks reference with payload examples"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-30T05:36:10Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "8b05b679-0518-41c6-84b6-fd6528c8faa2",
+   "issue_id": "ca3ed8bd-1b52-4dd7-8b05-76acd7160e1b",
+   "issue_identifier": "NW-228",
+   "issue_status": "in_review",
+   "issue_title": "Style guide for docs contributors"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-30T05:26:59Z",
+   "details": {},
+   "id": "e6e17a35-d022-4673-870e-a1d9f8edbb3d",
+   "issue_id": "ca3ed8bd-1b52-4dd7-8b05-76acd7160e1b",
+   "issue_identifier": "NW-228",
+   "issue_status": "in_review",
+   "issue_title": "Style guide for docs contributors"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-30T02:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "dd1c0480-2491-47fb-8fe1-bcbab3715533",
+   "issue_id": "ca68d164-7d6b-45b0-8d45-8b0cfe1fb1de",
+   "issue_identifier": "NW-237",
+   "issue_status": "in_review",
+   "issue_title": "Docs: quickstart for the REST API"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-29T19:01:05Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "df51630b-7975-49e6-8cd6-308c4a1f62b8",
+   "issue_id": "5f9a2555-78e3-45b4-899f-796c9a923cd7",
+   "issue_identifier": "NW-236",
+   "issue_status": "todo",
+   "issue_title": "Search for the docs site"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-28T19:21:37Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "aa0bbb0e-0b92-4e2a-85b3-2c63db7a4eec",
+   "issue_id": "ca3ed8bd-1b52-4dd7-8b05-76acd7160e1b",
+   "issue_identifier": "NW-228",
+   "issue_status": "in_review",
+   "issue_title": "Style guide for docs contributors"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-28T14:00:00Z",
+   "details": {},
+   "id": "eef42997-5273-433c-8720-c4f0d2b93c25",
+   "issue_id": "ca68d164-7d6b-45b0-8d45-8b0cfe1fb1de",
+   "issue_identifier": "NW-237",
+   "issue_status": "in_review",
+   "issue_title": "Docs: quickstart for the REST API"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-28T04:07:23Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "db0fc845-25a7-4e68-8f26-4a5e6ef21f63",
+   "issue_id": "5f9a2555-78e3-45b4-899f-796c9a923cd7",
+   "issue_identifier": "NW-236",
+   "issue_status": "todo",
+   "issue_title": "Search for the docs site"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-28T04:06:23Z",
+   "details": {},
+   "id": "03e8391d-edd0-40bb-847d-a3bec7eb8b28",
+   "issue_id": "5f9a2555-78e3-45b4-899f-796c9a923cd7",
+   "issue_identifier": "NW-236",
+   "issue_status": "todo",
+   "issue_title": "Search for the docs site"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T11:47:57Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "44705b24-b85c-47e2-819a-e4f7cbedd867",
+   "issue_id": "8c067aac-dd1e-490e-804b-a9a67f4ad911",
+   "issue_identifier": "NW-221",
+   "issue_status": "in_progress",
+   "issue_title": "Changelog archive page"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-27T09:08:03Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "8adb089b-0a65-40d8-8f9e-a09ab9714550",
+   "issue_id": "ca3ed8bd-1b52-4dd7-8b05-76acd7160e1b",
+   "issue_identifier": "NW-228",
+   "issue_status": "in_review",
+   "issue_title": "Style guide for docs contributors"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-27T09:07:03Z",
+   "details": {},
+   "id": "4587b5dc-de37-424e-8652-284c08f4da49",
+   "issue_id": "ca3ed8bd-1b52-4dd7-8b05-76acd7160e1b",
+   "issue_identifier": "NW-228",
+   "issue_status": "in_review",
+   "issue_title": "Style guide for docs contributors"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T17:43:05Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "5263a96f-a57b-4302-8b57-b74a82870a62",
+   "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+   "issue_identifier": "NW-223",
+   "issue_status": "in_review",
+   "issue_title": "Security whitepaper"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T16:54:38Z",
+   "details": {},
+   "id": "05945276-2c38-4f11-8a6d-1e91440fd06e",
+   "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+   "issue_identifier": "NW-223",
+   "issue_status": "in_review",
+   "issue_title": "Security whitepaper"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T16:12:43Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "a7d186ca-c4d4-4a9f-8c23-9b6750555706",
+   "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+   "issue_identifier": "NW-223",
+   "issue_status": "in_review",
+   "issue_title": "Security whitepaper"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-25T14:43:20Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "a77228b8-2222-4367-8338-6b2679b5235f",
+   "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+   "issue_identifier": "NW-223",
+   "issue_status": "in_review",
+   "issue_title": "Security whitepaper"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-25T14:42:20Z",
+   "details": {},
+   "id": "fd530733-6115-4b6c-8002-8591d85320b9",
+   "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+   "issue_identifier": "NW-223",
+   "issue_status": "in_review",
+   "issue_title": "Security whitepaper"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-25T08:13:22Z",
+   "details": {},
+   "id": "3b0021a8-3236-4562-8082-e2d3965ce769",
+   "issue_id": "8c067aac-dd1e-490e-804b-a9a67f4ad911",
+   "issue_identifier": "NW-221",
+   "issue_status": "in_progress",
+   "issue_title": "Changelog archive page"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-25T07:54:40Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "f05a8ecb-c67a-4810-8567-fb64fbc4aa3a",
+   "issue_id": "4d95c329-350c-4a05-8099-8afaa7d667ed",
+   "issue_identifier": "NW-201",
+   "issue_status": "done",
+   "issue_title": "Migration guide from spreadsheets"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-24T04:54:48Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "eedff9fb-6021-4c21-8c2c-8049cd8ef67d",
+   "issue_id": "43aacf21-c38c-443e-89fe-26e496a1d0fe",
+   "issue_identifier": "NW-145",
+   "issue_status": "done",
+   "issue_title": "API reference for issues and comments"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-21T12:05:15Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "52dc2a46-139e-43ef-8b45-168925fc6b3a",
+   "issue_id": "4d95c329-350c-4a05-8099-8afaa7d667ed",
+   "issue_identifier": "NW-201",
+   "issue_status": "done",
+   "issue_title": "Migration guide from spreadsheets"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-21T11:34:52Z",
+   "details": {
+    "from": "in_progress",
+    "to": "blocked"
+   },
+   "id": "99e0142f-3c06-4124-87a1-44f2c0c00aa8",
+   "issue_id": "0153ca07-bf7a-4443-8d3b-81a148b1e8b2",
+   "issue_identifier": "NW-200",
+   "issue_status": "blocked",
+   "issue_title": "Glossary of statuses and priorities"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-20T15:25:02Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "06469751-5380-473b-8042-933693ebecab",
+   "issue_id": "bb1f3cde-8bea-4eca-8a2b-23bb68d56687",
+   "issue_identifier": "NW-146",
+   "issue_status": "done",
+   "issue_title": "Recipes: triage, release notes and on-call"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-20T14:41:57Z",
+   "details": {},
+   "id": "f1b89659-1af2-49ae-8493-85e901afaed8",
+   "issue_id": "bb1f3cde-8bea-4eca-8a2b-23bb68d56687",
+   "issue_identifier": "NW-146",
+   "issue_status": "done",
+   "issue_title": "Recipes: triage, release notes and on-call"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-19T22:40:48Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "1a2cc9a0-fd17-4cb4-8c78-9af403dddd5a",
+   "issue_id": "ddd9babd-8381-444d-8289-0badb9a87781",
+   "issue_identifier": "NW-156",
+   "issue_status": "done",
+   "issue_title": "Versioned docs for the API"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-19T22:29:21Z",
+   "details": {},
+   "id": "a984ddda-5441-408e-82e0-ad0811eb1b33",
+   "issue_id": "725c91ac-bd8c-432d-8e8b-dee13a6c01be",
+   "issue_identifier": "NW-206",
+   "issue_status": "backlog",
+   "issue_title": "Keyboard shortcuts page"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-19T21:29:13Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "25e1ab7d-4701-428a-84fb-50d80aafde40",
+   "issue_id": "0153ca07-bf7a-4443-8d3b-81a148b1e8b2",
+   "issue_identifier": "NW-200",
+   "issue_status": "blocked",
+   "issue_title": "Glossary of statuses and priorities"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-18T22:52:18Z",
+   "details": {},
+   "id": "bea3a9d0-1b22-4434-8e89-a7dc265ec5ba",
+   "issue_id": "4d95c329-350c-4a05-8099-8afaa7d667ed",
+   "issue_identifier": "NW-201",
+   "issue_status": "done",
+   "issue_title": "Migration guide from spreadsheets"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-18T07:24:33Z",
+   "details": {
+    "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "to_type": "member"
+   },
+   "id": "4e91f458-9fac-4f99-8107-c74f85e0d34c",
+   "issue_id": "0153ca07-bf7a-4443-8d3b-81a148b1e8b2",
+   "issue_identifier": "NW-200",
+   "issue_status": "blocked",
+   "issue_title": "Glossary of statuses and priorities"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-18T07:23:33Z",
+   "details": {},
+   "id": "3719249a-a32e-45c3-8376-017f8e5d6e6a",
+   "issue_id": "0153ca07-bf7a-4443-8d3b-81a148b1e8b2",
+   "issue_identifier": "NW-200",
+   "issue_status": "blocked",
+   "issue_title": "Glossary of statuses and priorities"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-16T17:48:23Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "5bd5e31b-67a4-4ff9-84f6-811633fa8102",
+   "issue_id": "ddd9babd-8381-444d-8289-0badb9a87781",
+   "issue_identifier": "NW-156",
+   "issue_status": "done",
+   "issue_title": "Versioned docs for the API"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-16T15:44:50Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "fdc0f107-4286-4211-846a-bde84cd98f4b",
+   "issue_id": "bb1f3cde-8bea-4eca-8a2b-23bb68d56687",
+   "issue_identifier": "NW-146",
+   "issue_status": "done",
+   "issue_title": "Recipes: triage, release notes and on-call"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-15T08:07:57Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "fbcba80c-2fbb-421a-8bc8-7144c29f104f",
+   "issue_id": "e76603d5-6780-4407-8d16-c317868c73fe",
+   "issue_identifier": "NW-174",
+   "issue_status": "todo",
+   "issue_title": "Dark mode makes callouts unreadable"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-14T19:53:22Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "c3b02106-9555-48d4-8c56-813f7e3db57d",
+   "issue_id": "16915432-78e6-418e-898b-09fa4a6f579d",
+   "issue_identifier": "NW-56",
+   "issue_status": "done",
+   "issue_title": "Broken link checker in CI"
+  }
+ ],
+ "next_cursor": null
+}

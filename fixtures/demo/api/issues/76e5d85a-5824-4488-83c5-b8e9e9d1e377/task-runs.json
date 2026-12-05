@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-27T23:15:34Z",
+  "created_at": "2026-11-27T22:42:35Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-27T22:42:35Z",
+  "error": null,
+  "id": "0ceba5e8-7887-41cf-8b44-59bf9e85077b",
+  "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+  "issue_identifier": "NW-217",
+  "issue_title": "Swipe to archive triggers on vertical scroll",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #218 and moved NW-217 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-27T22:42:35Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Swipe to archive triggers on vertical scroll",
+  "usage": [
+   {
+    "cache_read_tokens": 1344000,
+    "cache_write_tokens": 163200,
+    "input_tokens": 1280,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 28800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

@@ -1,0 +1,76 @@
+/* 00-theme, part 1: the web palette (packages/ui/styles/tokens.css: light :root 133-274, dark .dark
+   284-353; aliases theme-variables.css:11-89), converted to oklch/hex, set on every node so it
+   inherits. FollowTernTheme=false (theme.go). */
+.sf {
+  --mc-fg: light-dark(#09090b, #fafafa);
+  --mc-fg2: light-dark(#3f3f46, #d4d4d8);
+  --mc-muted: light-dark(#64636e, #9f9fa9);
+  --mc-faint: light-dark(#81818b, #7f7f89);
+  --mc-canvas: light-dark(#fbfbfb, #111114);
+  --mc-shell: light-dark(#f3f3f4, #0c0c0e);
+  --mc-surface: light-dark(#ffffff, #18181b);
+  --mc-raised: light-dark(#ffffff, #1e1e21);
+  --mc-hover: light-dark(#f4f4f5, #27272a);
+  --mc-sel: light-dark(#eeeef0, #2d2d31);
+  --mc-mutedbg: light-dark(#f4f4f5, #27272a);
+  --mc-line: light-dark(#e4e4e7, rgb(255 255 255 / 10%));
+  --mc-line-soft: light-dark(#ececee, rgb(255 255 255 / 6%));
+  --mc-ring: light-dark(#9f9fa9, #71717b);
+  --mc-primary: light-dark(#18181b, #e4e4e7);
+  --mc-on-primary: light-dark(#fafafa, #18181b);
+  --mc-brand: light-dark(#0070e3, #4390ee);
+  --mc-success: light-dark(#1c882d, #4aa651);
+  --mc-warning: light-dark(#dca400, #cb9400);
+  --mc-info: light-dark(#0072d5, #0f92f7);
+  --mc-danger: light-dark(#e7000b, #ff6467);
+  --mc-high: light-dark(#ec6f00, #f67f2f);
+  --mc-scroll: light-dark(rgb(0 0 0 / 10%), rgb(255 255 255 / 8%));
+  --mc-scroll-hover: light-dark(rgb(0 0 0 / 18%), rgb(255 255 255 / 18%));
+  --mc-shadow: 0 1px 2px light-dark(rgb(15 23 42 / 5%), rgb(0 0 0 / 22%)), 0 1px 1px light-dark(rgb(15 23 42 / 3%), rgb(0 0 0 / 16%));
+  --mc-pop-shadow: 0 0 0 1px var(--mc-line), 0 12px 32px -8px light-dark(rgb(15 23 42 / 14%), rgb(0 0 0 / 60%)), 0 2px 6px -2px light-dark(rgb(15 23 42 / 6%), rgb(0 0 0 / 30%));
+  --mc-row-h: 32px;
+  --mc-radius: 8px;
+
+  /* Tern's own neutral tokens, remapped so every stock kind draws in the web palette (buttons, badges,
+     tabs and table selection follow). --grad is computed on :root, so it is
+     restated: primary buttons turn the web's near-black / near-white. */
+  --t1: var(--mc-fg);
+  --t2: var(--mc-fg2);
+  --t3: var(--mc-muted);
+  --t4: var(--mc-faint);
+  --ink: var(--mc-fg);
+  --l1: light-dark(rgb(9 9 11 / 4.5%), rgb(255 255 255 / 6%));
+  --l2: var(--mc-line);
+  --l3: light-dark(#d4d4d8, rgb(255 255 255 / 15%));
+  --accent: var(--mc-brand);
+  --accent-ink: var(--mc-brand);
+  --accent-fill: light-dark(#0062c7, #1f6fd1);
+  --a1: var(--mc-primary);
+  --a2: var(--mc-primary);
+  --grad: linear-gradient(var(--mc-primary), var(--mc-primary));
+  --grad-ink: var(--mc-on-primary);
+  --card: var(--mc-surface);
+  --raise: var(--mc-raised);
+  --chip-bg: var(--mc-mutedbg);
+  --pop-bg: var(--mc-raised);
+  --tbl-head: var(--mc-canvas);
+  --sf-card-bg: var(--mc-surface);
+  --sf-neutral: var(--mc-fg);
+  --sf-muted: var(--mc-muted);
+  --sf-sel: var(--mc-sel);
+  --sf-shade: var(--mc-hover);
+  /* Tern's own text tokens (named --omp-*), set on the root (markdown headings, links, code, quotes): the web
+     draws markdown in the plain foreground with brand links. */
+  --omp-mdHeading: var(--mc-fg);
+  --omp-mdLink: var(--mc-brand);
+  --omp-mdLinkUrl: var(--mc-muted);
+  --omp-mdCode: var(--mc-fg);
+  --omp-mdCodeBlock: var(--mc-fg2);
+  --omp-mdQuote: var(--mc-muted);
+  --omp-mdQuoteBorder: var(--mc-line);
+  --omp-mdListBullet: var(--mc-faint);
+  --omp-mdHr: var(--mc-line);
+  --omp-accent: var(--mc-brand);
+  --omp-muted: var(--mc-muted);
+  --omp-dim: var(--mc-faint);
+}

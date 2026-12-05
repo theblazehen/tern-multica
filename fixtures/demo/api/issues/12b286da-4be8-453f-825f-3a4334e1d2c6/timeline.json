@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-26T14:26:43Z",
+  "details": {},
+  "id": "6ad72905-2b62-4183-8ffe-4521c63ec6e2",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-26T14:27:43Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "7e3a152c-4876-4b03-8ff4-8253179ec72f",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-29T08:12:49Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "7f394cdf-f9d9-42c6-864b-ba17300b4534",
+  "type": "activity"
+ }
+]

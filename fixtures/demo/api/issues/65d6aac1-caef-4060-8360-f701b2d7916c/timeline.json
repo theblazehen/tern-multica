@@ -1,0 +1,87 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-29T14:00:00Z",
+  "details": {},
+  "id": "0eaa1ecf-314a-41b7-8782-bb30cfa21712",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-29T14:01:00Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "af3aca4a-f4f6-49d9-85f8-31ca9b7d44d8",
+  "type": "activity"
+ },
+ {
+  "action": "due_date_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-29T14:30:00Z",
+  "details": {
+   "to": "2026-12-05"
+  },
+  "id": "727dd3ba-6d3e-4341-8d2d-4f60e9e10ed5",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-01T01:00:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "332ad392-c4bb-48ee-85d9-9f404d10ffa3",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-02T11:55:00Z",
+  "details": {},
+  "id": "cdeeb053-e01e-4c87-8c68-8969f360ae88",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-02T12:00:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "0820ad71-c7a0-4194-8944-b30c67c32e00",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "PR is up, but the lint check fails on an unrelated file (`legacy/carousel.js`). Fix it here or separately?",
+  "created_at": "2026-12-02T12:00:00Z",
+  "id": "3d746dc4-7c9e-4e02-85e3-cbcbb9777d0c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-02T12:00:00Z"
+ }
+]

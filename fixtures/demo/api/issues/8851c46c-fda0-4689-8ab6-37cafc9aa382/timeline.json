@@ -1,0 +1,187 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-25T20:53:19Z",
+  "details": {},
+  "id": "65031c61-ddb8-4c37-83c9-2c31b6b412b2",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-25T20:54:19Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "41d927a9-b999-439c-8242-582cfc1e1a32",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Kicking this off. [@Atlas](mention://agent/5aec8d8e-7eab-47f2-813a-d00364fcdca4) please break it into stages; Pixel owns the copy and illustrations.",
+  "created_at": "2026-09-25T20:55:19Z",
+  "id": "da312f4c-4961-45bf-8507-1c8138f4b325",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-25T20:55:19Z"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Split into six sub-issues over three stages. Stage 1 can start now; stage 2 waits for the welcome screen.",
+  "created_at": "2026-09-25T20:55:19Z",
+  "id": "fba01690-6f3c-4358-8a12-674d4d37d23d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-25T20:55:19Z"
+ },
+ {
+  "action": "due_date_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-25T21:23:19Z",
+  "details": {
+   "to": "2026-12-07"
+  },
+  "id": "4ae6e38d-2bdf-4600-80ff-855499dba11d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-30T04:26:39Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "cb57eba7-5524-4761-82e5-1b6c0691442e",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-03T14:22:00Z",
+  "details": {},
+  "id": "f00522a0-a192-4063-84ac-be5f1020aa2d",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Should the checklist be dismissible? Some admins will not want it.",
+  "created_at": "2026-11-13T14:00:00Z",
+  "id": "320da622-a4cb-45c5-8713-005b8f0e047d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-13T14:00:00Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Yes, with a \"Hide checklist\" item in the menu. It comes back from the help menu.",
+  "created_at": "2026-11-13T16:00:00Z",
+  "id": "1ea0b71e-5525-459d-8591-884b16dd7fe5",
+  "parent_id": "320da622-a4cb-45c5-8713-005b8f0e047d",
+  "resolved_at": "2026-11-13T16:01:00Z",
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-13T16:00:00Z"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-24T14:06:00Z",
+  "details": {},
+  "id": "c94cd183-f6e6-423c-816c-5606be1c7956",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-24T15:11:00Z",
+  "details": {},
+  "id": "6728c802-f2a1-4019-8d94-b2e669f84876",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "[@Atlas](mention://agent/5aec8d8e-7eab-47f2-813a-d00364fcdca4) all stage 2 PRs are merged, can you wrap this up for review?",
+  "created_at": "2026-12-03T11:33:00Z",
+  "id": "b10003f0-10dc-4f3b-8f06-5842d5fce181",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-03T11:33:00Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T11:58:00Z",
+  "details": {},
+  "id": "db20c393-e026-45bd-859b-0fca1a7cdc42",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T12:00:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "5554a8f8-859b-43e2-8b55-2ea06b3e5040",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Ready for review: [#512](https://github.com/northwind-demo/web/pull/512) wires the flow behind `onboarding_v2`.\n\n**What changed**\n- `OnboardingV2` replaces the empty state for workspaces created after the launch date\n- The checklist reads its steps from `onboarding/steps.ts`, so analytics (stage 3) can hook in later\n- Rollout config: 10% on day one, then 100% after 7 days\n\n**Checks**\n```\n ✓ src/onboarding/steps.test.tsx (14 tests)\n ✓ src/onboarding/Checklist.test.tsx (6 tests)\n Tests  20 passed (20)\n```\n\nStage 3 (analytics events) is still blocked on the checklist sub-issue; I left it out of this PR.",
+  "created_at": "2026-12-03T12:00:00Z",
+  "id": "d077e515-3d13-4dfb-88d1-2ac367d898e7",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-03T12:00:00Z"
+ }
+]

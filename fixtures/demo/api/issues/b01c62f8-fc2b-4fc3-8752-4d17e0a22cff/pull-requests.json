@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 257,
+   "author_login": "northwind-bot",
+   "branch": "nw-32-usage-based-add-on-for-agent-runs",
+   "changed_files": 1,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-05T22:12:24Z",
+   "deletions": 105,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/billing/pull/140",
+   "id": "4a8d0092-21c5-41e6-805e-bd2445ea7b35",
+   "link_source": "branch",
+   "merged_at": "2026-11-05T22:12:24Z",
+   "number": 140,
+   "pr_created_at": "2026-11-05T21:31:59Z",
+   "pr_updated_at": "2026-11-05T22:12:24Z",
+   "provider": "github",
+   "repo_name": "billing",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Usage-based add-on for agent runs",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

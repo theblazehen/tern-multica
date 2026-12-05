@@ -1,0 +1,126 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-15T04:59:37Z",
+  "details": {},
+  "id": "1ff1f527-90d6-4f46-8ea4-0dbfe8162917",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-15T05:00:37Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "6557569e-4917-4384-833a-8b2f305ba672",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-27T21:03:23Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "fbf40734-5086-45b6-8ad2-39a5376a3609",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-10T13:07:09Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "f1676491-003e-496c-8d58-78a642057f17",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-16T18:41:42Z",
+  "details": {},
+  "id": "23985667-4c11-4135-83d1-452af212c4b0",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: tests failed: 2 failing in the affected package. Retrying with a narrower change.",
+  "created_at": "2026-10-16T18:42:42Z",
+  "id": "bed3dc04-ae3d-453e-8478-6613e8cde0ef",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-16T18:42:42Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-16T20:44:56Z",
+  "details": {},
+  "id": "799b96a7-b365-4617-8f6d-beb96abb09c0",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#863](https://github.com/northwind-demo/platform/pull/863).\n\n**Changes**\n- Audit log misses bulk updates\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-10-16T20:45:56Z",
+  "id": "0b3c7738-41b0-4d96-8765-bc1a2e5835d6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-16T20:45:56Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-10-16T21:07:02Z",
+  "id": "9da3caa4-3f3f-44bc-8546-e1f8ef9e1c50",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-16T21:07:02Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-16T21:09:02Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "397d889d-b9f6-442b-887f-c53f43b72be0",
+  "type": "activity"
+ }
+]

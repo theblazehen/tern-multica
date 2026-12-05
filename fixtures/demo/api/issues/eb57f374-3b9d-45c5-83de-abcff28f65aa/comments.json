@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#470](https://github.com/northwind-demo/web/pull/470).\n\n**Changes**\n- Move the marketing site to the new component library\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-10-10T14:12:42Z",
+  "id": "364455e1-a72b-4284-83af-c092a46e23a7",
+  "issue_id": "eb57f374-3b9d-45c5-83de-abcff28f65aa",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "8c5d2a48-3a58-4264-864a-3f428d9cd4d6",
+  "type": "comment",
+  "updated_at": "2026-10-10T14:12:42Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-10-10T14:41:50Z",
+  "id": "79aca6d1-bdab-422a-88ea-a4fb5df2a357",
+  "issue_id": "eb57f374-3b9d-45c5-83de-abcff28f65aa",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-10T14:41:50Z"
+ }
+]

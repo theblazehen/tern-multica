@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "name": "Sam Okafor"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-24T13:56:00Z",
+  "created_at": "2026-11-24T13:20:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-24T13:20:00Z",
+  "error": null,
+  "id": "188e486a-8aae-4c05-8832-b33f5e2fb2ae",
+  "issue_id": "f932a5ec-745c-4ae2-8c45-1e4fdaf4d971",
+  "issue_identifier": "NW-204",
+  "issue_title": "Dark mode for the settings screens",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #217 and moved NW-204 to In Review."
+  },
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-11-24T13:20:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Dark mode for the settings screens",
+  "usage": [
+   {
+    "cache_read_tokens": 1512000,
+    "cache_write_tokens": 183600,
+    "input_tokens": 1440,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 32400,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

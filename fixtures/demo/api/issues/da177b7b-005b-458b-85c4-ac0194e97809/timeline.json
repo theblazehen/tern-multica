@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-18T14:03:40Z",
+  "details": {},
+  "id": "4cde38b4-1877-4366-8819-9bc28cae8972",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-18T14:04:40Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "8dfe66d3-211a-4e6b-8b79-5a18abb55714",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-21T22:57:33Z",
+  "details": {
+   "from": "backlog",
+   "to": "cancelled"
+  },
+  "id": "27b6a2ad-f783-4847-8120-4c1d35a25316",
+  "type": "activity"
+ }
+]

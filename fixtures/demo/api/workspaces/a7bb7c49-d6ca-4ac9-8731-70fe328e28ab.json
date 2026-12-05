@@ -1,0 +1,13 @@
+{
+ "avatar_url": null,
+ "context": null,
+ "created_at": "2026-08-05T14:00:00Z",
+ "description": "Northwind's product team: website, mobile app, platform, billing and docs.",
+ "id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab",
+ "issue_prefix": "NW",
+ "name": "Northwind",
+ "repos": [],
+ "settings": {},
+ "slug": "northwind",
+ "updated_at": "2026-08-05T14:00:00Z"
+}

@@ -1,0 +1,44 @@
+{
+ "tasks": [
+  {
+   "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "attempt": 1,
+   "attribution": {
+    "initiator": {
+     "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+     "name": "Maya Chen"
+    },
+    "precise": true,
+    "source": "direct_human"
+   },
+   "completed_at": null,
+   "created_at": "2026-12-03T13:54:00Z",
+   "delivered_comment_ids": [],
+   "dispatched_at": "2026-12-03T13:54:00Z",
+   "error": null,
+   "id": "78f2e6c5-0ccc-4721-8358-b7f97acdc8c4",
+   "issue_id": "232fb30f-5d83-47f2-8579-eac7230887e0",
+   "issue_identifier": "NW-191",
+   "issue_title": "Onboarding: copy review and empty-state illustrations",
+   "kind": "comment",
+   "max_attempts": 2,
+   "priority": 0,
+   "result": null,
+   "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+   "started_at": "2026-12-03T13:54:00Z",
+   "status": "running",
+   "trigger_summary": "[@Pixel](mention://agent/535f4ac9-8389-4001-8cc6-85a57089a6dd) please do a copy pass and the three empty-state illustrations.",
+   "usage": [
+    {
+     "cache_read_tokens": 252000,
+     "cache_write_tokens": 30600,
+     "input_tokens": 240,
+     "model": "openai/gpt-5-codex",
+     "output_tokens": 5400,
+     "provider": "codex"
+    }
+   ],
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

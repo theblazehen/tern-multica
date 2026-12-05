@@ -1,0 +1,38 @@
+[
+ {
+  "chat_session_id": "bfa4d51c-e36b-4d6c-8882-76da4ba58f61",
+  "content": "Draft the December changelog from the merged PRs.",
+  "created_at": "2026-12-03T13:34:00Z",
+  "elapsed_ms": null,
+  "failure_reason": null,
+  "id": "aba3110a-3d24-4398-8218-46a9c60e6a00",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "user",
+  "task_id": "fc489695-b1e7-4664-8f10-b446526a306b"
+ },
+ {
+  "chat_session_id": "bfa4d51c-e36b-4d6c-8882-76da4ba58f61",
+  "content": "First pass grouped by area: onboarding, billing, mobile and platform. Want a known-issues section too?",
+  "created_at": "2026-12-03T13:36:00Z",
+  "elapsed_ms": 120000,
+  "failure_reason": null,
+  "id": "f217e855-7e0f-4937-8fe0-148296d04303",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "assistant",
+  "task_id": "fc489695-b1e7-4664-8f10-b446526a306b"
+ },
+ {
+  "chat_session_id": "bfa4d51c-e36b-4d6c-8882-76da4ba58f61",
+  "content": "Yes, and link every item to its issue.",
+  "created_at": "2026-12-03T13:57:00Z",
+  "elapsed_ms": null,
+  "failure_reason": null,
+  "id": "8b1f1aaa-bd45-481b-82ed-c5fc2f1ad40f",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "user",
+  "task_id": "508cf0aa-c996-48cc-8d35-fa8557556333"
+ }
+]

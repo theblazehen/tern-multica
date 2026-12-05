@@ -1,0 +1,11 @@
+{
+ "cost_usd_ticks": 0,
+ "metered_task_count": 1,
+ "task_count": 1,
+ "terminal_task_count": 0,
+ "total_cache_read_tokens": 252000,
+ "total_cache_write_tokens": 30600,
+ "total_input_tokens": 240,
+ "total_output_tokens": 5400,
+ "unreported_task_count": 0
+}

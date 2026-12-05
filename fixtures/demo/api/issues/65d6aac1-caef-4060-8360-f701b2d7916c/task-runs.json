@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-02T11:55:00Z",
+  "created_at": "2026-12-02T11:30:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-02T11:30:00Z",
+  "error": null,
+  "id": "cf57cb2c-dcf2-4d28-83d9-f5e9971220be",
+  "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+  "issue_identifier": "NW-243",
+  "issue_title": "Pricing page: annual and monthly toggle",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #491 and moved NW-243 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T11:30:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Pricing page: annual and monthly toggle",
+  "usage": [
+   {
+    "cache_read_tokens": 1050000,
+    "cache_write_tokens": 127500,
+    "input_tokens": 1000,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 22500,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

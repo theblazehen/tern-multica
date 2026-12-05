@@ -1,0 +1,66 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-09T18:28:02Z",
+  "details": {},
+  "id": "f02e5767-8427-4389-8a8e-ea94a086140b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-09T18:29:02Z",
+  "details": {
+   "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "to_type": "member"
+  },
+  "id": "79354dcd-5a91-4f1c-8c97-64caede403e7",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-10T12:27:10Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "af7baa12-e4c3-4bfb-8159-8d6ac555f411",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Is this still needed after the redesign?",
+  "created_at": "2026-11-17T15:56:52Z",
+  "id": "4efb349c-056d-4a6d-8851-e1484b4a964b",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-17T15:56:52Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Good question. Let's decide in standup.",
+  "created_at": "2026-11-17T18:46:24Z",
+  "id": "0bf367a9-f414-4fd7-8f45-d2098fed2303",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-17T18:46:24Z"
+ }
+]

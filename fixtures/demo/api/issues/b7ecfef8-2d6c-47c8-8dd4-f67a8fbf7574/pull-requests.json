@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 327,
+   "author_login": "northwind-bot",
+   "branch": "nw-250-webhooks-reference-with-payload-examp",
+   "changed_files": 8,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-12-02T12:01:24Z",
+   "deletions": 97,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/docs/pull/101",
+   "id": "cb91bd86-098e-4f54-8f0b-9a51ae31e861",
+   "link_source": "branch",
+   "merged_at": "2026-12-02T12:01:24Z",
+   "number": 101,
+   "pr_created_at": "2026-12-02T07:16:29Z",
+   "pr_updated_at": "2026-12-02T12:01:24Z",
+   "provider": "github",
+   "repo_name": "docs",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Webhooks reference with payload examples",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

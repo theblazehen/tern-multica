@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-25T20:04:07Z",
+  "details": {},
+  "id": "5b81abf3-6338-4050-836a-b99c8b7e2a5a",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-25T20:05:07Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "4f717296-5643-4a39-86be-4343186f6a42",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-02T21:26:49Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "b4276527-b51c-49e3-8e9d-de8065659580",
+  "type": "activity"
+ }
+]

@@ -1,0 +1,116 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-29T19:40:16Z",
+  "details": {},
+  "id": "be440400-9ba4-4fa8-872c-baf2d2bd5c67",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-29T19:41:16Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "d2058a91-bc0c-4153-85e7-48eab8e00daf",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can we ship this without the settings toggle first?",
+  "created_at": "2026-11-03T00:11:52Z",
+  "id": "4bf4aeb4-0a25-454b-8904-c9688d2cc0a6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-03T00:11:52Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-03T09:02:22Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "858a002d-e876-4011-8d26-36596174ed57",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-07T22:24:28Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "12d97dce-3a83-4c70-8f26-88d0be44c81a",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-10T04:41:08Z",
+  "details": {},
+  "id": "a7afa5af-8f20-4d0f-8515-3bb58d8dce15",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#872](https://github.com/northwind-demo/platform/pull/872).\n\n**Changes**\n- Usage metrics endpoint for admins\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-11-10T04:42:08Z",
+  "id": "65d586a4-8deb-4463-887e-fd00c1f253f6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-10T04:42:08Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-11-10T05:03:31Z",
+  "id": "baf5b9ae-5601-4ead-8b5e-df101f9cc731",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-10T05:03:31Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-10T05:05:31Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "22143afc-cfc9-4004-8a79-e2191998eb39",
+  "type": "activity"
+ }
+]

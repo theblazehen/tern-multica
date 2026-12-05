@@ -1,0 +1,85 @@
+[
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-14T10:49:00Z",
+  "created_at": "2026-11-14T10:33:06Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-14T10:33:06Z",
+  "error": null,
+  "id": "47099d2c-d842-4093-8eb8-c8244ea14a0c",
+  "issue_id": "25d67d57-e325-402f-89ec-168a8fa382d3",
+  "issue_identifier": "NW-125",
+  "issue_title": "Convert remaining PNG illustrations to SVG",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #485 and moved NW-125 to In Review."
+  },
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-11-14T10:33:06Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Convert remaining PNG illustrations to SVG",
+  "usage": [
+   {
+    "cache_read_tokens": 630000,
+    "cache_write_tokens": 76500,
+    "input_tokens": 600,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 13500,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-14T08:14:40Z",
+  "created_at": "2026-11-14T08:07:46Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-14T08:07:46Z",
+  "error": "task timed out after 45m0s",
+  "failure_reason": "agent_error",
+  "id": "dc81da36-f5c8-4e82-8d77-ae9633d0cf38",
+  "issue_id": "25d67d57-e325-402f-89ec-168a8fa382d3",
+  "issue_identifier": "NW-125",
+  "issue_title": "Convert remaining PNG illustrations to SVG",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-11-14T08:07:46Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Convert remaining PNG illustrations to SVG",
+  "usage": [
+   {
+    "cache_read_tokens": 252000,
+    "cache_write_tokens": 30600,
+    "input_tokens": 240,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 5400,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

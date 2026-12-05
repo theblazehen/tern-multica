@@ -1,0 +1,17 @@
+{
+ "resources": [
+  {
+   "created_at": "2026-09-14T14:00:00Z",
+   "id": "9df7331e-0ab4-4813-836d-7bfcc14d4929",
+   "label": null,
+   "position": 0,
+   "project_id": "1ddc1261-682f-464a-8780-92082546da25",
+   "resource_ref": {
+    "ref": "main",
+    "url": "https://github.com/northwind-demo/billing"
+   },
+   "resource_type": "github_repo"
+  }
+ ],
+ "total": 1
+}

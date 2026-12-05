@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 98,
+   "author_login": "northwind-bot",
+   "branch": "nw-217-swipe-to-archive-triggers-on-vertical",
+   "changed_files": 14,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-27T23:28:05Z",
+   "deletions": 46,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/mobile/pull/218",
+   "id": "52e9bc73-5a6d-49eb-811e-ed4ba8042dbd",
+   "link_source": "branch",
+   "merged_at": "2026-11-27T23:28:05Z",
+   "number": 218,
+   "pr_created_at": "2026-11-27T20:52:25Z",
+   "pr_updated_at": "2026-11-27T23:28:05Z",
+   "provider": "github",
+   "repo_name": "mobile",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Swipe to archive triggers on vertical scroll",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

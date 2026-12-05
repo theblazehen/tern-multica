@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-07T01:26:58Z",
+  "details": {},
+  "id": "de8dc51f-1e8d-412e-847a-5a1b65ddf051",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-16T12:41:02Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "fc3f9877-f0b8-4652-8f2b-ea463d92df2c",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-30T17:32:07Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "ce56d93f-a890-4f9f-890a-9c4c030d7933",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can we ship this without the settings toggle first?",
+  "created_at": "2026-10-19T17:55:05Z",
+  "id": "230175d2-fe14-4432-8f5a-6a1a3b4ef31d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-19T17:55:05Z"
+ }
+]

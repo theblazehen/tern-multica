@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-06T19:59:32Z",
+  "created_at": "2026-11-06T19:44:45Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-06T19:44:45Z",
+  "error": null,
+  "id": "4796a20d-7119-45d2-8ed1-df150043e2d0",
+  "issue_id": "f6e6ce40-f25b-4c22-807b-366803487e2e",
+  "issue_identifier": "NW-117",
+  "issue_title": "FAQ for billing and plans",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #95 and moved NW-117 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-06T19:44:45Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: FAQ for billing and plans",
+  "usage": [
+   {
+    "cache_read_tokens": 588000,
+    "cache_write_tokens": 71400,
+    "input_tokens": 560,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 12600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

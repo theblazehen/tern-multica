@@ -1,0 +1,85 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-19T15:08:39Z",
+  "created_at": "2026-11-19T14:57:49Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-19T14:57:49Z",
+  "error": null,
+  "id": "3c894130-a91d-483d-88ac-1fac76f7e63b",
+  "issue_id": "542cdf68-7326-47b0-8136-43841925be4b",
+  "issue_identifier": "NW-153",
+  "issue_title": "Inbox swipe actions are configurable",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #214 and moved NW-153 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-19T14:57:49Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Inbox swipe actions are configurable",
+  "usage": [
+   {
+    "cache_read_tokens": 420000,
+    "cache_write_tokens": 51000,
+    "input_tokens": 400,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 9000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-19T06:13:55Z",
+  "created_at": "2026-11-19T06:07:25Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-19T06:07:25Z",
+  "error": "tests failed: 2 failing in the affected package",
+  "failure_reason": "agent_error",
+  "id": "62ececba-ecb1-41a5-8c02-7cf696b6dfe8",
+  "issue_id": "542cdf68-7326-47b0-8136-43841925be4b",
+  "issue_identifier": "NW-153",
+  "issue_title": "Inbox swipe actions are configurable",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-19T06:07:25Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Inbox swipe actions are configurable",
+  "usage": [
+   {
+    "cache_read_tokens": 252000,
+    "cache_write_tokens": 30600,
+    "input_tokens": 240,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 5400,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

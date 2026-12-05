@@ -1,0 +1,64 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-12T14:00:00Z",
+  "details": {},
+  "id": "223a7e4f-fc1b-4702-801e-5256be386a0a",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-12T14:01:00Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "c8f55649-1f93-44b8-82c7-d92b767bfbb3",
+  "type": "activity"
+ },
+ {
+  "action": "due_date_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-12T14:30:00Z",
+  "details": {
+   "to": "2026-12-06"
+  },
+  "id": "dcdb2cb8-0b0a-408f-8729-9680bbd749a4",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "[@Pixel](mention://agent/535f4ac9-8389-4001-8cc6-85a57089a6dd) please do a copy pass and the three empty-state illustrations. Tone: friendly, short, no exclamation marks.",
+  "created_at": "2026-12-03T13:53:00Z",
+  "id": "0aef8a28-e6bc-42c2-8320-e48c48af4d02",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-03T13:53:00Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T13:54:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "3811dfd7-c40b-4f29-84da-75cc22c2a8d9",
+  "type": "activity"
+ }
+]

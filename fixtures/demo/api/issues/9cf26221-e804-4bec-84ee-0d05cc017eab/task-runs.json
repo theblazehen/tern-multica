@@ -1,0 +1,85 @@
+[
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-26T15:11:44Z",
+  "created_at": "2026-11-26T15:00:52Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-26T15:00:52Z",
+  "error": null,
+  "id": "0ecac607-3478-43d8-8745-314478bc88ec",
+  "issue_id": "9cf26221-e804-4bec-84ee-0d05cc017eab",
+  "issue_identifier": "NW-172",
+  "issue_title": "Calendar view for due dates",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #216 and moved NW-172 to In Review."
+  },
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-11-26T15:00:52Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Calendar view for due dates",
+  "usage": [
+   {
+    "cache_read_tokens": 420000,
+    "cache_write_tokens": 51000,
+    "input_tokens": 400,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 9000,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-25T22:23:33Z",
+  "created_at": "2026-11-25T22:16:28Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-25T22:16:28Z",
+  "error": "task timed out after 45m0s",
+  "failure_reason": "agent_error",
+  "id": "27cf6a25-31a8-4027-82f0-8e1bf7354c9b",
+  "issue_id": "9cf26221-e804-4bec-84ee-0d05cc017eab",
+  "issue_identifier": "NW-172",
+  "issue_title": "Calendar view for due dates",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-11-25T22:16:28Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Calendar view for due dates",
+  "usage": [
+   {
+    "cache_read_tokens": 294000,
+    "cache_write_tokens": 35700,
+    "input_tokens": 280,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 6300,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

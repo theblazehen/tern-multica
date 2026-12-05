@@ -1,0 +1,126 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-12T20:59:01Z",
+  "details": {},
+  "id": "4c46628b-2f28-43d6-85b8-c42d7902cb8c",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-12T21:00:01Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "260c4908-8a1e-409a-8a0e-b1bfbeafdbb1",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-23T13:04:16Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "8af4b2e1-c0b8-4553-8e6d-7e5c0a2d891e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-03T05:09:31Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "4889b715-c229-4fbd-854f-7cf8ed8235fd",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-08T08:18:44Z",
+  "details": {},
+  "id": "ee755c87-3224-444c-831d-d3df1ad498ca",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: task timed out after 45m0s. Retrying with a narrower change.",
+  "created_at": "2026-11-08T08:19:44Z",
+  "id": "62775d89-fe19-4a0a-86a4-e6c7ed1142bd",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-08T08:19:44Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-08T12:59:28Z",
+  "details": {},
+  "id": "76ac05d6-2662-4801-8e79-feaf667e4b2b",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#869](https://github.com/northwind-demo/platform/pull/869).\n\n**Changes**\n- Rotate the database credentials quarterly\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-11-08T13:00:28Z",
+  "id": "3b1bf9d9-2b82-4a9f-8ea6-dca0e131dc74",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-08T13:00:28Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-11-08T13:10:09Z",
+  "id": "93c3e341-483b-4741-8764-9525ea7febb5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-08T13:10:09Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-08T13:12:09Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "cc8a93ac-7852-43bd-8e9c-c6e241fbfac5",
+  "type": "activity"
+ }
+]

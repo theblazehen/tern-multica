@@ -1,0 +1,51 @@
+{
+ "autopilot": {
+  "assignee_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "assignee_type": "agent",
+  "can_manage_access": true,
+  "can_write": true,
+  "created_at": "2026-11-03T01:00:00Z",
+  "created_by_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "created_by_type": "member",
+  "description": "Check every repository for outdated or vulnerable dependencies. Open one PR per repository for patch updates; file an issue for anything major.",
+  "execution_mode": "run_only",
+  "id": "c42a3af0-4f3a-4e80-8cd6-49aea1e60986",
+  "issue_title_template": null,
+  "last_run_at": "2026-12-03T03:00:00Z",
+  "pause_reason": null,
+  "project_id": "acace6ef-f03f-482d-8b90-b570e05513d9",
+  "status": "active",
+  "subscribers": [
+   {
+    "created_at": "2026-11-03T01:00:00Z",
+    "user_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "user_type": "member"
+   }
+  ],
+  "title": "Nightly dependency check",
+  "updated_at": "2026-12-03T03:00:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ "collaborators": [],
+ "triggers": [
+  {
+   "autopilot_id": "c42a3af0-4f3a-4e80-8cd6-49aea1e60986",
+   "created_at": "2026-11-03T01:00:00Z",
+   "cron_expression": "0 3 * * *",
+   "enabled": true,
+   "has_signing_secret": false,
+   "id": "6300d536-a6e4-4b2a-8ae3-2fec5a680723",
+   "kind": "schedule",
+   "label": null,
+   "last_fired_at": "2026-12-03T03:00:00Z",
+   "next_run_at": "2026-12-04T03:00:00Z",
+   "provider": null,
+   "signing_secret_hint": null,
+   "timezone": "UTC",
+   "updated_at": "2026-11-03T01:00:00Z",
+   "webhook_path": null,
+   "webhook_token": null,
+   "webhook_url": null
+  }
+ ]
+}

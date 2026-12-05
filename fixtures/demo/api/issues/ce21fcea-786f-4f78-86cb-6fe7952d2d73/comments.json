@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#862](https://github.com/northwind-demo/platform/pull/862).\n\n**Changes**\n- Outbound webhooks with signing secrets\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-10-14T14:19:18Z",
+  "id": "2936ddfe-2725-42b9-8a1a-17e05bbe0b23",
+  "issue_id": "ce21fcea-786f-4f78-86cb-6fe7952d2d73",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "c998afcf-1a68-478b-8fd1-3ebe208add06",
+  "type": "comment",
+  "updated_at": "2026-10-14T14:19:18Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "author_type": "member",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-10-14T14:40:56Z",
+  "id": "ade07fb7-f43e-4236-86bb-398a735670d1",
+  "issue_id": "ce21fcea-786f-4f78-86cb-6fe7952d2d73",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-14T14:40:56Z"
+ }
+]

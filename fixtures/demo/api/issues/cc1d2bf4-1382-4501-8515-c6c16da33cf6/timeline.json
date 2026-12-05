@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-15T10:04:48Z",
+  "details": {},
+  "id": "7305b7f5-ca6e-4f7c-868c-5f8d94f36eb1",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-15T10:05:48Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "2157da2c-9c02-4abf-8873-3c715cb2d511",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-26T16:32:09Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "c718a665-71a7-4258-8501-e85385b24d8c",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-07T22:59:30Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "058aff68-932a-48d0-83c0-e391dae65ca3",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-13T13:46:55Z",
+  "details": {},
+  "id": "2ab819ac-49f3-45bd-8683-c067c3121361",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#864](https://github.com/northwind-demo/platform/pull/864).\n\n**Changes**\n- Cache workspace settings in Redis\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-10-13T13:47:55Z",
+  "id": "6ab4ac3b-710f-4337-8bbe-c4f5a21b7759",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-13T13:47:55Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Approved. Please squash before merging.",
+  "created_at": "2026-10-13T14:11:10Z",
+  "id": "bb448944-1663-4183-8cd2-f6fc1a9c0776",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-13T14:11:10Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-13T14:13:10Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "036a1b91-692f-4c8b-8b5d-5e103de0e069",
+  "type": "activity"
+ }
+]

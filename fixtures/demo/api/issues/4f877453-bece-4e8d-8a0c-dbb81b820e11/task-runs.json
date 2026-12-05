@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T08:57:00Z",
+  "created_at": "2026-12-03T08:30:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T08:30:00Z",
+  "error": null,
+  "id": "28f1fc02-da19-4675-83ff-4c3614208985",
+  "issue_id": "4f877453-bece-4e8d-8a0c-dbb81b820e11",
+  "issue_identifier": "NW-188",
+  "issue_title": "Onboarding: progress checklist in the sidebar",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #490 and moved NW-188 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T08:30:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Onboarding: progress checklist in the sidebar",
+  "usage": [
+   {
+    "cache_read_tokens": 1134000,
+    "cache_write_tokens": 137700,
+    "input_tokens": 1080,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 24300,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

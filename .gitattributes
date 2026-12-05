@@ -1,0 +1,8 @@
+# Check out text files with LF everywhere (including Windows) so gofmt, golden output and fixtures
+# compare byte for byte.
+* text=auto eol=lf
+
+*.png binary
+*.gif binary
+*.jpg binary
+*.webp binary

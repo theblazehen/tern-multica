@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-09T17:02:02Z",
+  "details": {},
+  "id": "584c7ad2-ba78-4b87-8104-6e7f761a8029",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-09T17:03:02Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "9d8f666d-d873-4261-8dc6-fcffdbaa9045",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-22T01:42:45Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "9123820b-5f17-444b-8316-3023e73f2483",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-04T10:23:28Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "0a3fb18c-ca4f-44b3-8f90-ab28620f1ab9",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-10T14:11:42Z",
+  "details": {},
+  "id": "6477335a-f2fa-4765-84e5-3812fabf8ca4",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#470](https://github.com/northwind-demo/web/pull/470).\n\n**Changes**\n- Move the marketing site to the new component library\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-10-10T14:12:42Z",
+  "id": "364455e1-a72b-4284-83af-c092a46e23a7",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-10T14:12:42Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-10-10T14:41:50Z",
+  "id": "79aca6d1-bdab-422a-88ea-a4fb5df2a357",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-10T14:41:50Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-10T14:43:50Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "c37d659e-2f19-4cf0-8f94-8851e8e32452",
+  "type": "activity"
+ }
+]

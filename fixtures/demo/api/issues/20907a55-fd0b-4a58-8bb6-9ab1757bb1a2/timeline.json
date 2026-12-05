@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-29T21:40:56Z",
+  "details": {},
+  "id": "4ff4d409-ed42-4f03-8f27-5a47778250e3",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-29T21:41:56Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "cc02f013-798d-4cd7-84f1-db0ff09db1ce",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-11T08:09:23Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "a01cd319-a878-4f85-809b-16122bf741a5",
+  "type": "activity"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "attachments": [],
+  "author_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "author_type": "member",
+  "content": "Looks related to last week's dependency bump.",
+  "created_at": "2026-10-10T04:22:47Z",
+  "id": "a78ecfe8-81fd-46ab-8738-f70a4c961ca7",
+  "issue_id": "3d5d5f4e-2af8-463b-83fd-04221cb17cc9",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-10T04:22:47Z"
+ }
+]

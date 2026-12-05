@@ -1,0 +1,137 @@
+{
+ "labels": [
+  {
+   "color": "#ef4444",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "Something is broken",
+   "id": "55bfb7f7-7681-46ed-8574-d82ffda46037",
+   "name": "bug",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 55,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#22c55e",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "New capability",
+   "id": "1348f0ff-c971-4b0b-86e4-3b36b89a82b3",
+   "name": "feature",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 58,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#3b82f6",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "Better version of something that works",
+   "id": "6ea80c83-9136-4399-85ea-0e69e1f6b118",
+   "name": "improvement",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 48,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#a855f7",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "Needs design work or review",
+   "id": "af9ffabe-9a12-4d3a-85d8-c0d3d01a8db8",
+   "name": "design",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 26,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#06b6d4",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "06ab48c7-ef11-4d3a-878a-9dcf972e6777",
+   "name": "frontend",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 45,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#f59e0b",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "5d7b8b23-4f61-43f4-897d-149023d37c14",
+   "name": "backend",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 58,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#ec4899",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "e6ed6946-8e7d-4cb0-89a6-e87af6b83ec1",
+   "name": "mobile",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 51,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#64748b",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "8a5007e9-4531-46b7-8e35-ef999054f7cf",
+   "name": "infra",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 25,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#dc2626",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "205bdb02-4e64-4342-8115-60ffa31c0298",
+   "name": "security",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 17,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#eab308",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "aedf4735-4929-4123-85bb-0b0d7e8fec95",
+   "name": "performance",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 16,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#14b8a6",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "",
+   "id": "4b099e10-25a1-4fae-8688-ef26cee692d1",
+   "name": "docs",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 33,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  },
+  {
+   "color": "#8b5cf6",
+   "created_at": "2026-08-07T14:00:00Z",
+   "description": "Came in through support",
+   "id": "97db68a8-a449-4e18-8f88-3c647528d1e1",
+   "name": "customer-reported",
+   "resource_type": "issue",
+   "updated_at": "2026-08-07T14:00:00Z",
+   "usage_count": 18,
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ],
+ "total": 12
+}

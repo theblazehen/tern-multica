@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 217,
+   "author_login": "priya",
+   "branch": "nw-123-rename-the-teams-plan-to-business-acr",
+   "changed_files": 10,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-23T07:06:49Z",
+   "deletions": 45,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/484",
+   "id": "2a85e0b1-0cca-4235-8c45-a8b26ead52ea",
+   "link_source": "branch",
+   "merged_at": "2026-11-23T07:06:49Z",
+   "number": 484,
+   "pr_created_at": "2026-11-23T04:14:40Z",
+   "pr_updated_at": "2026-11-23T07:06:49Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Rename the Teams plan to Business across the site",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

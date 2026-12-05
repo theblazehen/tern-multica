@@ -1,0 +1,571 @@
+{
+ "entries": [
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T12:50:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "058a4ce9-1656-4e0d-8c36-321fd6fe0172",
+   "issue_id": "3fd8a487-c2ca-429a-8531-fb325425eccd",
+   "issue_identifier": "NW-262",
+   "issue_status": "in_progress",
+   "issue_title": "Migrate background jobs to the new queue workers"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T08:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "12f32f5f-032e-4b85-826e-b3f380a501b4",
+   "issue_id": "8d4f0806-15fc-4996-81f6-dde4e4b6e7d3",
+   "issue_identifier": "NW-159",
+   "issue_status": "in_progress",
+   "issue_title": "Search: dual-write documents to the new index"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T07:59:00Z",
+   "details": {},
+   "id": "3790fb1d-969e-41d7-835b-0742d13eeb5f",
+   "issue_id": "8d4f0806-15fc-4996-81f6-dde4e4b6e7d3",
+   "issue_identifier": "NW-159",
+   "issue_status": "in_progress",
+   "issue_title": "Search: dual-write documents to the new index"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-02T18:00:00Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "cbd4084e-54cd-4b62-8e99-fe9ea762e888",
+   "issue_id": "8f7cb62f-8394-407f-807c-b38435b50e27",
+   "issue_identifier": "NW-154",
+   "issue_status": "todo",
+   "issue_title": "Move search to the new indexing service"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-12-02T12:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "43b40007-9a1c-46b1-8b8c-d58a91ff6cf6",
+   "issue_id": "3fd8a487-c2ca-429a-8531-fb325425eccd",
+   "issue_identifier": "NW-262",
+   "issue_status": "in_progress",
+   "issue_title": "Migrate background jobs to the new queue workers"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-12-02T12:00:00Z",
+   "details": {},
+   "id": "f71ba075-e0dc-49f2-8adb-c58ce20d9ab8",
+   "issue_id": "3fd8a487-c2ca-429a-8531-fb325425eccd",
+   "issue_identifier": "NW-262",
+   "issue_status": "in_progress",
+   "issue_title": "Migrate background jobs to the new queue workers"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-12-02T02:20:09Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "9d1d46cc-fa6c-41d3-8b22-c78cb353d791",
+   "issue_id": "e2d420de-bd66-4d9b-8b6f-7287e1557e2c",
+   "issue_identifier": "NW-257",
+   "issue_status": "in_review",
+   "issue_title": "Compress API responses"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-12-01T17:16:06Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "086b6889-965a-447c-8260-a5f9b4c0b9f8",
+   "issue_id": "e2d420de-bd66-4d9b-8b6f-7287e1557e2c",
+   "issue_identifier": "NW-257",
+   "issue_status": "in_review",
+   "issue_title": "Compress API responses"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-12-01T08:13:04Z",
+   "details": {
+    "to_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "to_type": "member"
+   },
+   "id": "b58c45d3-fdbb-4532-8066-dd7be3b29a31",
+   "issue_id": "e2d420de-bd66-4d9b-8b6f-7287e1557e2c",
+   "issue_identifier": "NW-257",
+   "issue_status": "in_review",
+   "issue_title": "Compress API responses"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-12-01T08:12:04Z",
+   "details": {},
+   "id": "57e5f415-b8d6-4016-870d-65080fd4b491",
+   "issue_id": "e2d420de-bd66-4d9b-8b6f-7287e1557e2c",
+   "issue_identifier": "NW-257",
+   "issue_status": "in_review",
+   "issue_title": "Compress API responses"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "bce1f288-6a7d-4ee5-811d-00517bbc03a3",
+   "issue_id": "4735cc66-9430-488f-8017-81a89cd250f0",
+   "issue_identifier": "NW-214",
+   "issue_status": "in_progress",
+   "issue_title": "Load test the read replicas"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "0f1d0f38-16e4-4da6-8528-63c3402fb29e",
+   "issue_id": "9af8804b-9a10-497d-8e86-d81348f364ac",
+   "issue_identifier": "NW-230",
+   "issue_status": "in_review",
+   "issue_title": "Rate-limit the public API per token"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-30T03:51:54Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "ac69c409-e399-4fea-8de2-0849678b78ce",
+   "issue_id": "ddc87452-748d-48e9-839f-1487ee941f70",
+   "issue_identifier": "NW-240",
+   "issue_status": "todo",
+   "issue_title": "Nightly backups restore test"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-29T02:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "4bc94fe5-4b1f-434c-8c0d-a91e07c5b11a",
+   "issue_id": "9af8804b-9a10-497d-8e86-d81348f364ac",
+   "issue_identifier": "NW-230",
+   "issue_status": "in_review",
+   "issue_title": "Rate-limit the public API per token"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-28T21:44:30Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "43153286-6a94-42d3-8cb8-5df7d614fd6e",
+   "issue_id": "ddc87452-748d-48e9-839f-1487ee941f70",
+   "issue_identifier": "NW-240",
+   "issue_status": "todo",
+   "issue_title": "Nightly backups restore test"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-28T21:43:30Z",
+   "details": {},
+   "id": "6637ab90-07d2-41c7-8320-10d25256890b",
+   "issue_id": "ddc87452-748d-48e9-839f-1487ee941f70",
+   "issue_identifier": "NW-240",
+   "issue_status": "todo",
+   "issue_title": "Nightly backups restore test"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-27T14:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "blocked"
+   },
+   "id": "e62830ac-c438-4011-834d-82806f25f2bc",
+   "issue_id": "a5f9b8f4-f1e7-411d-8c66-bcd2f47691f9",
+   "issue_identifier": "NW-209",
+   "issue_status": "blocked",
+   "issue_title": "Upgrade Postgres to 16 in production"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-27T14:00:00Z",
+   "details": {},
+   "id": "c7ae9c26-210c-4ee0-8ead-0362c58b9034",
+   "issue_id": "9af8804b-9a10-497d-8e86-d81348f364ac",
+   "issue_identifier": "NW-230",
+   "issue_status": "in_review",
+   "issue_title": "Rate-limit the public API per token"
+  },
+  {
+   "action": "task_failed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-27T13:56:00Z",
+   "details": {},
+   "id": "89482c37-9457-49d6-8b38-30268050cddd",
+   "issue_id": "a5f9b8f4-f1e7-411d-8c66-bcd2f47691f9",
+   "issue_identifier": "NW-209",
+   "issue_status": "blocked",
+   "issue_title": "Upgrade Postgres to 16 in production"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-26T12:29:44Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "d3d04992-b2c3-4772-8025-1a1671697777",
+   "issue_id": "0428ce61-2806-4853-87bd-dcd3b2ca5f31",
+   "issue_identifier": "NW-225",
+   "issue_status": "backlog",
+   "issue_title": "Move secrets to the managed secret store"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-26T12:28:44Z",
+   "details": {},
+   "id": "52d4d3bc-d21e-4f26-8836-95715b1c15dc",
+   "issue_id": "0428ce61-2806-4853-87bd-dcd3b2ca5f31",
+   "issue_identifier": "NW-225",
+   "issue_status": "backlog",
+   "issue_title": "Move secrets to the managed secret store"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T05:16:24Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "5e28f4b9-c612-4ec5-8432-ee39777c66bb",
+   "issue_id": "6fd00a4a-68bb-43d0-850a-ea7cef91fb96",
+   "issue_identifier": "NW-137",
+   "issue_status": "done",
+   "issue_title": "Memory leak in the realtime gateway"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T04:54:43Z",
+   "details": {},
+   "id": "11b5a813-f34c-4785-84f8-9a710c345571",
+   "issue_id": "6fd00a4a-68bb-43d0-850a-ea7cef91fb96",
+   "issue_identifier": "NW-137",
+   "issue_status": "done",
+   "issue_title": "Memory leak in the realtime gateway"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-24T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "fc3b8db4-4d27-42bd-80a6-d64345b00c72",
+   "issue_id": "a5f9b8f4-f1e7-411d-8c66-bcd2f47691f9",
+   "issue_identifier": "NW-209",
+   "issue_status": "blocked",
+   "issue_title": "Upgrade Postgres to 16 in production"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-23T14:00:00Z",
+   "details": {},
+   "id": "39922b22-de91-4a21-8b61-ae9b60c2f07c",
+   "issue_id": "4735cc66-9430-488f-8017-81a89cd250f0",
+   "issue_identifier": "NW-214",
+   "issue_status": "in_progress",
+   "issue_title": "Load test the read replicas"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-22T14:56:04Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "698389b7-ae81-4ad7-8411-25fa22b24a16",
+   "issue_id": "d07eb1e2-b07f-4963-8d35-4c7a68c6aaee",
+   "issue_identifier": "NW-202",
+   "issue_status": "done",
+   "issue_title": "Search returns archived projects"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-22T12:53:05Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "11fab82e-69c5-4f69-816d-d7b7e132b590",
+   "issue_id": "51c2a83a-9128-4e1d-8f49-ac0a965e110b",
+   "issue_identifier": "NW-175",
+   "issue_status": "done",
+   "issue_title": "Shard the events table by month"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-21T14:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "de1ec8a1-8890-41c0-814c-9e47e73afff3",
+   "issue_id": "a5f9b8f4-f1e7-411d-8c66-bcd2f47691f9",
+   "issue_identifier": "NW-209",
+   "issue_status": "blocked",
+   "issue_title": "Upgrade Postgres to 16 in production"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-21T14:00:00Z",
+   "details": {},
+   "id": "6f9cc8e7-9304-403e-8ea0-7e3533b425d9",
+   "issue_id": "a5f9b8f4-f1e7-411d-8c66-bcd2f47691f9",
+   "issue_identifier": "NW-209",
+   "issue_status": "blocked",
+   "issue_title": "Upgrade Postgres to 16 in production"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-21T03:07:16Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "28476a3c-c151-4dc8-8358-f4c99f3fe863",
+   "issue_id": "1b3baf8b-df74-4d36-8990-0bcf03ac0289",
+   "issue_identifier": "NW-110",
+   "issue_status": "done",
+   "issue_title": "SCIM user provisioning"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-20T20:34:46Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "c74b5b1b-4a6d-41d5-8c1e-7895c1ddd02e",
+   "issue_id": "ed744168-f2f1-471c-8865-d7336faabe87",
+   "issue_identifier": "NW-180",
+   "issue_status": "todo",
+   "issue_title": "Index the issues table on workspace and updated_at"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-20T18:48:14Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "0b240936-d1b2-4dbd-8e65-462cfb50783b",
+   "issue_id": "31b973e1-bb11-4e4d-820f-580cabb58572",
+   "issue_identifier": "NW-99",
+   "issue_status": "done",
+   "issue_title": "Daylight saving change shifts scheduled jobs by an hour"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-20T10:49:04Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "63ccc634-7522-4374-8230-994667bad46d",
+   "issue_id": "d07eb1e2-b07f-4963-8d35-4c7a68c6aaee",
+   "issue_identifier": "NW-202",
+   "issue_status": "done",
+   "issue_title": "Search returns archived projects"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-19T23:34:58Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "ccab9889-c9d7-480d-845d-20d7dcdcbaad",
+   "issue_id": "6fd00a4a-68bb-43d0-850a-ea7cef91fb96",
+   "issue_identifier": "NW-137",
+   "issue_status": "done",
+   "issue_title": "Memory leak in the realtime gateway"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-19T18:22:53Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "d2671eac-4f4f-4473-809b-861bd1649a5a",
+   "issue_id": "b0d4bdd6-40ac-4d07-8e31-a8cd1edf85ac",
+   "issue_identifier": "NW-84",
+   "issue_status": "done",
+   "issue_title": "Structured logging with request ids"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-19T14:30:00Z",
+   "details": {
+    "to": "2026-12-02"
+   },
+   "id": "7f490917-097c-49a8-8dad-036663437f37",
+   "issue_id": "4c99478a-d08d-4944-8889-b9fea954754f",
+   "issue_identifier": "NW-205",
+   "issue_status": "todo",
+   "issue_title": "Renew the TLS certificate for the status page"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-19T14:01:00Z",
+   "details": {
+    "to_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "to_type": "member"
+   },
+   "id": "ba318a49-73b1-4352-8c32-27ca342bc1e6",
+   "issue_id": "4c99478a-d08d-4944-8889-b9fea954754f",
+   "issue_identifier": "NW-205",
+   "issue_status": "todo",
+   "issue_title": "Renew the TLS certificate for the status page"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-19T14:00:00Z",
+   "details": {},
+   "id": "6cae3dc9-7182-433c-80f7-efdb9236b118",
+   "issue_id": "4c99478a-d08d-4944-8889-b9fea954754f",
+   "issue_identifier": "NW-205",
+   "issue_status": "todo",
+   "issue_title": "Renew the TLS certificate for the status page"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-19T07:34:19Z",
+   "details": {
+    "from": "in_progress",
+    "to": "blocked"
+   },
+   "id": "8401cd2e-f82a-472e-8c4b-41ce61367989",
+   "issue_id": "15e9d9df-d26a-422f-83e3-efb507d75662",
+   "issue_identifier": "NW-171",
+   "issue_status": "blocked",
+   "issue_title": "Pin base images and scan them in CI"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-19T00:05:23Z",
+   "details": {
+    "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "to_type": "member"
+   },
+   "id": "74763cb9-ea9d-4e56-839c-2357408ad342",
+   "issue_id": "d07eb1e2-b07f-4963-8d35-4c7a68c6aaee",
+   "issue_identifier": "NW-202",
+   "issue_status": "done",
+   "issue_title": "Search returns archived projects"
+  }
+ ],
+ "next_cursor": null
+}

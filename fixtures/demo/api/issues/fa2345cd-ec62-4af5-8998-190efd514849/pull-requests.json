@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 335,
+   "author_login": "northwind-bot",
+   "branch": "nw-144-search-results-page-flashes-unstyled",
+   "changed_files": 3,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-26T15:41:59Z",
+   "deletions": 46,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/486",
+   "id": "4cccb1cd-5b15-48ad-82b2-1cb61a0c7f09",
+   "link_source": "branch",
+   "merged_at": "2026-11-26T15:41:59Z",
+   "number": 486,
+   "pr_created_at": "2026-11-26T15:00:47Z",
+   "pr_updated_at": "2026-11-26T15:41:59Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Search results page flashes unstyled content",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-30T00:49:16Z",
+  "details": {},
+  "id": "4e220b73-0ee2-4ae2-8cbe-2613f15550a3",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-30T00:50:16Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "edd5a9f2-8c07-4d33-8d63-fbfd36df4cee",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-10-31T04:04:45Z",
+  "id": "bf4f3018-3c46-488f-808e-6e23c9394f33",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-31T04:04:45Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T12:12:07Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "dc0066b2-664b-44a1-8d05-b7db4ae3cb54",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-19T23:34:58Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "ccab9889-c9d7-480d-845d-20d7dcdcbaad",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-25T04:54:43Z",
+  "details": {},
+  "id": "11b5a813-f34c-4785-84f8-9a710c345571",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#873](https://github.com/northwind-demo/platform/pull/873).\n\n**Changes**\n- Memory leak in the realtime gateway\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-11-25T04:55:43Z",
+  "id": "b359ea56-abe3-44ff-82f3-f1ea8e5ccb05",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-25T04:55:43Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-11-25T05:14:24Z",
+  "id": "7c9d1588-12c1-44ee-8a22-395da33600ee",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-25T05:14:24Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-25T05:16:24Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "5e28f4b9-c612-4ec5-8432-ee39777c66bb",
+  "type": "activity"
+ }
+]

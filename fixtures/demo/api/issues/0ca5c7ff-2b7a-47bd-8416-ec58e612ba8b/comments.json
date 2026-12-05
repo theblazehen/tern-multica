@@ -1,0 +1,19 @@
+[
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Done. The change is covered by a new test and the existing suite passes.",
+  "created_at": "2026-11-13T05:59:45Z",
+  "id": "582b08b8-98c7-4b72-8b05-77d431381c81",
+  "issue_id": "0ca5c7ff-2b7a-47bd-8416-ec58e612ba8b",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-13T05:59:45Z"
+ }
+]

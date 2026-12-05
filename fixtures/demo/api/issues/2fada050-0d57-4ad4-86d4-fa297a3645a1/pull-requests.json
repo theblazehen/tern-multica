@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 255,
+   "author_login": "northwind-bot",
+   "branch": "nw-203-currency-symbol-missing-on-the-plan-p",
+   "changed_files": 2,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-26T05:18:13Z",
+   "deletions": 119,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/billing/pull/147",
+   "id": "247d6c80-7423-47b5-8130-8712fd412802",
+   "link_source": "branch",
+   "merged_at": "2026-11-26T05:18:13Z",
+   "number": 147,
+   "pr_created_at": "2026-11-26T00:18:16Z",
+   "pr_updated_at": "2026-11-26T05:18:13Z",
+   "provider": "github",
+   "repo_name": "billing",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Currency symbol missing on the plan picker",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

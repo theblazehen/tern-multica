@@ -1,0 +1,33 @@
+/* 00-theme, part 1 (FollowTernTheme=true, theme.go): the same --mc-* names derived from the running
+   Tern theme's own variables, so a user's Tern theme keeps its neutrals and brand. Semantic colors
+   (status, priority, labels) stay the web's. */
+.sf {
+  --mc-fg: var(--t1);
+  --mc-fg2: var(--t2);
+  --mc-muted: var(--t3);
+  --mc-faint: var(--t4);
+  --mc-canvas: var(--panel);
+  --mc-shell: var(--page);
+  --mc-surface: var(--card);
+  --mc-raised: var(--raise);
+  --mc-hover: var(--l1);
+  --mc-sel: light-dark(rgb(from var(--accent) r g b / 10%), rgb(from var(--accent) r g b / 16%));
+  --mc-mutedbg: var(--chip-bg);
+  --mc-line: var(--l2);
+  --mc-line-soft: var(--l1);
+  --mc-ring: var(--t4);
+  --mc-primary: var(--t1);
+  --mc-on-primary: var(--card);
+  --mc-brand: var(--accent);
+  --mc-success: light-dark(#1c882d, #4aa651);
+  --mc-warning: light-dark(#dca400, #cb9400);
+  --mc-info: light-dark(#0072d5, #0f92f7);
+  --mc-danger: light-dark(#e7000b, #ff6467);
+  --mc-high: light-dark(#ec6f00, #f67f2f);
+  --mc-scroll: var(--l2);
+  --mc-scroll-hover: var(--l4);
+  --mc-shadow: 0 1px 2px light-dark(rgb(15 23 42 / 5%), rgb(0 0 0 / 22%)), 0 1px 1px light-dark(rgb(15 23 42 / 3%), rgb(0 0 0 / 16%));
+  --mc-pop-shadow: 0 0 0 1px var(--mc-line), 0 12px 32px -8px light-dark(rgb(15 23 42 / 14%), rgb(0 0 0 / 60%)), 0 2px 6px -2px light-dark(rgb(15 23 42 / 6%), rgb(0 0 0 / 30%));
+  --mc-row-h: 32px;
+  --mc-radius: 8px;
+}

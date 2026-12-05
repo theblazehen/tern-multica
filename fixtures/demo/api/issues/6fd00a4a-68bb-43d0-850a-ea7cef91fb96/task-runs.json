@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-25T04:54:43Z",
+  "created_at": "2026-11-25T04:27:48Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-25T04:27:48Z",
+  "error": null,
+  "id": "d88b1dff-eb8a-4925-8c77-7dc94ed9f0bd",
+  "issue_id": "6fd00a4a-68bb-43d0-850a-ea7cef91fb96",
+  "issue_identifier": "NW-137",
+  "issue_title": "Memory leak in the realtime gateway",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #873 and moved NW-137 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-25T04:27:48Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Memory leak in the realtime gateway",
+  "usage": [
+   {
+    "cache_read_tokens": 1092000,
+    "cache_write_tokens": 132600,
+    "input_tokens": 1040,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 23400,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

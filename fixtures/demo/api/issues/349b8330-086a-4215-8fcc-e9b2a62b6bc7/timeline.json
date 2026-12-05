@@ -1,0 +1,26 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-03T11:38:38Z",
+  "details": {},
+  "id": "bc849103-1830-4159-888e-99e951c10d0a",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-11-02T14:48:40Z",
+  "id": "c307ff7a-6d14-40fd-84cf-f2bea4a0da2a",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-02T14:48:40Z"
+ }
+]

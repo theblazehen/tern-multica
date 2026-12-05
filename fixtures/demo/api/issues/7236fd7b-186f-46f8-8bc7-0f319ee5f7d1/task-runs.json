@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-18T16:49:18Z",
+  "created_at": "2026-10-18T16:31:32Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-18T16:31:32Z",
+  "error": null,
+  "id": "8aff86a7-9600-45fe-8075-78be85d609f2",
+  "issue_id": "7236fd7b-186f-46f8-8bc7-0f319ee5f7d1",
+  "issue_identifier": "NW-40",
+  "issue_title": "Trim unused CSS from the landing bundle",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #477 and moved NW-40 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-18T16:31:32Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Trim unused CSS from the landing bundle",
+  "usage": [
+   {
+    "cache_read_tokens": 714000,
+    "cache_write_tokens": 86700,
+    "input_tokens": 680,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 15300,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

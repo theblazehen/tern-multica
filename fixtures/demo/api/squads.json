@@ -1,0 +1,68 @@
+[
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "avatar_url": null,
+  "created_at": "2026-10-14T14:00:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "description": "Ships releases: Atlas builds, Pixel checks, Maya signs off.",
+  "handoff_mode": "leader",
+  "id": "257e4271-0878-42fe-87ea-e73a46a5d0f9",
+  "instructions": "",
+  "leader_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "member_count": 3,
+  "member_preview": [
+   {
+    "member_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "member_type": "agent",
+    "role": "leader"
+   },
+   {
+    "member_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+    "member_type": "agent",
+    "role": "qa"
+   },
+   {
+    "member_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "member_type": "member",
+    "role": "reviewer"
+   }
+  ],
+  "name": "Release crew",
+  "updated_at": "2026-10-14T15:00:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "avatar_url": null,
+  "created_at": "2026-10-24T14:00:00Z",
+  "creator_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "description": "Keeps the API and workers healthy; first responder for alerts.",
+  "handoff_mode": "direct",
+  "id": "665c0b2b-0110-4663-8f20-345d06dcfaf4",
+  "instructions": "",
+  "leader_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "member_count": 3,
+  "member_preview": [
+   {
+    "member_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "member_type": "agent",
+    "role": "leader"
+   },
+   {
+    "member_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "member_type": "member",
+    "role": "on-call"
+   },
+   {
+    "member_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "member_type": "member",
+    "role": "backup"
+   }
+  ],
+  "name": "Platform on-call",
+  "updated_at": "2026-10-24T15:00:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

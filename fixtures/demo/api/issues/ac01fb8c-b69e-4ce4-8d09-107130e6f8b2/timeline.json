@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-29T14:09:05Z",
+  "details": {},
+  "id": "e73916eb-7832-4153-8738-d19bfaea8aad",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-29T14:10:05Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "5f2d1841-b39e-4c73-8c05-be9db2295eeb",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-05T13:24:39Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "55351239-cf6c-45e8-824a-ee6bcd9a5e2a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-12T12:40:14Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "d8118142-0a77-4e74-8d91-b46e2f6aa5a8",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-15T23:48:04Z",
+  "details": {},
+  "id": "3702415c-1d7a-4520-8c0a-b900306e3818",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#871](https://github.com/northwind-demo/platform/pull/871).\n\n**Changes**\n- Regional data residency (EU)\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-11-15T23:49:04Z",
+  "id": "f6a757b0-1ba8-4c99-8dc0-bfa93868e521",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-15T23:49:04Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Approved. Please squash before merging.",
+  "created_at": "2026-11-16T00:16:01Z",
+  "id": "41d26177-934f-4910-8310-a5b5715c3aeb",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-16T00:16:01Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-16T00:18:01Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "6c675c8e-6ef3-4233-8669-1f6ad4d86ee2",
+  "type": "activity"
+ }
+]

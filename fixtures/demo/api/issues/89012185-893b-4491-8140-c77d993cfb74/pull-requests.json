@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 416,
+   "author_login": "northwind-bot",
+   "branch": "nw-22-onboarding-invite-teammates-step",
+   "changed_files": 12,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-10-17T14:00:00Z",
+   "deletions": 110,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/475",
+   "id": "27c781cc-21fb-4ea0-830c-c4d32d13a6a2",
+   "link_source": "branch",
+   "merged_at": "2026-10-17T14:00:00Z",
+   "number": 475,
+   "pr_created_at": "2026-10-17T10:29:59Z",
+   "pr_updated_at": "2026-10-17T14:00:00Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Onboarding: invite teammates step",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

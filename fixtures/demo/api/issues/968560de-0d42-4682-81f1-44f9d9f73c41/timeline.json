@@ -1,0 +1,64 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-22T23:46:09Z",
+  "details": {},
+  "id": "39203668-3bc4-43bb-873c-bf508544cabc",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-22T23:47:09Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "96c6f87b-a592-46d9-8456-90a255a98c35",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-01T14:30:32Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "f5909f5f-bac1-4747-8e2f-205bd05edaaf",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-11T05:14:56Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "be94c775-ef10-41d9-8fad-c954e715c82d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-16T00:37:08Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "72013107-6587-4ebb-8697-248fa1032953",
+  "type": "activity"
+ }
+]

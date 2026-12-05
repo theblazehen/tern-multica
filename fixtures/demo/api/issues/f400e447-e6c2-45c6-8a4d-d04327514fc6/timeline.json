@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-15T01:18:46Z",
+  "details": {},
+  "id": "f70240be-c018-4c30-86d4-37bdcf940c2b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-15T01:19:46Z",
+  "details": {
+   "to_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "to_type": "member"
+  },
+  "id": "73f444ea-bd65-473d-83f3-83fd0a9bf03d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-26T14:16:33Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "102f5957-5e79-4c55-820e-ce8647572b14",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Done. The change is covered by a new test and the existing suite passes.",
+  "created_at": "2026-11-12T21:36:58Z",
+  "id": "9cbec70a-9f47-4b38-83ad-452aa7838c67",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-12T21:36:58Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-12T21:43:13Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "f966cd70-89f7-4839-827d-0669ec7f440b",
+  "type": "activity"
+ }
+]

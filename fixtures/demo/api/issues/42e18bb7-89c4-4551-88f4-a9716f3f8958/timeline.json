@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-09-27T06:52:38Z",
+  "details": {},
+  "id": "49ba266f-97fe-4e92-8710-fb8e48f35c43",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-12T10:45:23Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "e1a630b0-1236-4d90-845e-0e75ff3c82b2",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-11-04T04:25:41Z",
+  "id": "baea4cbc-044b-4bca-84dc-b5e6007c4b74",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-04T04:25:41Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-04T04:34:31Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "4ea07ad7-62c2-4d9a-8c11-08d1487b4953",
+  "type": "activity"
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 221,
+   "author_login": "northwind-bot",
+   "branch": "nw-6-move-the-marketing-site-to-the-new-co",
+   "changed_files": 10,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-10-10T14:43:50Z",
+   "deletions": 84,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/470",
+   "id": "4c402443-63ef-4f17-8451-4624ffe162bd",
+   "link_source": "branch",
+   "merged_at": "2026-10-10T14:43:50Z",
+   "number": 470,
+   "pr_created_at": "2026-10-10T11:18:40Z",
+   "pr_updated_at": "2026-10-10T14:43:50Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Move the marketing site to the new component library",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

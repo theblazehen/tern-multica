@@ -1,0 +1,50 @@
+[
+ {
+  "chat_session_id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "content": "What is left before we can turn on onboarding v2 for everyone?",
+  "created_at": "2026-12-03T13:10:00Z",
+  "elapsed_ms": null,
+  "failure_reason": null,
+  "id": "5ff1f4dc-fd83-4e36-8f2f-e894294b731d",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "user",
+  "task_id": "f3e4eb54-9a96-4733-884f-edb768bc578c"
+ },
+ {
+  "chat_session_id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "content": "Three things:\n\n1. **Checklist** (NW-188) is in review, waiting on your call about collapsing finished steps.\n2. **Copy and illustrations** (NW-191) — Pixel is on it right now.\n3. **Analytics** (NW-192) is blocked on the checklist.\n\nThe flag rollout itself is ready in NW-42.",
+  "created_at": "2026-12-03T13:11:00Z",
+  "elapsed_ms": 60000,
+  "failure_reason": null,
+  "id": "bd061b6a-64cc-4309-83ef-abd71632675c",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "assistant",
+  "task_id": "f3e4eb54-9a96-4733-884f-edb768bc578c"
+ },
+ {
+  "chat_session_id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "content": "Can analytics start before the checklist lands?",
+  "created_at": "2026-12-03T13:40:00Z",
+  "elapsed_ms": null,
+  "failure_reason": null,
+  "id": "9fd9e597-f3cb-4860-8bc2-827a08c03b86",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "user",
+  "task_id": "5d97b7ce-c174-4b84-884f-be421dcc3a2f"
+ },
+ {
+  "chat_session_id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "content": "Only the event schema. The events hang off the checklist's step ids, so wiring them now means renaming later. I'd write the schema today and wire it after the merge.",
+  "created_at": "2026-12-03T13:41:00Z",
+  "elapsed_ms": 60000,
+  "failure_reason": null,
+  "id": "e5b0fbb2-2033-4bd9-8d59-295cf8708b5d",
+  "message_kind": "message",
+  "quick_actions": [],
+  "role": "assistant",
+  "task_id": "5d97b7ce-c174-4b84-884f-be421dcc3a2f"
+ }
+]

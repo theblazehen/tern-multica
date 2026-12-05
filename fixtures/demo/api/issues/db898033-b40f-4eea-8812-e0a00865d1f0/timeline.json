@@ -1,0 +1,116 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-03T20:09:49Z",
+  "details": {},
+  "id": "8b05e520-e231-4d56-809d-5e0278824b9d",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-03T20:10:49Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "bc2073f6-b183-42af-8850-24a416282a79",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-14T01:26:03Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "a723d4d4-2f41-41ea-801a-58c84be3821b",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-24T06:42:17Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "79f107a9-3ad2-40d6-85b5-d1699a813258",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Who owns the follow-up for mobile?",
+  "created_at": "2026-10-24T11:14:18Z",
+  "id": "ff0309ea-6543-43eb-8b63-e8f954d0ea66",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-24T11:14:18Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-29T09:06:42Z",
+  "details": {},
+  "id": "fd0a0bbc-66a6-4512-8427-a0c7621babe3",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#93](https://github.com/northwind-demo/docs/pull/93).\n\n**Changes**\n- Guide: assigning issues to agents\n- Added a regression test\n\n**Checks**\n```\nChecked 214 links in 63 files.\n```",
+  "created_at": "2026-10-29T09:07:42Z",
+  "id": "44882651-5b87-4b0b-8f4c-7e7c50781e7e",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-29T09:07:42Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-10-29T09:18:24Z",
+  "id": "b1e50791-ea04-495b-8450-84c528d7dccb",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-29T09:18:24Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-29T09:20:24Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "736641ba-e3db-4013-8107-efc9e83f4e5c",
+  "type": "activity"
+ }
+]

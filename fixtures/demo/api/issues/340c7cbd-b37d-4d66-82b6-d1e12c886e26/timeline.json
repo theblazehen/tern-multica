@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-05T10:28:18Z",
+  "details": {},
+  "id": "437bc240-523a-4b99-8574-8465ab61e683",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-05T10:29:18Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "a9056400-fd7a-4f8c-8e59-cb94e091aa69",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-08T04:51:17Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "18829422-7ce9-4f72-851d-e57b56d51a3e",
+  "type": "activity"
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-27T11:09:43Z",
+  "details": {},
+  "id": "eca55ab2-5d04-4709-8344-8dbbbac9d0ae",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-12T03:46:45Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "af724ba6-772d-4139-8ad6-aae794f25fc5",
+  "type": "activity"
+ }
+]

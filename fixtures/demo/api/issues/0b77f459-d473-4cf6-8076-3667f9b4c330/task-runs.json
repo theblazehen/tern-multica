@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "name": "Sam Okafor"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-14T05:45:19Z",
+  "created_at": "2026-11-14T05:29:29Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-14T05:29:29Z",
+  "error": null,
+  "id": "810b860c-7490-4e18-81c9-09e35b46cf12",
+  "issue_id": "0b77f459-d473-4cf6-8076-3667f9b4c330",
+  "issue_identifier": "NW-87",
+  "issue_title": "Split the monolith's notification module into a service",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #870 and moved NW-87 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-14T05:29:29Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Split the monolith's notification module into a service",
+  "usage": [
+   {
+    "cache_read_tokens": 630000,
+    "cache_write_tokens": 76500,
+    "input_tokens": 600,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 13500,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

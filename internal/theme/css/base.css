@@ -1,0 +1,69 @@
+/* 00-theme, part 2: semantic colors, shape, materials, canvas and type, for both palettes. */
+.sf {
+  /* Status and priority hues are the web's in every palette (theme-variables.css:67-73). */
+  --ok: var(--mc-success);
+  --warn: var(--mc-warning);
+  --bad: var(--mc-danger);
+  --ok-fill: var(--mc-success);
+  --bad-fill: var(--mc-danger);
+  --sf-ok: var(--mc-success);
+  --sf-warn: var(--mc-warning);
+  --sf-bad: var(--mc-danger);
+  --sf-info: var(--mc-info);
+  --sf-user: var(--mc-high);
+  --sf-c-success: var(--mc-success);
+  /* Warning TEXT only: the web's #dca400 reads at about 2.2:1 on white at caption size ("Autopilot paused",
+     the amber notes); light mode takes a darker amber of the same hue (about 4.6:1). Glyphs and fills keep --mc-warning. */
+  --sf-c-warning: light-dark(#946c00, var(--mc-warning));
+  --sf-c-error: var(--mc-danger);
+  --sf-c-info: var(--mc-info);
+  --sf-c-muted: var(--mc-muted);
+  --sf-c-dim: var(--mc-faint);
+  --sf-c-accent: var(--mc-brand);
+  --sf-c-link: var(--mc-brand);
+  --sf-c-key: var(--mc-muted);
+  --sf-c-num: var(--mc-fg);
+  --sf-status-bg: var(--mc-shell);
+
+  /* Shape (tokens.css:60-67): chips 6, controls 8, cards 12. */
+  --r-chip: 6px;
+  --r-ctl: 8px;
+  --r-card: 12px;
+  --r-panel: 12px;
+
+  /* Popovers, dialogs and pickers: the web's opaque raised surface with a hairline and a soft shadow,
+     no glass rim. */
+  --glass-hi: transparent;
+  --pop-glass: var(--mc-raised);
+  --pop-filter: none;
+  --pop-shadow: var(--mc-pop-shadow);
+  --modal-bg: var(--mc-raised);
+  --modal-filter: none;
+  --modal-shadow: var(--mc-pop-shadow);
+  --modal-dim: light-dark(rgb(9 9 11 / 12%), rgb(0 0 0 / 45%));
+  --modal-dim-filter: none;
+}
+
+/* Body text in the web's foreground (zero specificity: every kind's own color still wins). */
+:where(.sf) { color: var(--mc-fg); }
+
+/* Page canvas: the region cannot be painted; a root col can (docs/styling.md). */
+.sf[data-role='mc.page'] { background: var(--mc-canvas); }
+.sf[data-role='mc.shell'] { background: var(--mc-shell); }
+.sf[data-role='mc.panel'] { background: var(--mc-surface); border-radius: 12px; box-shadow: inset 0 0 0 1px var(--mc-line), var(--mc-shadow); }
+
+/* Type roles (tokens.css:97-131, scaled to Tern's 13 px sans base). */
+.sf-text[data-role='mc.display'] { font-size: 22px; line-height: 28px; font-weight: 600; letter-spacing: -0.015em; }
+.sf-text[data-role='mc.title'] { font-size: 18px; line-height: 26px; font-weight: 600; letter-spacing: -0.01em; }
+.sf-text[data-role='mc.heading'] { font-size: 14.5px; line-height: 22px; font-weight: 600; letter-spacing: -0.006em; }
+.sf-text[data-role='mc.body'] { font-size: 14px; line-height: 21px; }
+.sf-text[data-role='mc.label'] { font-size: 12.5px; line-height: 17px; color: var(--mc-muted); }
+.sf-text[data-role='mc.caption'] { font-size: 12px; line-height: 16px; color: var(--mc-muted); font-variant-numeric: tabular-nums; }
+.sf-text[data-role='mc.micro'] { font-size: 11px; line-height: 15px; color: var(--mc-muted); }
+
+/* Ids and numbers: the web sets them in the UI face (caption, tabular), not a terminal mono. Code,
+   paths and keys keep the mono face. */
+.sf .sf-t-mono, .sf .sf-t-num { font-family: var(--sans); font-size: inherit; letter-spacing: 0; font-variant-numeric: tabular-nums; }
+.sf-text .sf-t-title { font: 600 14px/20px var(--sans); letter-spacing: -0.006em; color: var(--mc-fg); }
+.sf .sf-t-strong { font-weight: 600; color: var(--mc-fg); }
+.sf .sf-t-link { color: var(--mc-brand); }

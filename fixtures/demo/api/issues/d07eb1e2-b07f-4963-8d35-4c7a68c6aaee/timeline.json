@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T00:04:23Z",
+  "details": {},
+  "id": "c694b9c7-e7d2-4f03-8182-18b78f16f331",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T00:05:23Z",
+  "details": {
+   "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "to_type": "member"
+  },
+  "id": "74763cb9-ea9d-4e56-839c-2357408ad342",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-20T10:49:04Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "63ccc634-7522-4374-8230-994667bad46d",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-11-22T14:45:23Z",
+  "id": "c2cb814d-5b25-4313-8cf1-3a27c17b2a2e",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-22T14:45:23Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-22T14:56:04Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "698389b7-ae81-4ad7-8411-25fa22b24a16",
+  "type": "activity"
+ }
+]

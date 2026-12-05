@@ -1,0 +1,25 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-28T14:54:29Z",
+  "details": {},
+  "id": "51c773db-875e-4195-8b1c-be1a6ac25395",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-12-01T01:05:49Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "c0929f70-aeab-4a92-85cf-b692d222220a",
+  "type": "activity"
+ }
+]

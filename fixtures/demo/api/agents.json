@@ -1,0 +1,84 @@
+[
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "avatar_url": "emoji:🧭",
+  "conversation_starters": [
+   "What is in review right now?",
+   "Summarise yesterday's merged PRs"
+  ],
+  "created_at": "2026-08-25T14:00:00Z",
+  "custom_args": [],
+  "custom_env_key_count": 0,
+  "description": "Coding agent: features, fixes and reviews across all repos",
+  "disabled_runtime_skills": [],
+  "has_custom_env": false,
+  "id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "instructions": "You are Atlas, Northwind's coding agent.\n\n- Read the issue and its thread before you change anything.\n- Work on a branch named after the issue and open a pull request.\n- Run the tests; say what you could not verify.\n- Move the issue to In Review when the PR is up, and ask in a comment when a decision is needed.",
+  "invocation_targets": [
+   {
+    "target_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab",
+    "target_type": "workspace"
+   }
+  ],
+  "max_concurrent_tasks": 4,
+  "mcp_config": null,
+  "mcp_config_redacted": false,
+  "model": "anthropic/claude-sonnet-4-5",
+  "name": "Atlas",
+  "owner_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "permission_mode": "public_to",
+  "runtime_bound": true,
+  "runtime_config": {},
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "runtime_mode": "local",
+  "service_tier": "",
+  "skills": [],
+  "status": "working",
+  "thinking_level": "",
+  "updated_at": "2026-12-03T13:00:00Z",
+  "visibility": "workspace",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "archived_at": null,
+  "archived_by": null,
+  "avatar_url": "emoji:🎨",
+  "conversation_starters": [
+   "What is in review right now?",
+   "Summarise yesterday's merged PRs"
+  ],
+  "created_at": "2026-09-30T14:00:00Z",
+  "custom_args": [],
+  "custom_env_key_count": 0,
+  "description": "Design and QA agent: copy, illustrations, accessibility checks",
+  "disabled_runtime_skills": [],
+  "has_custom_env": false,
+  "id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "instructions": "You are Pixel, Northwind's design and QA agent. Keep copy short and friendly, follow the design system, and attach before/after screenshots.",
+  "invocation_targets": [
+   {
+    "target_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab",
+    "target_type": "workspace"
+   }
+  ],
+  "max_concurrent_tasks": 2,
+  "mcp_config": null,
+  "mcp_config_redacted": false,
+  "model": "openai/gpt-5-codex",
+  "name": "Pixel",
+  "owner_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "permission_mode": "public_to",
+  "runtime_bound": true,
+  "runtime_config": {},
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "runtime_mode": "local",
+  "service_tier": "",
+  "skills": [],
+  "status": "working",
+  "thinking_level": "",
+  "updated_at": "2026-12-03T13:00:00Z",
+  "visibility": "workspace",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

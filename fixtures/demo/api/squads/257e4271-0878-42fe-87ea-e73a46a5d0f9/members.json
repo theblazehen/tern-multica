@@ -1,0 +1,26 @@
+[
+ {
+  "created_at": "2026-10-14T14:00:00Z",
+  "id": "48274e79-b600-4c92-86ef-280578d7693d",
+  "member_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "member_type": "agent",
+  "role": "leader",
+  "squad_id": "257e4271-0878-42fe-87ea-e73a46a5d0f9"
+ },
+ {
+  "created_at": "2026-10-14T14:01:00Z",
+  "id": "7dc65874-8a30-46e8-8d49-9a62264621c3",
+  "member_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "member_type": "agent",
+  "role": "qa",
+  "squad_id": "257e4271-0878-42fe-87ea-e73a46a5d0f9"
+ },
+ {
+  "created_at": "2026-10-14T14:02:00Z",
+  "id": "909662f5-a883-472e-818e-9edde5a0736d",
+  "member_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "member_type": "member",
+  "role": "reviewer",
+  "squad_id": "257e4271-0878-42fe-87ea-e73a46a5d0f9"
+ }
+]

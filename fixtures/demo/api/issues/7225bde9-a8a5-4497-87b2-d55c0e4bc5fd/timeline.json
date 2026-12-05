@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-27T19:56:58Z",
+  "details": {},
+  "id": "09ec54bb-7724-4ec1-84a4-30a853b64c1f",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-27T19:57:58Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "8e1838de-7c8c-49c7-8f60-9b026f7fdbf8",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-07T07:42:12Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "8ea87c24-4237-4be2-8fcf-81820c3fb0e3",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-16T19:27:26Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "e6dd5cb0-67a6-4700-8017-467d95c51651",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-21T12:52:14Z",
+  "details": {},
+  "id": "c9145d6c-3acb-4c8a-89e1-0305891f022f",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#865](https://github.com/northwind-demo/platform/pull/865).\n\n**Changes**\n- Make the CI pipeline finish under 10 minutes\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-10-21T12:53:14Z",
+  "id": "0cacc993-f20c-4655-82f3-d1f805f5bd7d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-21T12:53:14Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-10-21T13:18:03Z",
+  "id": "b21fcab6-021b-4208-8956-50d8ad86e49b",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-21T13:18:03Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-21T13:20:03Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "fa962d34-7c3d-42b3-8d0e-8674e516e5a9",
+  "type": "activity"
+ }
+]

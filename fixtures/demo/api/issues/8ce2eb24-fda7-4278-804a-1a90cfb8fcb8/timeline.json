@@ -1,0 +1,12 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-16T04:35:16Z",
+  "details": {},
+  "id": "9aab1e7e-d74e-4735-8511-9d747660a2cd",
+  "type": "activity"
+ }
+]

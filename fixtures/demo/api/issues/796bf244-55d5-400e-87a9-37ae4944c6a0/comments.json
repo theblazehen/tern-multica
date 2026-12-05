@@ -1,0 +1,19 @@
+[
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-10-13T00:05:48Z",
+  "id": "b5391b65-b5e1-4fc2-8357-53061626b2d6",
+  "issue_id": "796bf244-55d5-400e-87a9-37ae4944c6a0",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-13T00:05:48Z"
+ }
+]

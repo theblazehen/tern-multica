@@ -1,0 +1,20 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "PR is up. One open question: should finished steps collapse, or stay visible with a check mark?",
+  "created_at": "2026-12-03T09:00:00Z",
+  "id": "badf646b-be6d-45ca-81a9-f4db94e216ab",
+  "issue_id": "4f877453-bece-4e8d-8a0c-dbb81b820e11",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "28f1fc02-da19-4675-83ff-4c3614208985",
+  "type": "comment",
+  "updated_at": "2026-12-03T09:00:00Z"
+ }
+]

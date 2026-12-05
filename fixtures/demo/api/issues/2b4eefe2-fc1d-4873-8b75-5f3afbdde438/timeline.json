@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-18T19:03:26Z",
+  "details": {},
+  "id": "eb7ddc17-4f84-4cf4-8700-f8307c01dbcb",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-07T15:26:44Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "87db8f65-dcac-4507-83a3-baf3d8cb891a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-26T11:50:03Z",
+  "details": {
+   "from": "in_progress",
+   "to": "blocked"
+  },
+  "id": "143d2c76-c6f6-47c8-8d24-844dc5c44e43",
+  "type": "activity"
+ }
+]

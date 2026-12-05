@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-11T00:27:00Z",
+  "details": {},
+  "id": "86c07597-4c97-47f6-8ad1-1e9f553ca204",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-11T00:28:00Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "86d1e69c-f53a-4e56-8886-87c63c8da533",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-16T01:24:59Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "63cfdd77-375e-4f61-87d6-3bf025a67767",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Same thing on my phone. Bumping priority.",
+  "created_at": "2026-11-17T12:15:45Z",
+  "id": "0bd2c8f4-6a8f-4fcc-8b20-8d87143c7f1c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-17T12:15:45Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-21T02:22:59Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "db4849ab-768e-4583-8893-3920eb84efa7",
+  "type": "activity"
+ }
+]

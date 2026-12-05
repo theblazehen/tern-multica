@@ -1,0 +1,36 @@
+[
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Who owns the follow-up for mobile?",
+  "created_at": "2026-10-24T00:37:33Z",
+  "id": "9f79eab9-248b-411c-87df-d53a790d8998",
+  "issue_id": "b0d4bdd6-40ac-4d07-8e31-a8cd1edf85ac",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-24T00:37:33Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Yes, I'll add it to this PR.",
+  "created_at": "2026-10-24T00:56:33Z",
+  "id": "9c7798cf-8129-4271-8454-3cc450bd3178",
+  "issue_id": "b0d4bdd6-40ac-4d07-8e31-a8cd1edf85ac",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-24T00:56:33Z"
+ }
+]

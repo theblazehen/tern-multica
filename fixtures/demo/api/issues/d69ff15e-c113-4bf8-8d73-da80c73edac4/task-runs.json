@@ -1,0 +1,40 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-02T05:11:21Z",
+  "created_at": "2026-12-02T05:07:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-02T05:07:30Z",
+  "error": null,
+  "id": "e752a7d3-75d3-44c5-8276-baed1319ac9a",
+  "issue_id": "d69ff15e-c113-4bf8-8d73-da80c73edac4",
+  "issue_identifier": "NW-261",
+  "issue_title": "Triage: Mentions autocomplete is slow in large workspaces",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-02T05:07:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Mentions autocomplete is slow in large workspaces",
+  "usage": [
+   {
+    "cache_read_tokens": 126000,
+    "cache_write_tokens": 15300,
+    "input_tokens": 120,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 2700,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-16T10:10:10Z",
+  "details": {},
+  "id": "bdf03022-ab51-4116-835b-bc1f0fac644c",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-16T10:11:10Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "c20471fb-86b1-43bc-80dd-fa930a9b93d0",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-25T20:50:39Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "56a13e99-aaa7-4b53-8395-b543538a620e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-04T07:31:08Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "494ffdec-af61-48a2-892f-9e4ef78e9d90",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T00:42:13Z",
+  "details": {},
+  "id": "a7588770-8ac9-468a-87c4-358c9c3b1de4",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#482](https://github.com/northwind-demo/web/pull/482).\n\n**Changes**\n- Customer logos are blurry on retina displays\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-11-09T00:43:13Z",
+  "id": "f0a39b6a-6b74-4f4b-8965-1fa0063cf21c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-09T00:43:13Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-11-09T00:49:22Z",
+  "id": "cfff9d59-5ffd-4f95-8ae6-e6cf7e55caa5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-09T00:49:22Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T00:51:22Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "41c77538-3e17-4359-8418-2b1918813126",
+  "type": "activity"
+ }
+]

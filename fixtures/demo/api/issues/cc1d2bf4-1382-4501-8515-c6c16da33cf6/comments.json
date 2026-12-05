@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#864](https://github.com/northwind-demo/platform/pull/864).\n\n**Changes**\n- Cache workspace settings in Redis\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-10-13T13:47:55Z",
+  "id": "6ab4ac3b-710f-4337-8bbe-c4f5a21b7759",
+  "issue_id": "cc1d2bf4-1382-4501-8515-c6c16da33cf6",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "8c9b5f5e-e033-4d35-8347-942d5cbe2068",
+  "type": "comment",
+  "updated_at": "2026-10-13T13:47:55Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "author_type": "member",
+  "content": "Approved. Please squash before merging.",
+  "created_at": "2026-10-13T14:11:10Z",
+  "id": "bb448944-1663-4183-8cd2-f6fc1a9c0776",
+  "issue_id": "cc1d2bf4-1382-4501-8515-c6c16da33cf6",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-13T14:11:10Z"
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "The pre-flight check failed on the `analytics` database (extension version). Parking this until the replica load test shows we can fail over safely.",
+  "created_at": "2026-11-27T14:00:00Z",
+  "id": "8d9a7ed4-3dd0-43f0-89e1-11278a4cb341",
+  "issue_id": "a5f9b8f4-f1e7-411d-8c66-bcd2f47691f9",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "c4596c15-6f3a-4f5c-87e9-5c69fc2bc44e",
+  "type": "comment",
+  "updated_at": "2026-11-27T14:00:00Z"
+ }
+]

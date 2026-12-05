@@ -1,0 +1,36 @@
+[
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-10-08T10:54:52Z",
+  "id": "8c2899a3-4064-4ea3-812c-afdd504b5df3",
+  "issue_id": "b73461b6-9a7f-469c-8419-6c3b82c5859c",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-08T10:54:52Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "author_type": "member",
+  "content": "Yes, I'll add it to this PR.",
+  "created_at": "2026-10-08T13:37:17Z",
+  "id": "b4ad4f38-9291-4541-87dc-c486e51f1435",
+  "issue_id": "b73461b6-9a7f-469c-8419-6c3b82c5859c",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-08T13:37:17Z"
+ }
+]

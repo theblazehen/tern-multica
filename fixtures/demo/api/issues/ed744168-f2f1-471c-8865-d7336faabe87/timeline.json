@@ -1,0 +1,38 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-09T23:49:51Z",
+  "details": {},
+  "id": "fda30899-04a2-4e38-83dd-4be160db327b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-09T23:50:51Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "0c56b964-45f0-4a45-86a1-e91c8abc84ce",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-20T20:34:46Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "c74b5b1b-4a6d-41d5-8c1e-7895c1ddd02e",
+  "type": "activity"
+ }
+]

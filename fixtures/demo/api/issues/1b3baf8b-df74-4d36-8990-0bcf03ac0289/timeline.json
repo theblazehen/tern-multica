@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-23T06:56:50Z",
+  "details": {},
+  "id": "8d30a504-f6ab-4adc-862c-2a321be8246c",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-23T06:57:50Z",
+  "details": {
+   "to_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "to_type": "member"
+  },
+  "id": "84fbd80d-6bae-497b-8589-75e829c03716",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-03T19:49:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "0aa7f3b8-0e22-4ab9-8113-532e2e108b35",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Fixed and verified on staging. Closing.",
+  "created_at": "2026-11-21T02:59:33Z",
+  "id": "fd36c70f-6f2b-4db5-80ea-7a24f00e17f6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-21T02:59:33Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-21T03:07:16Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "28476a3c-c151-4dc8-8358-f4c99f3fe863",
+  "type": "activity"
+ }
+]

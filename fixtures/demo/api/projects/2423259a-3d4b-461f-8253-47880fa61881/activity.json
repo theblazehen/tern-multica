@@ -1,0 +1,555 @@
+{
+ "entries": [
+  {
+   "action": "status_changed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T13:54:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "3811dfd7-c40b-4f29-84da-75cc22c2a8d9",
+   "issue_id": "232fb30f-5d83-47f2-8579-eac7230887e0",
+   "issue_identifier": "NW-191",
+   "issue_status": "in_progress",
+   "issue_title": "Onboarding: copy review and empty-state illustrations"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T12:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "5554a8f8-859b-43e2-8b55-2ea06b3e5040",
+   "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+   "issue_identifier": "NW-42",
+   "issue_status": "in_review",
+   "issue_title": "Ship the v2 onboarding flow"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T12:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "blocked"
+   },
+   "id": "6056df39-eb86-4cc7-89fc-0b3c8c1783b2",
+   "issue_id": "a6f79b42-b293-4c92-8106-4afd3b287d73",
+   "issue_identifier": "NW-192",
+   "issue_status": "blocked",
+   "issue_title": "Onboarding: analytics events for each step"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T11:58:00Z",
+   "details": {},
+   "id": "db20c393-e026-45bd-859b-0fca1a7cdc42",
+   "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+   "issue_identifier": "NW-42",
+   "issue_status": "in_review",
+   "issue_title": "Ship the v2 onboarding flow"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T09:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "feeb9613-2b11-44fb-8686-43fcfc58ed87",
+   "issue_id": "4f877453-bece-4e8d-8a0c-dbb81b820e11",
+   "issue_identifier": "NW-188",
+   "issue_status": "in_review",
+   "issue_title": "Onboarding: progress checklist in the sidebar"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T08:57:00Z",
+   "details": {},
+   "id": "5de23c43-f3ce-491d-87c8-a1905092e9c7",
+   "issue_id": "4f877453-bece-4e8d-8a0c-dbb81b820e11",
+   "issue_identifier": "NW-188",
+   "issue_status": "in_review",
+   "issue_title": "Onboarding: progress checklist in the sidebar"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-12-02T18:00:00Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "84eb22a1-4509-4eb7-8a63-270f0e11f353",
+   "issue_id": "39a6e09d-9c63-4aca-81db-a9a0657e3bcc",
+   "issue_identifier": "NW-263",
+   "issue_status": "todo",
+   "issue_title": "Review the onboarding copy deck"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-12-02T14:01:00Z",
+   "details": {
+    "to_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "to_type": "member"
+   },
+   "id": "71f68444-515b-4763-82bc-5d1edf697a9c",
+   "issue_id": "39a6e09d-9c63-4aca-81db-a9a0657e3bcc",
+   "issue_identifier": "NW-263",
+   "issue_status": "todo",
+   "issue_title": "Review the onboarding copy deck"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-12-02T14:00:00Z",
+   "details": {},
+   "id": "36d1dd3b-7aa7-4ec3-87c8-bfbda0d93447",
+   "issue_id": "39a6e09d-9c63-4aca-81db-a9a0657e3bcc",
+   "issue_identifier": "NW-263",
+   "issue_status": "todo",
+   "issue_title": "Review the onboarding copy deck"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-02T12:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "0820ad71-c7a0-4194-8944-b30c67c32e00",
+   "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+   "issue_identifier": "NW-243",
+   "issue_status": "in_review",
+   "issue_title": "Pricing page: annual and monthly toggle"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-02T11:55:00Z",
+   "details": {},
+   "id": "cdeeb053-e01e-4c87-8c68-8969f360ae88",
+   "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+   "issue_identifier": "NW-243",
+   "issue_status": "in_review",
+   "issue_title": "Pricing page: annual and monthly toggle"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-12-01T13:06:09Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "4e2b7035-4140-4e8f-8986-783d4d70c3f9",
+   "issue_id": "7921bf94-589e-4c67-8080-a66946f13e95",
+   "issue_identifier": "NW-258",
+   "issue_status": "backlog",
+   "issue_title": "Careers page backed by the ATS feed"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-12-01T13:05:09Z",
+   "details": {},
+   "id": "b1dc7fdf-103f-4463-8af0-097f039858aa",
+   "issue_id": "7921bf94-589e-4c67-8080-a66946f13e95",
+   "issue_identifier": "NW-258",
+   "issue_status": "backlog",
+   "issue_title": "Careers page backed by the ATS feed"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-01T01:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "332ad392-c4bb-48ee-85d9-9f404d10ffa3",
+   "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+   "issue_identifier": "NW-243",
+   "issue_status": "in_review",
+   "issue_title": "Pricing page: annual and monthly toggle"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "31d36644-349a-45fb-8d37-841d8d54b7b7",
+   "issue_id": "4a423acd-0c90-4337-8c00-7eecaee04d5e",
+   "issue_identifier": "NW-244",
+   "issue_status": "in_progress",
+   "issue_title": "Responsive images and lazy loading"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-30T06:07:17Z",
+   "details": {},
+   "id": "d33e92f8-a58a-46ff-8882-1deea050092b",
+   "issue_id": "f0b60cf6-b6b4-4984-8cd7-6740c6e0f2db",
+   "issue_identifier": "NW-248",
+   "issue_status": "backlog",
+   "issue_title": "Case study images load before the page text"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:30:00Z",
+   "details": {
+    "to": "2026-12-05"
+   },
+   "id": "727dd3ba-6d3e-4341-8d2d-4f60e9e10ed5",
+   "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+   "issue_identifier": "NW-243",
+   "issue_status": "in_review",
+   "issue_title": "Pricing page: annual and monthly toggle"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:30:00Z",
+   "details": {
+    "to": "2026-12-14"
+   },
+   "id": "4cdd0273-7a3b-4c8d-8a6f-82d3f7dc2ede",
+   "issue_id": "4a423acd-0c90-4337-8c00-7eecaee04d5e",
+   "issue_identifier": "NW-244",
+   "issue_status": "in_progress",
+   "issue_title": "Responsive images and lazy loading"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "af3aca4a-f4f6-49d9-85f8-31ca9b7d44d8",
+   "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+   "issue_identifier": "NW-243",
+   "issue_status": "in_review",
+   "issue_title": "Pricing page: annual and monthly toggle"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "753f4cac-5660-4ceb-8954-a78bdde02ebe",
+   "issue_id": "a660172a-8e19-4bef-8b00-00546a9d6c44",
+   "issue_identifier": "NW-178",
+   "issue_status": "done",
+   "issue_title": "Launch checklist for the new site"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:00:00Z",
+   "details": {},
+   "id": "0eaa1ecf-314a-41b7-8782-bb30cfa21712",
+   "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+   "issue_identifier": "NW-243",
+   "issue_status": "in_review",
+   "issue_title": "Pricing page: annual and monthly toggle"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:00:00Z",
+   "details": {},
+   "id": "93077f49-6775-4bb4-8d4c-4f3534617f48",
+   "issue_id": "4a423acd-0c90-4337-8c00-7eecaee04d5e",
+   "issue_identifier": "NW-244",
+   "issue_status": "in_progress",
+   "issue_title": "Responsive images and lazy loading"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-29T08:12:49Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "7f394cdf-f9d9-42c6-864b-ba17300b4534",
+   "issue_id": "12b286da-4be8-453f-825f-3a4334e1d2c6",
+   "issue_identifier": "NW-226",
+   "issue_status": "in_progress",
+   "issue_title": "Switch analytics to the cookieless setup"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-28T14:30:00Z",
+   "details": {
+    "to": "2026-12-27"
+   },
+   "id": "c448df2d-cab0-4cb2-8e51-85d7f3d6866e",
+   "issue_id": "677305c2-433d-4f0e-80d6-d1c33a179167",
+   "issue_identifier": "NW-238",
+   "issue_status": "backlog",
+   "issue_title": "Redirects from the old URLs"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-28T14:00:00Z",
+   "details": {},
+   "id": "4ca00c49-b395-4a03-8f9a-df6a9fa4feb9",
+   "issue_id": "677305c2-433d-4f0e-80d6-d1c33a179167",
+   "issue_identifier": "NW-238",
+   "issue_status": "backlog",
+   "issue_title": "Redirects from the old URLs"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T14:30:00Z",
+   "details": {
+    "to": "2026-12-05"
+   },
+   "id": "b38b6250-d6fb-4d64-87bc-b71922601f8d",
+   "issue_id": "6a3a484d-1bc4-4f78-810e-f7c4a6b703a7",
+   "issue_identifier": "NW-232",
+   "issue_status": "todo",
+   "issue_title": "Accessibility audit of the key pages"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T14:01:00Z",
+   "details": {
+    "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+    "to_type": "agent"
+   },
+   "id": "438ed387-077a-4ab0-87cf-ed06987fdd8d",
+   "issue_id": "6a3a484d-1bc4-4f78-810e-f7c4a6b703a7",
+   "issue_identifier": "NW-232",
+   "issue_status": "todo",
+   "issue_title": "Accessibility audit of the key pages"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T14:00:00Z",
+   "details": {},
+   "id": "c22f86ba-52c9-4e18-875a-4e7ad57dd236",
+   "issue_id": "6a3a484d-1bc4-4f78-810e-f7c4a6b703a7",
+   "issue_identifier": "NW-232",
+   "issue_status": "todo",
+   "issue_title": "Accessibility audit of the key pages"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T12:14:56Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "580bd113-22d4-4571-878f-54603ec77abe",
+   "issue_id": "609f0530-ef50-41e7-84dd-d31815c6e65e",
+   "issue_identifier": "NW-213",
+   "issue_status": "todo",
+   "issue_title": "Status badge in the site footer"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T15:41:59Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "1e59c820-c907-4e98-8352-dafa199cf9b0",
+   "issue_id": "fa2345cd-ec62-4af5-8998-190efd514849",
+   "issue_identifier": "NW-144",
+   "issue_status": "done",
+   "issue_title": "Search results page flashes unstyled content"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T15:19:03Z",
+   "details": {},
+   "id": "32f0a721-ee78-48d7-8486-5d5cf6f2a8fa",
+   "issue_id": "fa2345cd-ec62-4af5-8998-190efd514849",
+   "issue_identifier": "NW-144",
+   "issue_status": "done",
+   "issue_title": "Search results page flashes unstyled content"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-26T14:27:43Z",
+   "details": {
+    "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "to_type": "member"
+   },
+   "id": "7e3a152c-4876-4b03-8ff4-8253179ec72f",
+   "issue_id": "12b286da-4be8-453f-825f-3a4334e1d2c6",
+   "issue_identifier": "NW-226",
+   "issue_status": "in_progress",
+   "issue_title": "Switch analytics to the cookieless setup"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-26T14:26:43Z",
+   "details": {},
+   "id": "6ad72905-2b62-4183-8ffe-4521c63ec6e2",
+   "issue_id": "12b286da-4be8-453f-825f-3a4334e1d2c6",
+   "issue_identifier": "NW-226",
+   "issue_status": "in_progress",
+   "issue_title": "Switch analytics to the cookieless setup"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-25T07:20:23Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "fcd938fb-3c5e-40af-8d4a-0ad2ca7d253f",
+   "issue_id": "10637a5a-5e0c-4148-8859-e77b7f98cbdb",
+   "issue_identifier": "NW-220",
+   "issue_status": "todo",
+   "issue_title": "Dark theme for the docs and marketing pages"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-25T07:19:23Z",
+   "details": {},
+   "id": "1fea7c26-2eda-4751-8541-bab2985c329f",
+   "issue_id": "10637a5a-5e0c-4148-8859-e77b7f98cbdb",
+   "issue_identifier": "NW-220",
+   "issue_status": "todo",
+   "issue_title": "Dark theme for the docs and marketing pages"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-24T15:11:00Z",
+   "details": {},
+   "id": "6728c802-f2a1-4019-8d94-b2e669f84876",
+   "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+   "issue_identifier": "NW-42",
+   "issue_status": "in_review",
+   "issue_title": "Ship the v2 onboarding flow"
+  },
+  {
+   "action": "task_failed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-24T14:06:00Z",
+   "details": {},
+   "id": "c94cd183-f6e6-423c-816c-5606be1c7956",
+   "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+   "issue_identifier": "NW-42",
+   "issue_status": "in_review",
+   "issue_title": "Ship the v2 onboarding flow"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-24T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "d0bf9d8a-ef2d-4e0e-833c-394b1178fd2c",
+   "issue_id": "e8f47178-65cf-48a0-8840-caefcfc6f5a8",
+   "issue_identifier": "NW-210",
+   "issue_status": "in_progress",
+   "issue_title": "Homepage hero and navigation redesign"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-23T14:30:00Z",
+   "details": {
+    "to": "2026-12-20"
+   },
+   "id": "90e9aa34-8179-45ff-88b7-78695623591a",
+   "issue_id": "2bff6201-15a9-4b6c-8dee-0c96d9b5717e",
+   "issue_identifier": "NW-215",
+   "issue_status": "todo",
+   "issue_title": "Move the blog to the new CMS"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-23T14:01:00Z",
+   "details": {
+    "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "to_type": "member"
+   },
+   "id": "e4aa444f-6903-4354-8eb0-3a43ee181859",
+   "issue_id": "2bff6201-15a9-4b6c-8dee-0c96d9b5717e",
+   "issue_identifier": "NW-215",
+   "issue_status": "todo",
+   "issue_title": "Move the blog to the new CMS"
+  }
+ ],
+ "next_cursor": null
+}

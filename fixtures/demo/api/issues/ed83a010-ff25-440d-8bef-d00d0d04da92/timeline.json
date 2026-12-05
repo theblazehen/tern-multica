@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-23T15:39:28Z",
+  "details": {},
+  "id": "b3c83f13-3188-4ea2-8c1d-8b7fe4958f79",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-23T15:40:28Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "649bbcfb-b9de-4970-8bf6-d28bbb1d57b8",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-23T21:21:41Z",
+  "details": {
+   "from": "backlog",
+   "to": "todo"
+  },
+  "id": "170eb62c-b807-41c9-81cc-8e1f647cf798",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can reproduce on staging with the steps above.",
+  "created_at": "2026-11-04T08:53:18Z",
+  "id": "a41b867c-4833-4009-8070-91011c080359",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-04T08:53:18Z"
+ }
+]

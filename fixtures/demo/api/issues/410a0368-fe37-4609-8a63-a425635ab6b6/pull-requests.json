@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 115,
+   "author_login": "northwind-bot",
+   "branch": "nw-21-onboarding-welcome-screen-with-worksp",
+   "changed_files": 2,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-10-12T14:00:00Z",
+   "deletions": 37,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/474",
+   "id": "b5f95855-e7e0-46d4-8479-c932dd4b7146",
+   "link_source": "branch",
+   "merged_at": "2026-10-12T14:00:00Z",
+   "number": 474,
+   "pr_created_at": "2026-10-12T12:16:45Z",
+   "pr_updated_at": "2026-10-12T14:00:00Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Onboarding: welcome screen with workspace name prompt",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

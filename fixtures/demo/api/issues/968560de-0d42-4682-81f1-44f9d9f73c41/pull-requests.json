@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 173,
+   "author_login": "tomas",
+   "branch": "nw-109-add-structured-data-for-the-product-p",
+   "changed_files": 5,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-16T00:37:08Z",
+   "deletions": 110,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/483",
+   "id": "98dd02c1-2264-4be5-882a-c37d7a321035",
+   "link_source": "branch",
+   "merged_at": "2026-11-16T00:37:08Z",
+   "number": 483,
+   "pr_created_at": "2026-11-15T19:58:23Z",
+   "pr_updated_at": "2026-11-16T00:37:08Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Add structured data for the product pages",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

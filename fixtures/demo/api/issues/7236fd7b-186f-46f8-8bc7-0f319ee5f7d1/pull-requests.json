@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 287,
+   "author_login": "northwind-bot",
+   "branch": "nw-40-trim-unused-css-from-the-landing-bund",
+   "changed_files": 11,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-10-18T17:31:50Z",
+   "deletions": 94,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/web/pull/477",
+   "id": "22277d1d-6b20-4efc-8817-2197f7c24cbf",
+   "link_source": "branch",
+   "merged_at": "2026-10-18T17:31:50Z",
+   "number": 477,
+   "pr_created_at": "2026-10-18T12:25:22Z",
+   "pr_updated_at": "2026-10-18T17:31:50Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Trim unused CSS from the landing bundle",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-31T16:16:37Z",
+  "details": {},
+  "id": "23d5fcc5-895f-452e-8370-e800aa3fcb5b",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Who owns the follow-up for mobile?",
+  "created_at": "2026-11-08T04:59:29Z",
+  "id": "f3dc9841-5efd-440a-843d-8af2bd133db8",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-08T04:59:29Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-10T02:07:53Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "c769f5f9-06cf-4dd9-8bb9-9a1e94ed3c8a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-24T04:54:48Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "eedff9fb-6021-4c21-8c2c-8049cd8ef67d",
+  "type": "activity"
+ }
+]

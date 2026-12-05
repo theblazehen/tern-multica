@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#144](https://github.com/northwind-demo/billing/pull/144).\n\n**Changes**\n- Rename plan identifiers to the new names\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/billing/payments\t1.903s\n```",
+  "created_at": "2026-11-04T14:00:16Z",
+  "id": "bea79960-8881-4802-85ce-3a2e8e67fea7",
+  "issue_id": "70f412e7-0c4a-403f-8d27-fc9ef8527bab",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "c5c149ab-e2dc-498f-8c38-6daa6ec21a57",
+  "type": "comment",
+  "updated_at": "2026-11-04T14:00:16Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-11-04T14:45:26Z",
+  "id": "ec79336f-6601-4a74-82bb-f6e2615f665c",
+  "issue_id": "70f412e7-0c4a-403f-8d27-fc9ef8527bab",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-04T14:45:26Z"
+ }
+]

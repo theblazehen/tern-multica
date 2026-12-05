@@ -1,0 +1,53 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-27T10:42:45Z",
+  "details": {},
+  "id": "2b9fdc15-71a9-4fd5-8da2-1575abbd82f5",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-27T15:41:24Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "f1ec7341-7b4f-40c2-8cae-4a4c6ca6f592",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Who owns the follow-up for mobile?",
+  "created_at": "2026-11-28T08:15:17Z",
+  "id": "fa730dc2-2d86-4ee1-83d0-963a6dd9cea5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-28T08:15:17Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Not for the first version. I'll note it as a follow-up.",
+  "created_at": "2026-11-28T09:41:05Z",
+  "id": "ff9d7bd6-6e68-4925-8036-ba9a9bdbbd32",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-28T09:41:05Z"
+ }
+]

@@ -1,0 +1,166 @@
+/* 10-kinds: Tern's stock kinds restyled the web app's way, so every view moves toward the web with no
+   code change. Inner classes (.sf-tbl-*, .sf-card-*, .pk-*) are Tern's structure (may change); each is
+   anchored to its kind. Selectors double a stable class where Tern's chat-skin rules would outrank us. */
+
+/* ---- tables: collection-grid look (autopilots-page.tsx:348-417): quiet header, no row dividers,
+   neutral hover and selection without the accent bar. Tern places body rows at a fixed pitch of the
+   region line + 6 px (24 px): neither cell/row height, padding nor gap moves it (measured), so the
+   web's 36 px rows need composite mc.row lists (kit.IssueLine) ---- */
+.sf-table .sf-tbl-h {
+  height: 28px;
+  font: 500 12px/28px var(--sans);
+  color: var(--mc-muted);
+  box-shadow: inset 0 -1px 0 var(--mc-line-soft);
+}
+.sf-table .sf-tbl-h.sorted { color: var(--mc-fg); }
+.sf-table .sf-tbl-c { box-shadow: none; }
+.sf-table .sf-tbl-c:not(.c-text, .c-badge, .c-btn, .c-spark, .meter) { display: flex; align-items: center; }
+.sf-table .sf-tbl-c.ta-end:not(.c-text, .c-badge, .c-btn, .c-spark, .meter) { justify-content: flex-end; }
+.sf-table .sf-tbl-c.mono { font-family: var(--sans); font-size: 12.5px; font-variant-numeric: tabular-nums; color: var(--mc-muted); }
+.sf-table .sf-tbl-row { border-radius: 6px; transition: background-color 150ms ease; }
+.sf-table.selectable .sf-tbl-body > .sf-tbl-row:not(.dis):hover { background-color: var(--mc-hover); }
+.sf-table.selectable .sf-tbl-body > .sf-tbl-row:not(.dis):active { background-color: var(--mc-sel); }
+.sf-table .sf-tbl-body > .sf-tbl-row.sel,
+.sf-table.selectable .sf-tbl-body > .sf-tbl-row.sel:hover { background-color: var(--mc-sel); box-shadow: none; }
+.sf-table .sf-tbl-body > .sf-tbl-row.sel > .sf-tbl-c, .sf-table .sf-tbl-row:hover > .sf-tbl-c { box-shadow: none; }
+.sf-table .sf-tbl-dot { width: 7px; height: 7px; }
+.sf-table .sf-tbl-c.c-badge .sf-badge { height: 20px; }
+/* Tern's table/list checkboxes (.cbx) in the web's accent-primary (near-black / near-white) */
+.sf .cbx.on .cbx-box, .sf .cbx.mixed .cbx-box { background: var(--mc-primary); box-shadow: none; }
+.sf .cbx.on .cbx-box .ico { color: var(--mc-on-primary); }
+.sf .cbx.mixed .cbx-dash { background: var(--mc-on-primary); }
+
+/* ---- stock avatars (ui.Avatar / ui.Avatars): the web draws every actor as a neutral circle with
+   muted initials (actor-avatar.tsx:49-97), no seeded colors; the face color is inline, hence !important ---- */
+.sf.sf-avatar, .sf.sf-avatars .av { --av-r: 50%; }
+.sf-avatar .av-face, .sf-avatars .av-face { background: var(--mc-mutedbg) !important; color: var(--mc-muted) !important; font-weight: 500; text-transform: uppercase; font-family: var(--sans); box-shadow: inset 0 0 0 1px rgb(from var(--mc-fg) r g b / 6%); }
+.sf-avatar .av-dot { border-color: var(--mc-surface); }
+
+/* ---- tabs: underline strips become the web's ghost nav pills; segmented tabs the web's Tabs ---- */
+.sf.sf-tabs:not(.seg) { gap: 2px; box-shadow: none; font: 500 13px/1 var(--sans); }
+.sf.sf-tabs:not(.seg) > .sf-tab {
+  height: 28px;
+  margin: 2px 0;
+  padding: 0 10px;
+  border-radius: 6px;
+  color: var(--mc-muted);
+  box-shadow: none;
+}
+.sf.sf-tabs:not(.seg) > .sf-tab:hover { color: var(--mc-fg); background-color: var(--mc-hover); }
+.sf.sf-tabs:not(.seg) > .sf-tab.on { color: var(--mc-fg); background-color: var(--mc-sel); box-shadow: none; }
+.sf.sf-tabs.seg { height: 30px; padding: 3px; border-radius: 9px; background: var(--mc-mutedbg); box-shadow: none; }
+.sf.sf-tabs.seg > .sf-tab { height: 24px; padding: 0 10px; border-radius: 6px; font: 500 12.5px/1 var(--sans); color: var(--mc-muted); }
+.sf.sf-tabs.seg > .sf-tab:hover { color: var(--mc-fg); }
+.sf.sf-tabs.seg > .sf-tab.on { color: var(--mc-fg); background: var(--mc-surface); box-shadow: 0 0 0 1px var(--mc-line), var(--mc-shadow); }
+
+/* ---- lists and nav (panel-nav.tsx:299-324): 30 px rows, radius 6, hover fill, selection a neutral
+   fill with foreground text, no accent bar ---- */
+.sf.sf-list { --sf-row: 30px; }
+.sf-list .sf.sf-item { border-radius: 6px; padding: 0 8px 0 10px; transition: background-color 150ms ease; }
+.sf-list .sf.sf-item:hover { background-color: var(--mc-hover); }
+.sf-list .sf.sf-item.sel, .sf-list .sf.sf-item.sel:hover { background-color: var(--mc-sel); box-shadow: none; color: var(--mc-fg); }
+.sf-list .sf-item .sf-item-ic { color: var(--mc-muted); }
+.sf-list .sf-item.sel .sf-item-ic { color: var(--mc-fg); }
+.sf-list .sf-item .sf-item-value { color: var(--mc-faint); font-size: 12px; }
+.sf-list .sf-item .sf-item-detail { color: var(--mc-muted); }
+.sf.sf-nav .sf-nav-item { border-radius: 8px; color: var(--mc-muted); }
+.sf.sf-nav .sf-nav-item.on { background: var(--mc-sel); color: var(--mc-fg); box-shadow: none; border-color: transparent; }
+
+/* ---- cards (comment card, board card, page card): radius 12, hairline, soft shadow, flat surface ---- */
+.sf.sf-card { background: var(--mc-surface); box-shadow: inset 0 0 0 1px var(--mc-line), var(--mc-shadow); }
+.sf.sf-card[data-tone]:not([data-tone='neutral']) { box-shadow: inset 0 0 0 1px rgb(from var(--tc) r g b / 30%), var(--mc-shadow); }
+.sf.sf-card.selected { box-shadow: inset 0 0 0 1px var(--mc-ring), 0 0 0 2px rgb(from var(--mc-ring) r g b / 25%); }
+.sf.sf-card > .sf-card-head { font-weight: 600; }
+.sf.sf-card.noic > .sf-card-body { padding-left: 12px; }
+.sf.sf-card.sf-act:hover { background: light-dark(#fcfcfd, #1c1c20); }
+
+/* ---- sections: the web's detail blocks: a semibold title with a small chevron after it, the body
+   flush (no guide line, no indent) ---- */
+.sf.sf-section > .sf-section-head { font-weight: 600; color: var(--mc-fg); min-height: 26px; }
+.sf.sf-section > .sf-section-head > .sf-chev { order: 2; color: var(--mc-faint); }
+.sf.sf-section.collapsible > .sf-section-head:hover { background: var(--mc-hover); }
+.sf.sf-section > .sf-section-body { margin-left: 0; padding: 4px 0 8px 0; box-shadow: none; }
+
+/* ---- buttons (button.tsx; tokens.css:146-158): outline default, near-black primary, ghost quiet ---- */
+.sf.sf-button {
+  border-radius: 8px;
+  color: var(--mc-fg);
+  background: var(--mc-surface);
+  box-shadow: inset 0 0 0 1px var(--mc-line), var(--mc-shadow);
+  font: 500 12.5px/1 var(--sans);
+}
+.sf.sf-button:hover { color: var(--mc-fg); background: var(--mc-hover); }
+.sf.sf-button[data-size='sm'] { border-radius: 6px; font-size: 12px; }
+.sf.sf-button[data-variant='primary'] { color: var(--mc-on-primary); background: var(--mc-primary); box-shadow: none; }
+.sf.sf-button[data-variant='primary']:hover { background: rgb(from var(--mc-primary) r g b / 88%); box-shadow: none; }
+.sf.sf-button[data-variant='quiet'] { color: var(--mc-muted); background: transparent; box-shadow: none; }
+.sf.sf-button[data-variant='quiet']:hover { color: var(--mc-fg); background: var(--mc-hover); }
+.sf.sf-button[data-variant='danger'] { color: var(--mc-danger); background: rgb(from var(--mc-danger) r g b / 8%); box-shadow: none; }
+.sf.sf-button.on { color: var(--mc-fg); background: var(--mc-sel); box-shadow: none; }
+.sf.sf-button.only-ic { color: var(--mc-muted); }
+.sf.sf-button.only-ic:hover { color: var(--mc-fg); }
+.sf.sf-button:focus-visible { box-shadow: 0 0 0 1px var(--mc-ring), 0 0 0 3px rgb(from var(--mc-ring) r g b / 40%) !important; }
+/* keycaps inside buttons: kept (the keys stay visible) but as faint letters, not boxes */
+.sf-button > .sf-kbd .kbd { height: 14px; min-width: 12px; padding: 0 2px; border: 0; background: transparent; box-shadow: none; color: var(--mc-faint); font: 500 10.5px/1 var(--sans); opacity: 1; }
+.sf-button[data-variant='primary'] > .sf-kbd .kbd { color: rgb(from var(--mc-on-primary) r g b / 60%); background: transparent; }
+
+/* ---- badges: the web's soft pills (rounded-full, caption medium, tinted, no ring) ---- */
+.sf.sf-badge, .sf-tbl-c .sf-badge {
+  height: 20px;
+  padding: 0 8px;
+  font: 500 11.5px/1 var(--sans);
+  background: light-dark(rgb(from var(--tc) r g b / 10%), rgb(from var(--tc) r g b / 16%));
+  box-shadow: none;
+}
+.sf.sf-badge:not([data-tone]), .sf.sf-badge[data-tone='neutral'], .sf-tbl-c .sf-badge:not([data-tone]) { color: var(--mc-fg2); background: var(--mc-mutedbg); box-shadow: none; }
+.sf.sf-badge[data-tone='muted'] { color: var(--mc-muted); background: var(--mc-mutedbg); }
+
+/* ---- keys: the web Kbd (muted fill, muted text, small) for legends and inline hints ---- */
+.sf .sf-t-key { padding: 0 5px; border-radius: 4px; color: var(--mc-muted); background: var(--mc-mutedbg); box-shadow: none; font: 500 11px/1 var(--sans); }
+.sf.sf-kbd .kbd { height: 18px; min-width: 18px; border: 0; border-radius: 4px; background: var(--mc-mutedbg); color: var(--mc-muted); box-shadow: none; font: 500 11px/1 var(--sans); }
+
+/* ---- kv: label column muted, a little air ---- */
+.sf.sf-kv { row-gap: 6px; column-gap: 16px; }
+.sf-kv .sf-kv-k { color: var(--mc-muted); }
+
+/* ---- inputs and editors (input.tsx): hairline frame, radius 8, focus ring ring/40 ---- */
+.sf.sf-input { border-radius: 8px; background: transparent; box-shadow: inset 0 0 0 1px var(--mc-line); }
+.sf.sf-input.focused { box-shadow: inset 0 0 0 1px var(--mc-ring), 0 0 0 3px rgb(from var(--mc-ring) r g b / 25%); }
+.sf.sf-editor { border-radius: 8px; background: var(--mc-surface); box-shadow: inset 0 0 0 1px var(--mc-line); }
+.sf.sf-editor.focused { box-shadow: inset 0 0 0 1px var(--mc-ring), 0 0 0 3px rgb(from var(--mc-ring) r g b / 25%); }
+
+/* ---- overlays and pickers (dialog.tsx, popover): opaque raised card, hairline, soft shadow ---- */
+.sf-overlay .sf-ov-card::after, .sf-picker .pk-sheet::after { display: none; }
+.sf-overlay .sf-ov-head { font: 600 14px/1.3 var(--sans); color: var(--mc-fg); box-shadow: inset 0 -1px 0 var(--mc-line-soft); }
+.sf-picker .pk-sheet { border-radius: 12px; }
+.sf-picker.sz-md .pk-sheet { border-radius: 12px; }
+.sf-picker .pk-head { box-shadow: inset 0 -1px 0 var(--mc-line-soft); }
+.sf-picker .pk-row { border-radius: 6px; }
+.sf-picker .pk-row:not(.grp):hover { background: var(--mc-hover); }
+.sf-picker .pk-row.sel, .sf-picker .pk-row.sel:hover { background: var(--mc-sel); }
+.sf-picker .pk-search .caret { background: var(--mc-fg); }
+.sf-picker .pk-dot { width: 8px; height: 8px; }
+.sf-picker .pk-cur { color: var(--mc-fg); }
+/* picker item marks (ui.PickerItem.Mark faces: people, agents): neutral muted circles like every web
+   avatar, not Tern's seeded colors (the color is inline, hence !important) */
+.sf-picker .pk-mark:not(.none, .logo) { border-radius: 50%; background: var(--mc-mutedbg) !important; color: var(--mc-muted) !important; font-weight: 500; box-shadow: inset 0 0 0 1px rgb(from var(--mc-fg) r g b / 6%); }
+
+/* ---- empty states, rules, stats, split handles ---- */
+.sf.sf-rule { color: var(--mc-muted); }
+.sf-split .sf-split-handle { background: var(--mc-line); }
+.sf-stats .sf-stat { box-shadow: inset 1px 0 0 var(--mc-line); }
+.sf-stats .sf-stat-value { font-variant-numeric: tabular-nums; }
+
+/* ---- scrollbars (base.css:588-595): 6 px thumb, black 10% / white 8% ---- */
+.sf-scroll > .sf-scroll-bar > .sf-scroll-thumb { width: 6px; background: var(--mc-scroll); }
+.sf-scroll > .sf-scroll-bar:hover .sf-scroll-thumb { width: 6px; background: var(--mc-scroll-hover); }
+
+/* ---- markdown: reading text a touch larger, links in brand ---- */
+.sf-md .md { line-height: 20px; }
+.sf-md .md a { color: var(--mc-brand); }
+.sf-md .md code { border-radius: 4px; background: var(--mc-mutedbg); }
+
+/* ---- motion: honour reduced motion ---- */
+@media (prefers-reduced-motion: reduce) {
+  .sf-table .sf-tbl-row, .sf-list .sf.sf-item { transition: none; }
+}

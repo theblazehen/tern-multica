@@ -1,0 +1,128 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "created_at": "2026-12-03T13:10:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "has_unread": true,
+  "id": "719600e9-24ea-45dd-8c49-c24c1123ee84",
+  "last_message": {
+   "content": "Only the event schema. The events hang off the checklist's step ids, so wiring them now means renaming later. I'd write the schema today and wire it after the merge.",
+   "created_at": "2026-12-03T13:41:00Z",
+   "failure_reason": null,
+   "message_kind": "message",
+   "role": "assistant"
+  },
+  "pinned": true,
+  "project_id": null,
+  "status": "active",
+  "title": "Plan the v2 onboarding launch",
+  "unread_count": 1,
+  "updated_at": "2026-12-03T13:41:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "created_at": "2026-12-03T09:00:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "has_unread": false,
+  "id": "5f3aca09-a0c0-4b8b-89b3-004c547fa392",
+  "last_message": {
+   "content": "Opened it and assigned it to myself. I'll post the before/after numbers there.",
+   "created_at": "2026-12-03T09:11:00Z",
+   "failure_reason": null,
+   "message_kind": "message",
+   "role": "assistant"
+  },
+  "pinned": false,
+  "project_id": null,
+  "status": "active",
+  "title": "Why is checkout latency up?",
+  "unread_count": 0,
+  "updated_at": "2026-12-03T09:11:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "created_at": "2026-12-03T13:34:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "has_unread": false,
+  "id": "bfa4d51c-e36b-4d6c-8882-76da4ba58f61",
+  "last_message": {
+   "content": "Yes, and link every item to its issue.",
+   "created_at": "2026-12-03T13:57:00Z",
+   "failure_reason": null,
+   "message_kind": "message",
+   "role": "user"
+  },
+  "pinned": false,
+  "project_id": null,
+  "status": "active",
+  "title": "Draft the December changelog",
+  "unread_count": 0,
+  "updated_at": "2026-12-03T13:57:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "created_at": "2026-12-03T13:10:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "has_unread": true,
+  "id": "b41c65e0-1bbe-4ae7-8ea3-68969479e3f1",
+  "last_message": {
+   "content": "",
+   "created_at": "2026-12-03T13:46:00Z",
+   "failure_reason": null,
+   "message_kind": "no_response",
+   "role": "assistant"
+  },
+  "pinned": false,
+  "project_id": null,
+  "status": "active",
+  "title": "Flaky iOS snapshot tests",
+  "unread_count": 1,
+  "updated_at": "2026-12-03T13:46:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "created_at": "2026-12-01T14:00:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "has_unread": false,
+  "id": "c5b6ce91-eafb-4340-8f35-41c77f8d237d",
+  "last_message": {
+   "content": "Two failures, both in the plan cards:\n\n- Muted price note: 3.1:1 on white, needs 4.5:1. Use `--fg-muted-strong`.\n- \"Most popular\" badge text: 3.8:1. Darken the badge to `#1d4ed8`.\n\nThe icon-only link to the FAQ also needs an accessible name.",
+   "created_at": "2026-12-01T14:04:00Z",
+   "failure_reason": null,
+   "message_kind": "message",
+   "role": "assistant"
+  },
+  "pinned": false,
+  "project_id": null,
+  "status": "active",
+  "title": "Contrast check for the pricing page",
+  "unread_count": 0,
+  "updated_at": "2026-12-01T14:04:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "created_at": "2026-11-21T14:00:00Z",
+  "creator_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "has_unread": false,
+  "id": "5fa244f2-d88f-47eb-855e-505a8c6c7521",
+  "last_message": {
+   "content": "Upgrade the replicas first, fail over, then the old primary. Snapshot before each step. One blocker: the analytics database runs an extension version that 16 does not support, so that one upgrades first.",
+   "created_at": "2026-11-21T14:02:00Z",
+   "failure_reason": null,
+   "message_kind": "message",
+   "role": "assistant"
+  },
+  "pinned": false,
+  "project_id": null,
+  "status": "archived",
+  "title": "Postgres 16 upgrade plan",
+  "unread_count": 0,
+  "updated_at": "2026-11-21T14:02:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

@@ -1,0 +1,25 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-25T08:13:22Z",
+  "details": {},
+  "id": "3b0021a8-3236-4562-8082-e2d3965ce769",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-27T11:47:57Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "44705b24-b85c-47e2-819a-e4f7cbedd867",
+  "type": "activity"
+ }
+]

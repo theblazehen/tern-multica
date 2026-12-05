@@ -1,0 +1,116 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-05T19:42:58Z",
+  "details": {},
+  "id": "1fb76cf6-1080-4273-8ab2-5e72591ef7ed",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-05T19:43:58Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "818c2b6a-dc5b-410e-8a4f-070f75924d4d",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Customer confirmed the fix works for them.",
+  "created_at": "2026-11-07T02:01:50Z",
+  "id": "a27872a7-d12d-4eb5-86a7-459a4b8dcbc2",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-07T02:01:50Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-13T01:24:35Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "db384b76-ad66-45d9-8281-635052dd565a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-20T07:06:12Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "3ab53887-dbfc-4515-8eb6-6d1df04246a7",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-23T21:31:17Z",
+  "details": {},
+  "id": "af4e2493-35cc-42b7-8f1b-969ecec7c91c",
+  "type": "activity"
+ },
+ {
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#215](https://github.com/northwind-demo/mobile/pull/215).\n\n**Changes**\n- Pull to refresh spinner never stops offline\n- Added a regression test\n\n**Checks**\n```\nPASS  src/links/deepLink.test.ts\n```",
+  "created_at": "2026-11-23T21:32:17Z",
+  "id": "7cbd75ed-8c11-49cb-8b26-b740e28284f7",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-23T21:32:17Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-11-23T21:55:01Z",
+  "id": "c3aca26e-2505-41b8-8c9f-cb18c7f713db",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-23T21:55:01Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-23T21:57:01Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "acce34b3-ae22-4236-8726-ec72b9a45168",
+  "type": "activity"
+ }
+]

@@ -1,0 +1,22 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T13:40:00Z",
+  "details": {},
+  "id": "92f6711c-60a3-4f9b-8995-1a1cf1342c62",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T13:43:30Z",
+  "details": {},
+  "id": "6831f249-2f1c-4a6f-8a47-74aa2b97c217",
+  "type": "activity"
+ }
+]

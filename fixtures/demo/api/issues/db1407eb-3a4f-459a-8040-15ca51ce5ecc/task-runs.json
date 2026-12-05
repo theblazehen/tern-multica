@@ -1,0 +1,40 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-03T13:43:30Z",
+  "created_at": "2026-12-03T13:40:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T13:40:30Z",
+  "error": null,
+  "id": "1a4b297a-aae6-4df8-8abe-69ae511efd0b",
+  "issue_id": "db1407eb-3a4f-459a-8040-15ca51ce5ecc",
+  "issue_identifier": "NW-269",
+  "issue_title": "Triage: Login button does nothing on Firefox 133",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T13:40:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Login button does nothing on Firefox 133",
+  "usage": [
+   {
+    "cache_read_tokens": 126000,
+    "cache_write_tokens": 15300,
+    "input_tokens": 120,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 2700,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

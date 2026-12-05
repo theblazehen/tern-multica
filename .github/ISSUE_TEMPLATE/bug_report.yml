@@ -1,0 +1,66 @@
+name: Bug report
+description: Something in tern-multica is broken or looks wrong.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please never paste a token (`mul_…`, `mat_…`),
+        and redact anything private (server URL, workspace name, issue titles) from output and screenshots.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what you saw instead.
+      placeholder: |
+        1. Opened the board view in a companion-width pane
+        2. Pressed `p` on NW-42
+        3. Expected the ticket to be pinned; instead …
+    validations:
+      required: true
+  - type: textarea
+    id: doctor
+    attributes:
+      label: "`tern-multica doctor` output"
+      description: |
+        Run `tern-multica doctor` in the same environment and paste the output. It reports the token
+        kind, never the token itself; still, redact your server URL and workspace if they are private.
+      render: text
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Output of `tern-multica --version`.
+      placeholder: tern-multica 0.1.0
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Layout mode
+      description: Which layout were you in? (The mode follows the pane width unless you pass `--mode`.)
+      options:
+        - compact (< 70 columns)
+        - companion (70-129 columns)
+        - management (>= 130 columns)
+        - plain (--plain or outside Tern)
+        - not sure
+    validations:
+      required: false
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: OS and architecture, Tern version, and the Multica server (hosted api.multica.ai or self-hosted, with its version if you know it).
+      placeholder: macOS arm64, Tern <version>, api.multica.ai
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or logs
+      description: Optional. Screenshots help a lot for layout problems; please blur private data.
+    validations:
+      required: false

@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-06T11:11:05Z",
+  "details": {},
+  "id": "fe7630a0-1686-4140-873b-8b888ec1febf",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-10-06T11:12:05Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "ca6e7ae2-8a64-4b0b-8ccf-7fa1d0fcfd8d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-15T00:35:23Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "e101fd4f-8759-4574-8e5e-7c34a43f2f8e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-23T13:59:41Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "6bdd2346-0f0e-4a55-8b67-60ef9adcfcde",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-27T20:05:27Z",
+  "details": {},
+  "id": "623e4cc9-93b9-4c03-8138-66d2a8213541",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#143](https://github.com/northwind-demo/billing/pull/143).\n\n**Changes**\n- Clean up test customers in the sandbox account\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/billing/payments\t1.903s\n```",
+  "created_at": "2026-10-27T20:06:27Z",
+  "id": "69fdfba4-2e3c-41b6-8b48-21156fc256eb",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-27T20:06:27Z"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-10-27T20:39:51Z",
+  "id": "d8acda75-4c7b-463e-807d-c3e3792c2c39",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-27T20:39:51Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-27T20:41:51Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "86579f39-3d9e-4eb9-8118-ad795285587f",
+  "type": "activity"
+ }
+]

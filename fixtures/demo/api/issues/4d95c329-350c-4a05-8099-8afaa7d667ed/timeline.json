@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-18T22:52:18Z",
+  "details": {},
+  "id": "bea3a9d0-1b22-4434-8e89-a7dc265ec5ba",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-21T12:05:15Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "52dc2a46-139e-43ef-8b45-168925fc6b3a",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Is this still needed after the redesign?",
+  "created_at": "2026-11-23T20:36:15Z",
+  "id": "19d9768a-fb13-4e76-8081-0546838ea70e",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-23T20:36:15Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-25T07:54:40Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "f05a8ecb-c67a-4810-8567-fb64fbc4aa3a",
+  "type": "activity"
+ }
+]

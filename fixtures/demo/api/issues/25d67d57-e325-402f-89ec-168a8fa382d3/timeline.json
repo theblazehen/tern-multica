@@ -1,0 +1,126 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-27T05:23:29Z",
+  "details": {},
+  "id": "f5fd66d9-deec-4fec-86c4-d8d4f9b68353",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-27T05:24:29Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "d2c8d047-0ee6-461b-8405-ec538603fb3d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-03T12:25:55Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "0d1eb263-f4c6-4eab-89ce-02fc6d846a82",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-10T19:28:21Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "9f16190a-9773-40c0-8f9d-a1d73ab83291",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T08:14:40Z",
+  "details": {},
+  "id": "4b504252-8913-41a5-8eee-16f1136e5dd9",
+  "type": "activity"
+ },
+ {
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: task timed out after 45m0s. Retrying with a narrower change.",
+  "created_at": "2026-11-14T08:15:40Z",
+  "id": "0b64fa37-b474-4472-853c-0135519524e6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T08:15:40Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T10:49:00Z",
+  "details": {},
+  "id": "fc69203a-aa9c-4109-852e-ab2568532956",
+  "type": "activity"
+ },
+ {
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#485](https://github.com/northwind-demo/web/pull/485).\n\n**Changes**\n- Convert remaining PNG illustrations to SVG\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-11-14T10:50:00Z",
+  "id": "a67425c5-30de-4108-814f-f4bc66c3760c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T10:50:00Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-11-14T10:57:34Z",
+  "id": "5ee530b9-d31b-4482-8a6a-6f192fd5939e",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T10:57:34Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T10:59:34Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "8b047cc9-ab6d-46ab-83f9-557c4fe7883d",
+  "type": "activity"
+ }
+]

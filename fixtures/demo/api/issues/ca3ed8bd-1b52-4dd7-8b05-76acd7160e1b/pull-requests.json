@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 254,
+   "author_login": "northwind-bot",
+   "branch": "nw-228-style-guide-for-docs-contributors",
+   "changed_files": 1,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": null,
+   "deletions": 23,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/docs/pull/100",
+   "id": "0dc91fa1-85a6-4559-8195-3974179656ff",
+   "link_source": "branch",
+   "merged_at": null,
+   "number": 100,
+   "pr_created_at": "2026-11-30T05:25:59Z",
+   "pr_updated_at": "2026-11-30T05:25:59Z",
+   "provider": "github",
+   "repo_name": "docs",
+   "repo_owner": "northwind-demo",
+   "state": "open",
+   "title": "Style guide for docs contributors",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

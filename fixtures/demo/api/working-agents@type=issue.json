@@ -1,0 +1,22 @@
+[
+ {
+  "avatar_url": "emoji:🧭",
+  "id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "issue_ids": [
+   "9dba163d-f31d-4869-87c3-7ffddcf3077e",
+   "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+   "3fd8a487-c2ca-429a-8531-fb325425eccd"
+  ],
+  "name": "Atlas",
+  "running_task_count": 3
+ },
+ {
+  "avatar_url": "emoji:🎨",
+  "id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "issue_ids": [
+   "232fb30f-5d83-47f2-8579-eac7230887e0"
+  ],
+  "name": "Pixel",
+  "running_task_count": 1
+ }
+]

@@ -1,0 +1,20 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "PR is up, but the lint check fails on an unrelated file (`legacy/carousel.js`). Fix it here or separately?",
+  "created_at": "2026-12-02T12:00:00Z",
+  "id": "3d746dc4-7c9e-4e02-85e3-cbcbb9777d0c",
+  "issue_id": "65d6aac1-caef-4060-8360-f701b2d7916c",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "cf57cb2c-dcf2-4d28-83d9-f5e9971220be",
+  "type": "comment",
+  "updated_at": "2026-12-02T12:00:00Z"
+ }
+]

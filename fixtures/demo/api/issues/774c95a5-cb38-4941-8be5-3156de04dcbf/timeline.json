@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-05T05:33:29Z",
+  "details": {},
+  "id": "ed857a08-558a-4fdf-86d5-e9ef3afd2593",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-05T05:34:29Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "a6830a95-7682-420e-8764-c63e3de3a0e7",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-10-16T02:10:24Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "ecb79718-67e6-46ea-8a48-40b2bb329d9e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-10-26T22:47:18Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "dfe888c2-75ed-41b5-8de9-9edbe4ed3a82",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-01T08:53:37Z",
+  "details": {},
+  "id": "f23cfc09-5aa5-408f-8228-b38e7278590e",
+  "type": "activity"
+ },
+ {
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#480](https://github.com/northwind-demo/web/pull/480).\n\n**Changes**\n- Replace the carousel with a static grid\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-11-01T08:54:37Z",
+  "id": "34a6a9ed-bd1f-435d-8cb6-471c2089dc56",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-01T08:54:37Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-11-01T09:03:46Z",
+  "id": "f5ecd788-02e1-4065-89f0-ab0094103c95",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-01T09:03:46Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-01T09:05:46Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "c373741e-b0de-4da3-820e-0212ebcd1d06",
+  "type": "activity"
+ }
+]

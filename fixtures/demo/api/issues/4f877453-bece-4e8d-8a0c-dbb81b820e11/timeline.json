@@ -1,0 +1,74 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-11T15:00:00Z",
+  "details": {},
+  "id": "c4652d6c-9837-4a58-8330-27c8d09b0eb5",
+  "type": "activity"
+ },
+ {
+  "action": "due_date_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-11T15:30:00Z",
+  "details": {
+   "to": "2026-12-04"
+  },
+  "id": "ccfe99de-7b90-4958-8988-b59498c6cc02",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-22T12:00:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "43370b49-a9e6-40a7-8e2a-c72f984dddc9",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T08:57:00Z",
+  "details": {},
+  "id": "5de23c43-f3ce-491d-87c8-a1905092e9c7",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-12-03T09:00:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "feeb9613-2b11-44fb-8686-43fcfc58ed87",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "PR is up. One open question: should finished steps collapse, or stay visible with a check mark?",
+  "created_at": "2026-12-03T09:00:00Z",
+  "id": "badf646b-be6d-45ca-81a9-f4db94e216ab",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-03T09:00:00Z"
+ }
+]

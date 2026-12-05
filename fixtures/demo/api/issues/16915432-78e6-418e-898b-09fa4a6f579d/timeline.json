@@ -1,0 +1,126 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-30T06:36:05Z",
+  "details": {},
+  "id": "a377f57f-0370-45c2-8730-c5407aeb070c",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-30T06:37:05Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "ae0142a1-1aa0-4346-81d0-235404a0c398",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-18T11:55:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "24c50781-da6d-4518-8bec-447cf4393d24",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-05T17:13:55Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "8b98b485-9b0d-4740-814f-938d9ab8825a",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T04:36:44Z",
+  "details": {},
+  "id": "216127bd-7868-4cbc-87a3-ba990c952ac6",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: tests failed: 2 failing in the affected package. Retrying with a narrower change.",
+  "created_at": "2026-11-14T04:37:44Z",
+  "id": "e5351ac4-3700-430f-8c2b-12b037d089e3",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T04:37:44Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T19:40:00Z",
+  "details": {},
+  "id": "7185067d-4e98-4f78-8435-5d1bb3c4c625",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#91](https://github.com/northwind-demo/docs/pull/91).\n\n**Changes**\n- Broken link checker in CI\n- Added a regression test\n\n**Checks**\n```\nChecked 214 links in 63 files.\n```",
+  "created_at": "2026-11-14T19:41:00Z",
+  "id": "f0f3b6ae-eb77-446c-8482-bc9daa4710be",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T19:41:00Z"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-11-14T19:51:22Z",
+  "id": "bc6b5b34-9ec9-40ac-82f0-7fcbdd2b6ed9",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-14T19:51:22Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T19:53:22Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "c3b02106-9555-48d4-8c56-813f7e3db57d",
+  "type": "activity"
+ }
+]

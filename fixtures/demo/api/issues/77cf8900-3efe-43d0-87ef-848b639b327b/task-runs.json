@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-25T16:54:38Z",
+  "created_at": "2026-11-25T16:43:01Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-25T16:43:01Z",
+  "error": null,
+  "id": "5b07c43f-1713-43e9-8619-65d4dfee3c63",
+  "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+  "issue_identifier": "NW-223",
+  "issue_title": "Security whitepaper",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #99 and moved NW-223 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-25T16:43:01Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Security whitepaper",
+  "usage": [
+   {
+    "cache_read_tokens": 462000,
+    "cache_write_tokens": 56100,
+    "input_tokens": 440,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 9900,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

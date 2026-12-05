@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "author_type": "member",
+  "content": "Can reproduce on staging with the steps above.",
+  "created_at": "2026-10-13T03:15:21Z",
+  "id": "e0c729c1-0ae1-46df-87ff-491ffeaac55b",
+  "issue_id": "233ef6e9-e0a2-4eac-8b69-edb11a84dcb1",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-13T03:15:21Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#141](https://github.com/northwind-demo/billing/pull/141).\n\n**Changes**\n- Billing settings page times out for large workspaces\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/billing/payments\t1.903s\n```",
+  "created_at": "2026-10-24T07:30:16Z",
+  "id": "fa4589dc-82fa-4e7c-8356-38452cba55f8",
+  "issue_id": "233ef6e9-e0a2-4eac-8b69-edb11a84dcb1",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "762339ea-a558-4714-89ce-dceaf4d14a9d",
+  "type": "comment",
+  "updated_at": "2026-10-24T07:30:16Z"
+ }
+]

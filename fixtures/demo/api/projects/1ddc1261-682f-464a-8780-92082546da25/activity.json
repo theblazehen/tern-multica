@@ -1,0 +1,549 @@
+{
+ "entries": [
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T13:46:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "4aaddab8-9fd7-40d6-8e56-a04df1038bdb",
+   "issue_id": "9dba163d-f31d-4869-87c3-7ffddcf3077e",
+   "issue_identifier": "NW-254",
+   "issue_status": "in_progress",
+   "issue_title": "Checkout: retry failed card payments with exponential backoff"
+  },
+  {
+   "action": "task_failed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T13:25:00Z",
+   "details": {},
+   "id": "14098a25-c4f3-4f15-8224-790b1f2557ca",
+   "issue_id": "731390b1-f0a2-4af6-8276-9900458d0ad6",
+   "issue_identifier": "NW-265",
+   "issue_status": "in_progress",
+   "issue_title": "Nightly export of invoices to the data warehouse"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T13:10:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "4f024be8-2e55-4a32-8fb7-890a07bd8caa",
+   "issue_id": "731390b1-f0a2-4af6-8276-9900458d0ad6",
+   "issue_identifier": "NW-265",
+   "issue_status": "in_progress",
+   "issue_title": "Nightly export of invoices to the data warehouse"
+  },
+  {
+   "action": "created",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T06:26:49Z",
+   "details": {},
+   "id": "0ecb2ace-44f1-4f2c-8403-c97afd5d8a52",
+   "issue_id": "b1fe1eb0-6404-4c4c-89c9-2f02c78c221d",
+   "issue_identifier": "NW-267",
+   "issue_status": "backlog",
+   "issue_title": "Move pricing to a config table"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-12-02T18:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "c4afd988-17d6-47dc-8e56-48fccab1c681",
+   "issue_id": "731390b1-f0a2-4af6-8276-9900458d0ad6",
+   "issue_identifier": "NW-265",
+   "issue_status": "in_progress",
+   "issue_title": "Nightly export of invoices to the data warehouse"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-12-02T18:00:00Z",
+   "details": {},
+   "id": "a8f447da-3149-41e6-8a11-c141c2182525",
+   "issue_id": "731390b1-f0a2-4af6-8276-9900458d0ad6",
+   "issue_identifier": "NW-265",
+   "issue_status": "in_progress",
+   "issue_title": "Nightly export of invoices to the data warehouse"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-12-01T01:05:49Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "c0929f70-aeab-4a92-85cf-b692d222220a",
+   "issue_id": "5c2f3d0b-38dc-4372-8d79-b052b6504076",
+   "issue_identifier": "NW-239",
+   "issue_status": "todo",
+   "issue_title": "Alert when webhook processing lags"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "e66f73e3-eba2-448f-8149-83c36809849f",
+   "issue_id": "9dba163d-f31d-4869-87c3-7ffddcf3077e",
+   "issue_identifier": "NW-254",
+   "issue_status": "in_progress",
+   "issue_title": "Checkout: retry failed card payments with exponential backoff"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "7f029690-bde1-4163-85d4-bd3040ece965",
+   "issue_id": "a3dde550-4d47-4f7b-8ba6-d2139710c1b0",
+   "issue_identifier": "NW-231",
+   "issue_status": "in_progress",
+   "issue_title": "Customer interviews: billing settings"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:00:00Z",
+   "details": {},
+   "id": "cbd4f87f-253f-48f1-8b14-327bccd24e76",
+   "issue_id": "9dba163d-f31d-4869-87c3-7ffddcf3077e",
+   "issue_identifier": "NW-254",
+   "issue_status": "in_progress",
+   "issue_title": "Checkout: retry failed card payments with exponential backoff"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-30T12:27:23Z",
+   "details": {},
+   "id": "2a574f6e-5d06-4689-8cdd-bf908bc27b9c",
+   "issue_id": "48cf4fc6-dba9-4873-8c58-c9c2a18ecab7",
+   "issue_identifier": "NW-253",
+   "issue_status": "todo",
+   "issue_title": "Credit balance and refunds"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-30T08:02:12Z",
+   "details": {},
+   "id": "7a83f727-f1cd-44fe-8598-9346ff5eb170",
+   "issue_id": "285d6bb2-081e-4f60-8c8f-c74754fd33ab",
+   "issue_identifier": "NW-251",
+   "issue_status": "backlog",
+   "issue_title": "Proration is off by one day on plan upgrades"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-30T06:32:21Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "4bcad021-32b3-48da-8543-2b9e2f9bd9c3",
+   "issue_id": "dd47410d-786f-498f-853c-ef52f7689a90",
+   "issue_identifier": "NW-247",
+   "issue_status": "in_review",
+   "issue_title": "Monthly revenue report for finance"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-30T06:03:55Z",
+   "details": {},
+   "id": "ee7cf97d-3db0-48f1-8628-ab6f930e451f",
+   "issue_id": "dd47410d-786f-498f-853c-ef52f7689a90",
+   "issue_identifier": "NW-247",
+   "issue_status": "in_review",
+   "issue_title": "Monthly revenue report for finance"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-30T01:37:54Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "aa4fa05d-a622-4799-8d13-2f75e89292d8",
+   "issue_id": "dd47410d-786f-498f-853c-ef52f7689a90",
+   "issue_identifier": "NW-247",
+   "issue_status": "in_review",
+   "issue_title": "Monthly revenue report for finance"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T20:44:28Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "19102dbb-8c7c-4f28-8e72-ea89be94b318",
+   "issue_id": "dd47410d-786f-498f-853c-ef52f7689a90",
+   "issue_identifier": "NW-247",
+   "issue_status": "in_review",
+   "issue_title": "Monthly revenue report for finance"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T20:43:28Z",
+   "details": {},
+   "id": "d3e4d975-a5b9-48ef-8a72-e22af1c5d20f",
+   "issue_id": "dd47410d-786f-498f-853c-ef52f7689a90",
+   "issue_identifier": "NW-247",
+   "issue_status": "in_review",
+   "issue_title": "Monthly revenue report for finance"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "3d846d87-ac14-47a4-8907-4789f4874d0b",
+   "issue_id": "753dce60-c770-4811-818c-2232a7a2025f",
+   "issue_identifier": "NW-216",
+   "issue_status": "in_progress",
+   "issue_title": "Tokenise cards with the new payment provider SDK"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-29T01:28:13Z",
+   "details": {},
+   "id": "7be96bda-28ea-44bd-886c-dbfdb070e1c4",
+   "issue_id": "11439e43-ae90-4c2d-82d4-c59b922748d9",
+   "issue_identifier": "NW-242",
+   "issue_status": "backlog",
+   "issue_title": "Show upcoming invoice preview before changing plans"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-29T01:25:47Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "dc08c073-753c-4edb-84d9-6065504e8d06",
+   "issue_id": "2287fbc0-8315-40a3-8a86-051f7df1b74b",
+   "issue_identifier": "NW-190",
+   "issue_status": "done",
+   "issue_title": "Pay by bank transfer in the EU"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-28T14:54:29Z",
+   "details": {},
+   "id": "51c773db-875e-4195-8b1c-be1a6ac25395",
+   "issue_id": "5c2f3d0b-38dc-4372-8d79-b052b6504076",
+   "issue_identifier": "NW-239",
+   "issue_status": "todo",
+   "issue_title": "Alert when webhook processing lags"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-28T03:09:08Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "74017242-54bb-4cec-8b24-9581cfe7cb77",
+   "issue_id": "ab184b4b-4e3d-4403-8a35-354af93ee39c",
+   "issue_identifier": "NW-234",
+   "issue_status": "in_progress",
+   "issue_title": "Retry policy for failed charges"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-28T02:35:53Z",
+   "details": {},
+   "id": "a05dc24b-f8b2-4485-88d9-3e44e4b94d08",
+   "issue_id": "ab184b4b-4e3d-4403-8a35-354af93ee39c",
+   "issue_identifier": "NW-234",
+   "issue_status": "in_progress",
+   "issue_title": "Retry policy for failed charges"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-27T15:41:24Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "f1ec7341-7b4f-40c2-8cae-4a4c6ca6f592",
+   "issue_id": "8d20a8f8-ccf9-4078-8419-44cbc96cfd45",
+   "issue_identifier": "NW-229",
+   "issue_status": "in_progress",
+   "issue_title": "Failed payment banner stays after a successful retry"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-27T14:30:00Z",
+   "details": {
+    "to": "2026-12-11"
+   },
+   "id": "dba4163a-036c-466a-8bfe-d233c24eff16",
+   "issue_id": "a3dde550-4d47-4f7b-8ba6-d2139710c1b0",
+   "issue_identifier": "NW-231",
+   "issue_status": "in_progress",
+   "issue_title": "Customer interviews: billing settings"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-27T14:00:00Z",
+   "details": {},
+   "id": "22aa15e9-420b-4726-80ee-a11cbf610d57",
+   "issue_id": "a3dde550-4d47-4f7b-8ba6-d2139710c1b0",
+   "issue_identifier": "NW-231",
+   "issue_status": "in_progress",
+   "issue_title": "Customer interviews: billing settings"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-27T10:42:45Z",
+   "details": {},
+   "id": "2b9fdc15-71a9-4fd5-8da2-1575abbd82f5",
+   "issue_id": "8d20a8f8-ccf9-4078-8419-44cbc96cfd45",
+   "issue_identifier": "NW-229",
+   "issue_status": "in_progress",
+   "issue_title": "Failed payment banner stays after a successful retry"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-26T06:38:50Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "aaae3b1e-b4b5-4b29-8226-d6902e6ac4ff",
+   "issue_id": "bf4c02c4-ca47-4161-8928-abdd790be68f",
+   "issue_identifier": "NW-212",
+   "issue_status": "todo",
+   "issue_title": "Billing admin role"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T05:18:13Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "661f6210-14c9-4475-83db-9613a05d6c64",
+   "issue_id": "2fada050-0d57-4ad4-86d4-fa297a3645a1",
+   "issue_identifier": "NW-203",
+   "issue_status": "done",
+   "issue_title": "Currency symbol missing on the plan picker"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T04:28:36Z",
+   "details": {},
+   "id": "f855c3a7-bfc6-4d64-83a9-b17e777da757",
+   "issue_id": "2fada050-0d57-4ad4-86d4-fa297a3645a1",
+   "issue_identifier": "NW-203",
+   "issue_status": "done",
+   "issue_title": "Currency symbol missing on the plan picker"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-25T17:15:40Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "f9b5ebc5-a007-4781-8497-ab60bb6e60e3",
+   "issue_id": "2287fbc0-8315-40a3-8a86-051f7df1b74b",
+   "issue_identifier": "NW-190",
+   "issue_status": "done",
+   "issue_title": "Pay by bank transfer in the EU"
+  },
+  {
+   "action": "task_failed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T09:25:16Z",
+   "details": {},
+   "id": "800c1003-62d7-4974-867a-fbfc2c981013",
+   "issue_id": "2fada050-0d57-4ad4-86d4-fa297a3645a1",
+   "issue_identifier": "NW-203",
+   "issue_status": "done",
+   "issue_title": "Currency symbol missing on the plan picker"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-24T21:13:10Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "24aa74ba-f900-41fc-875a-286ac70d6c7d",
+   "issue_id": "2fada050-0d57-4ad4-86d4-fa297a3645a1",
+   "issue_identifier": "NW-203",
+   "issue_status": "done",
+   "issue_title": "Currency symbol missing on the plan picker"
+  },
+  {
+   "action": "due_date_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-24T14:30:00Z",
+   "details": {
+    "to": "2026-12-09"
+   },
+   "id": "cce8b2c7-8e4f-4303-8f83-6afdc8f8114b",
+   "issue_id": "753dce60-c770-4811-818c-2232a7a2025f",
+   "issue_identifier": "NW-216",
+   "issue_status": "in_progress",
+   "issue_title": "Tokenise cards with the new payment provider SDK"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-24T14:00:00Z",
+   "details": {},
+   "id": "c85f3ffd-d6d8-4aeb-83fe-b7a15a070cf5",
+   "issue_id": "753dce60-c770-4811-818c-2232a7a2025f",
+   "issue_identifier": "NW-216",
+   "issue_status": "in_progress",
+   "issue_title": "Tokenise cards with the new payment provider SDK"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-22T16:12:22Z",
+   "details": {
+    "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "to_type": "member"
+   },
+   "id": "22a87d9a-1a80-4865-8bc0-4a9d0bb5b21a",
+   "issue_id": "bf4c02c4-ca47-4161-8928-abdd790be68f",
+   "issue_identifier": "NW-212",
+   "issue_status": "todo",
+   "issue_title": "Billing admin role"
+  },
+  {
+   "action": "created",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-22T16:11:22Z",
+   "details": {},
+   "id": "808d38c9-33fd-4e5e-86b0-a7b1bca89876",
+   "issue_id": "bf4c02c4-ca47-4161-8928-abdd790be68f",
+   "issue_identifier": "NW-212",
+   "issue_status": "todo",
+   "issue_title": "Billing admin role"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-22T05:03:03Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "bb972041-41d7-4fd2-884f-0020b7c717d0",
+   "issue_id": "2fada050-0d57-4ad4-86d4-fa297a3645a1",
+   "issue_identifier": "NW-203",
+   "issue_status": "done",
+   "issue_title": "Currency symbol missing on the plan picker"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-21T05:34:22Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "2e8d78a0-feb6-4758-8496-3e76dc0d4f48",
+   "issue_id": "fa09032e-4adc-4e7b-8fff-33a8f8acd65c",
+   "issue_identifier": "NW-132",
+   "issue_status": "done",
+   "issue_title": "Backfill missing invoice numbers"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-21T04:54:34Z",
+   "details": {},
+   "id": "9ae9c6e0-28a9-426f-8ca9-254048814975",
+   "issue_id": "fa09032e-4adc-4e7b-8fff-33a8f8acd65c",
+   "issue_identifier": "NW-132",
+   "issue_status": "done",
+   "issue_title": "Backfill missing invoice numbers"
+  }
+ ],
+ "next_cursor": null
+}

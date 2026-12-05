@@ -1,0 +1,40 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-10-19T08:12:10Z",
+  "created_at": "2026-10-19T08:00:10Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-19T08:00:10Z",
+  "error": null,
+  "id": "c1119bbe-95a0-4b0e-8229-e11819c2500e",
+  "issue_id": "a22434ba-937a-43e0-86b8-73acb2748cd8",
+  "issue_identifier": "NW-102",
+  "issue_title": "Weekly changelog draft (2026-10-19)",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Drafted the changelog; Maya approved it."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-19T08:00:10Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Weekly changelog draft (2026-10-19)",
+  "usage": [
+   {
+    "cache_read_tokens": 504000,
+    "cache_write_tokens": 61200,
+    "input_tokens": 480,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 10800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

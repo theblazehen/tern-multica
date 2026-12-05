@@ -1,0 +1,70 @@
+{
+ "autopilot": {
+  "assignee_id": "257e4271-0878-42fe-87ea-e73a46a5d0f9",
+  "assignee_type": "squad",
+  "can_manage_access": true,
+  "can_write": true,
+  "created_at": "2026-10-11T06:00:00Z",
+  "created_by_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "created_by_type": "member",
+  "description": "Draft the changelog from last week's merged pull requests, grouped by area, and ask Maya to approve it.",
+  "execution_mode": "create_issue",
+  "id": "8cc91c7f-5f1b-44ac-8bb0-f6868efa01ed",
+  "issue_title_template": "Weekly changelog draft ({{date}})",
+  "last_run_at": "2026-11-30T08:00:00Z",
+  "pause_reason": null,
+  "project_id": "6d65258b-e97d-4f0e-8898-995bab07d7bd",
+  "status": "paused",
+  "subscribers": [
+   {
+    "created_at": "2026-10-11T06:00:00Z",
+    "user_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "user_type": "member"
+   }
+  ],
+  "title": "Weekly changelog draft",
+  "updated_at": "2026-11-30T08:30:00Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ "collaborators": [],
+ "triggers": [
+  {
+   "autopilot_id": "8cc91c7f-5f1b-44ac-8bb0-f6868efa01ed",
+   "created_at": "2026-10-11T06:00:00Z",
+   "cron_expression": "0 9 * * 1",
+   "enabled": true,
+   "has_signing_secret": false,
+   "id": "669e529d-0062-4de8-8dcf-0ea9ea4dabc8",
+   "kind": "schedule",
+   "label": null,
+   "last_fired_at": "2026-11-30T08:00:00Z",
+   "next_run_at": null,
+   "provider": null,
+   "signing_secret_hint": null,
+   "timezone": "Europe/Berlin",
+   "updated_at": "2026-10-11T06:00:00Z",
+   "webhook_path": null,
+   "webhook_token": null,
+   "webhook_url": null
+  },
+  {
+   "autopilot_id": "8cc91c7f-5f1b-44ac-8bb0-f6868efa01ed",
+   "created_at": "2026-10-11T06:00:00Z",
+   "cron_expression": null,
+   "enabled": true,
+   "has_signing_secret": false,
+   "id": "5332d0f7-2721-4091-89c0-75a732643a5b",
+   "kind": "api",
+   "label": "Release script",
+   "last_fired_at": "2026-11-16T08:00:00Z",
+   "next_run_at": null,
+   "provider": null,
+   "signing_secret_hint": null,
+   "timezone": null,
+   "updated_at": "2026-10-11T06:00:00Z",
+   "webhook_path": null,
+   "webhook_token": null,
+   "webhook_url": null
+  }
+ ]
+}

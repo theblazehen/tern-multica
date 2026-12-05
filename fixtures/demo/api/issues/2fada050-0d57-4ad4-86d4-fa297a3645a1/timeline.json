@@ -1,0 +1,140 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T12:52:57Z",
+  "details": {},
+  "id": "45c435f8-451a-4898-86d9-ecbf441826c6",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-19T12:53:57Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "47016e2f-8436-4799-8169-b43025248f4e",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Same thing on my phone. Bumping priority.",
+  "created_at": "2026-11-20T01:38:47Z",
+  "id": "2eaaba65-2113-4b8d-8646-96011b8606ab",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-20T01:38:47Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-22T05:03:03Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "bb972041-41d7-4fd2-884f-0020b7c717d0",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-24T21:13:10Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "24aa74ba-f900-41fc-875a-286ac70d6c7d",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-25T09:25:16Z",
+  "details": {},
+  "id": "800c1003-62d7-4974-867a-fbfc2c981013",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: task timed out after 45m0s. Retrying with a narrower change.",
+  "created_at": "2026-11-25T09:26:16Z",
+  "id": "61a4ba4f-c80f-46ab-8e5e-84494b49a7ee",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-25T09:26:16Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-26T04:28:36Z",
+  "details": {},
+  "id": "f855c3a7-bfc6-4d64-83a9-b17e777da757",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#147](https://github.com/northwind-demo/billing/pull/147).\n\n**Changes**\n- Currency symbol missing on the plan picker\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/billing/payments\t1.903s\n```",
+  "created_at": "2026-11-26T04:29:36Z",
+  "id": "08fcc561-c215-4c0c-8b34-511fe43dbfb5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-26T04:29:36Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-11-26T05:16:13Z",
+  "id": "fdd3f461-622e-4751-836b-acd47cd08fbe",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-26T05:16:13Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-26T05:18:13Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "661f6210-14c9-4475-83db-9613a05d6c64",
+  "type": "activity"
+ }
+]

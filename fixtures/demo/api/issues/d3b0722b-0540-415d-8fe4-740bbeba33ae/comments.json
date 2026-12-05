@@ -1,0 +1,53 @@
+[
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Can we ship this without the settings toggle first?",
+  "created_at": "2026-09-23T07:29:11Z",
+  "id": "ec9ff906-dc25-4835-89a2-45b00a8451ca",
+  "issue_id": "d3b0722b-0540-415d-8fe4-740bbeba33ae",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-23T07:29:11Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Good question. Let's decide in standup.",
+  "created_at": "2026-09-23T08:21:05Z",
+  "id": "9eb8df96-fb2e-4411-89bd-d102f86a32d4",
+  "issue_id": "d3b0722b-0540-415d-8fe4-740bbeba33ae",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-23T08:21:05Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "author_type": "member",
+  "content": "Merged after review. Nothing else to follow up here.",
+  "created_at": "2026-10-14T23:16:04Z",
+  "id": "4dd94dc2-a6fe-412a-8b30-87f4e760e61d",
+  "issue_id": "d3b0722b-0540-415d-8fe4-740bbeba33ae",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-14T23:16:04Z"
+ }
+]

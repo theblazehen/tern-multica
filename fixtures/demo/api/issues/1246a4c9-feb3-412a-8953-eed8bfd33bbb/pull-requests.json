@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 307,
+   "author_login": "northwind-bot",
+   "branch": "nw-46-screenshots-refresh-for-the-new-ui",
+   "changed_files": 9,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-06T20:53:49Z",
+   "deletions": 43,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/docs/pull/90",
+   "id": "d14841fe-8e9d-4921-8071-b41ab6624ff9",
+   "link_source": "branch",
+   "merged_at": "2026-11-06T20:53:49Z",
+   "number": 90,
+   "pr_created_at": "2026-11-06T16:44:00Z",
+   "pr_updated_at": "2026-11-06T20:53:49Z",
+   "provider": "github",
+   "repo_name": "docs",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Screenshots refresh for the new UI",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

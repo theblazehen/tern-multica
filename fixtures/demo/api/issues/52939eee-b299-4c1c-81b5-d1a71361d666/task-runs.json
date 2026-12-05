@@ -1,0 +1,40 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "precise": true,
+   "source": "autopilot"
+  },
+  "completed_at": "2026-12-01T15:52:38Z",
+  "created_at": "2026-12-01T15:48:30Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-01T15:48:30Z",
+  "error": null,
+  "id": "5bf95c36-0e6e-43b2-8634-b58bac84782c",
+  "issue_id": "52939eee-b299-4c1c-81b5-d1a71361d666",
+  "issue_identifier": "NW-260",
+  "issue_title": "Triage: Issue links in emails point to the old domain",
+  "kind": "autopilot",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Labelled, prioritised and assigned. No duplicate found."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-01T15:48:30Z",
+  "status": "completed",
+  "trigger_summary": "Autopilot run: Triage: Issue links in emails point to the old domain",
+  "usage": [
+   {
+    "cache_read_tokens": 168000,
+    "cache_write_tokens": 20400,
+    "input_tokens": 160,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 3600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

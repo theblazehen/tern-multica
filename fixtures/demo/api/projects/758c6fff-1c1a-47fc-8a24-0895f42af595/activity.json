@@ -1,0 +1,557 @@
+{
+ "entries": [
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T13:28:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "2a1e0328-6365-4253-8e98-a29cbc2661c6",
+   "issue_id": "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+   "issue_identifier": "NW-268",
+   "issue_status": "in_progress",
+   "issue_title": "Fix crash when opening a deep link while logged out"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-12-03T09:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "7b666c37-fd83-4da6-8043-b2e3e7a517e0",
+   "issue_id": "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+   "issue_identifier": "NW-268",
+   "issue_status": "in_progress",
+   "issue_title": "Fix crash when opening a deep link while logged out"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-12-03T09:00:00Z",
+   "details": {},
+   "id": "797abb07-1a99-45e3-8be4-8cbcba0a5945",
+   "issue_id": "7b1131af-08ae-4b6d-89f7-a9efcf033eb3",
+   "issue_identifier": "NW-268",
+   "issue_status": "in_progress",
+   "issue_title": "Fix crash when opening a deep link while logged out"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T07:00:00Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "d642ae46-9e3a-4ce4-8a57-4428a1c32484",
+   "issue_id": "c87438d7-0242-4dd6-80a3-0f4cbe2e7bca",
+   "issue_identifier": "NW-255",
+   "issue_status": "todo",
+   "issue_title": "Bump the Android target SDK to 35"
+  },
+  {
+   "action": "task_failed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-12-03T07:00:00Z",
+   "details": {},
+   "id": "c2fedbe0-0a9b-4c1e-8a19-77ac2220e730",
+   "issue_id": "c87438d7-0242-4dd6-80a3-0f4cbe2e7bca",
+   "issue_identifier": "NW-255",
+   "issue_status": "todo",
+   "issue_title": "Bump the Android target SDK to 35"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-12-01T14:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "blocked"
+   },
+   "id": "bdb2e81b-c3ce-472a-80ae-d84655775a60",
+   "issue_id": "1c57008b-c4b5-4833-8b30-0a56038e1beb",
+   "issue_identifier": "NW-222",
+   "issue_status": "blocked",
+   "issue_title": "Apple Pay in the iOS checkout"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "f8462df6-b92d-45e3-88ca-2eab0694b1fa",
+   "issue_id": "c87438d7-0242-4dd6-80a3-0f4cbe2e7bca",
+   "issue_identifier": "NW-255",
+   "issue_status": "todo",
+   "issue_title": "Bump the Android target SDK to 35"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-30T14:00:00Z",
+   "details": {},
+   "id": "1c9dc681-128e-479d-8d2f-9eb105eb86ed",
+   "issue_id": "c87438d7-0242-4dd6-80a3-0f4cbe2e7bca",
+   "issue_identifier": "NW-255",
+   "issue_status": "todo",
+   "issue_title": "Bump the Android target SDK to 35"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-30T06:35:15Z",
+   "details": {},
+   "id": "c973425b-f024-40cd-889e-1f5a701f88f2",
+   "issue_id": "488e0cdb-7bee-456f-86e5-b9b564ee0445",
+   "issue_identifier": "NW-249",
+   "issue_status": "backlog",
+   "issue_title": "Draft comments are lost when the app is backgrounded"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:01:00Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "52451030-d279-4b63-8c5e-ad1699ea80df",
+   "issue_id": "cc56b93d-44cc-4863-87bc-62d9572c1dfe",
+   "issue_identifier": "NW-245",
+   "issue_status": "backlog",
+   "issue_title": "Port the share sheet to the new design system"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-29T14:00:00Z",
+   "details": {},
+   "id": "acfb3f75-d48e-4777-849a-90a2329199f1",
+   "issue_id": "cc56b93d-44cc-4863-87bc-62d9572c1dfe",
+   "issue_identifier": "NW-245",
+   "issue_status": "backlog",
+   "issue_title": "Port the share sheet to the new design system"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-28T14:00:00Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "4e99b3db-41cb-4c81-8a65-e0e22a835ee3",
+   "issue_id": "1c57008b-c4b5-4833-8b30-0a56038e1beb",
+   "issue_identifier": "NW-222",
+   "issue_status": "blocked",
+   "issue_title": "Apple Pay in the iOS checkout"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-27T23:28:05Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "2055d746-6d4e-46e2-8ee3-75d7afbe595e",
+   "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+   "issue_identifier": "NW-217",
+   "issue_status": "done",
+   "issue_title": "Swipe to archive triggers on vertical scroll"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-27T23:15:34Z",
+   "details": {},
+   "id": "e0bb0fcb-6183-42de-8945-b2f4eeb5e212",
+   "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+   "issue_identifier": "NW-217",
+   "issue_status": "done",
+   "issue_title": "Swipe to archive triggers on vertical scroll"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T22:42:43Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "ffaeab12-2e05-4683-8101-4a628e3750bf",
+   "issue_id": "ff0d6c69-fc56-43fa-88fa-5f7f9153b3b8",
+   "issue_identifier": "NW-219",
+   "issue_status": "in_review",
+   "issue_title": "Use system fonts on Android"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-27T20:40:52Z",
+   "details": {},
+   "id": "39c67c4a-156c-4794-8eb4-f8011ea03110",
+   "issue_id": "e5eb1da0-d22e-489e-8ca1-6775b81ed313",
+   "issue_identifier": "NW-233",
+   "issue_status": "backlog",
+   "issue_title": "Remove the legacy navigation stack"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-27T08:01:07Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "2a3d9f12-344f-4dc7-8b5a-6f036cdc7ef0",
+   "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+   "issue_identifier": "NW-217",
+   "issue_status": "done",
+   "issue_title": "Swipe to archive triggers on vertical scroll"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-27T07:55:52Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "aca09f9d-7535-432c-85f9-5ba8de88dbf4",
+   "issue_id": "5b6da90b-1f8a-4d1d-8f2c-03fb67870b7c",
+   "issue_identifier": "NW-211",
+   "issue_status": "todo",
+   "issue_title": "VoiceOver reads the priority icon as an image"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-26T22:08:21Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "3153282e-9604-459b-89bb-eda6764eedb3",
+   "issue_id": "f1c2fbaf-0072-4374-8346-596c76ad1cd6",
+   "issue_identifier": "NW-227",
+   "issue_status": "todo",
+   "issue_title": "Document the deep link scheme"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-26T18:53:30Z",
+   "details": {},
+   "id": "316d5654-483d-4380-8d58-030e558c259f",
+   "issue_id": "f1c2fbaf-0072-4374-8346-596c76ad1cd6",
+   "issue_identifier": "NW-227",
+   "issue_status": "todo",
+   "issue_title": "Document the deep link scheme"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T15:18:44Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "82c885f6-b1f9-4d97-8ac3-c56203ed7284",
+   "issue_id": "9cf26221-e804-4bec-84ee-0d05cc017eab",
+   "issue_identifier": "NW-172",
+   "issue_status": "done",
+   "issue_title": "Calendar view for due dates"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T15:11:44Z",
+   "details": {},
+   "id": "3770acbf-d67b-492e-8667-c91b48110c06",
+   "issue_id": "9cf26221-e804-4bec-84ee-0d05cc017eab",
+   "issue_identifier": "NW-172",
+   "issue_status": "done",
+   "issue_title": "Calendar view for due dates"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-26T11:14:17Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "84e96ed8-a00d-4028-8126-dd2feddde0e8",
+   "issue_id": "ff0d6c69-fc56-43fa-88fa-5f7f9153b3b8",
+   "issue_identifier": "NW-219",
+   "issue_status": "in_review",
+   "issue_title": "Use system fonts on Android"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "actor_type": "member",
+   "created_at": "2026-11-26T01:29:50Z",
+   "details": {
+    "from": "backlog",
+    "to": "cancelled"
+   },
+   "id": "f66fe765-614f-492a-8dad-0b25cf1ad2b9",
+   "issue_id": "7dfbb0c8-e8e1-4b6f-8587-2c6ec6c1d20a",
+   "issue_identifier": "NW-157",
+   "issue_status": "cancelled",
+   "issue_title": "Haptics fire on every list update"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "actor_type": "agent",
+   "created_at": "2026-11-26T01:07:11Z",
+   "details": {
+    "from": "todo",
+    "to": "in_progress"
+   },
+   "id": "d33730ec-9187-4813-8c74-6274b255db5e",
+   "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+   "issue_identifier": "NW-217",
+   "issue_status": "done",
+   "issue_title": "Swipe to archive triggers on vertical scroll"
+  },
+  {
+   "action": "task_failed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-25T22:23:33Z",
+   "details": {},
+   "id": "c1acd77f-b61f-41bb-8787-e291d0ea5b0a",
+   "issue_id": "9cf26221-e804-4bec-84ee-0d05cc017eab",
+   "issue_identifier": "NW-172",
+   "issue_status": "done",
+   "issue_title": "Calendar view for due dates"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-25T21:19:20Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "91d14c77-ce6f-4196-8266-96bb3a57e9b8",
+   "issue_id": "db3fec15-198c-4b6f-8913-3a1b45db6485",
+   "issue_identifier": "NW-208",
+   "issue_status": "todo",
+   "issue_title": "Tablet layout with a split view"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-25T14:00:00Z",
+   "details": {},
+   "id": "e4b4c037-cccb-4b03-8bc5-334a39af9b47",
+   "issue_id": "1c57008b-c4b5-4833-8b30-0a56038e1beb",
+   "issue_identifier": "NW-222",
+   "issue_status": "blocked",
+   "issue_title": "Apple Pay in the iOS checkout"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-25T09:25:48Z",
+   "details": {
+    "from": "backlog",
+    "to": "todo"
+   },
+   "id": "cac07970-12b1-4ce0-8508-5dd18d1945e6",
+   "issue_id": "cf934793-d5b0-4b0d-8cd3-0efe4aace28b",
+   "issue_identifier": "NW-218",
+   "issue_status": "todo",
+   "issue_title": "Bundle size budget in CI"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-24T23:46:51Z",
+   "details": {
+    "to_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "to_type": "member"
+   },
+   "id": "0e5e60de-e5e4-48b8-87ac-6e48939f7ae5",
+   "issue_id": "ff0d6c69-fc56-43fa-88fa-5f7f9153b3b8",
+   "issue_identifier": "NW-219",
+   "issue_status": "in_review",
+   "issue_title": "Use system fonts on Android"
+  },
+  {
+   "action": "created",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-24T23:45:51Z",
+   "details": {},
+   "id": "9b5935f6-88d4-431d-80f2-da33a5ced3e0",
+   "issue_id": "ff0d6c69-fc56-43fa-88fa-5f7f9153b3b8",
+   "issue_identifier": "NW-219",
+   "issue_status": "in_review",
+   "issue_title": "Use system fonts on Android"
+  },
+  {
+   "action": "created",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-24T19:55:13Z",
+   "details": {},
+   "id": "a2a7d0de-9547-415c-8c94-62683b2c93d3",
+   "issue_id": "cf934793-d5b0-4b0d-8cd3-0efe4aace28b",
+   "issue_identifier": "NW-218",
+   "issue_status": "todo",
+   "issue_title": "Bundle size budget in CI"
+  },
+  {
+   "action": "assignee_changed",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-24T18:14:15Z",
+   "details": {
+    "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+    "to_type": "agent"
+   },
+   "id": "1e980200-1c8b-41f9-810d-1c4b303f0e28",
+   "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+   "issue_identifier": "NW-217",
+   "issue_status": "done",
+   "issue_title": "Swipe to archive triggers on vertical scroll"
+  },
+  {
+   "action": "created",
+   "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "actor_type": "member",
+   "created_at": "2026-11-24T18:13:15Z",
+   "details": {},
+   "id": "d39885a5-2ee2-405f-8471-2123d6176e39",
+   "issue_id": "76e5d85a-5824-4488-83c5-b8e9e9d1e377",
+   "issue_identifier": "NW-217",
+   "issue_status": "done",
+   "issue_title": "Swipe to archive triggers on vertical scroll"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "actor_type": "member",
+   "created_at": "2026-11-24T15:45:43Z",
+   "details": {
+    "from": "in_progress",
+    "to": "done"
+   },
+   "id": "00207051-1f23-4e7f-8520-1418dc184c17",
+   "issue_id": "248f75f4-abb2-47c1-8d31-aed4b7aff817",
+   "issue_identifier": "NW-181",
+   "issue_status": "done",
+   "issue_title": "App Store screenshots for the new release"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-24T14:00:00Z",
+   "details": {
+    "from": "in_progress",
+    "to": "in_review"
+   },
+   "id": "f288ae60-731b-4ee8-88c5-424a59d6173a",
+   "issue_id": "f932a5ec-745c-4ae2-8c45-1e4fdaf4d971",
+   "issue_identifier": "NW-204",
+   "issue_status": "in_review",
+   "issue_title": "Dark mode for the settings screens"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-24T13:56:00Z",
+   "details": {},
+   "id": "b4b45587-3d13-4041-814d-ca6cdb41485e",
+   "issue_id": "f932a5ec-745c-4ae2-8c45-1e4fdaf4d971",
+   "issue_identifier": "NW-204",
+   "issue_status": "in_review",
+   "issue_title": "Dark mode for the settings screens"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "actor_type": "member",
+   "created_at": "2026-11-24T00:02:28Z",
+   "details": {
+    "from": "backlog",
+    "to": "cancelled"
+   },
+   "id": "50b9a991-0b29-43e2-8039-84e68ac62b37",
+   "issue_id": "b90f3218-ad28-4699-89f7-3d5160d7a319",
+   "issue_identifier": "NW-126",
+   "issue_status": "cancelled",
+   "issue_title": "Upgrade React Native to the latest release"
+  },
+  {
+   "action": "status_changed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-23T21:57:01Z",
+   "details": {
+    "from": "in_review",
+    "to": "done"
+   },
+   "id": "acce34b3-ae22-4236-8726-ec72b9a45168",
+   "issue_id": "1f37d6cc-484d-4b73-84e2-63db9c97643f",
+   "issue_identifier": "NW-169",
+   "issue_status": "done",
+   "issue_title": "Pull to refresh spinner never stops offline"
+  },
+  {
+   "action": "task_completed",
+   "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "actor_type": "agent",
+   "created_at": "2026-11-23T21:31:17Z",
+   "details": {},
+   "id": "af4e2493-35cc-42b7-8f1b-969ecec7c91c",
+   "issue_id": "1f37d6cc-484d-4b73-84e2-63db9c97643f",
+   "issue_identifier": "NW-169",
+   "issue_status": "done",
+   "issue_title": "Pull to refresh spinner never stops offline"
+  }
+ ],
+ "next_cursor": null
+}

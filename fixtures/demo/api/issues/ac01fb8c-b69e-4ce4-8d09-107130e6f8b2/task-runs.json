@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "name": "Sam Okafor"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-15T23:48:04Z",
+  "created_at": "2026-11-15T23:15:31Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-15T23:15:31Z",
+  "error": null,
+  "id": "53fcb21a-a0e1-4b26-896d-2d4c67057d6f",
+  "issue_id": "ac01fb8c-b69e-4ce4-8d09-107130e6f8b2",
+  "issue_identifier": "NW-134",
+  "issue_title": "Regional data residency (EU)",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #871 and moved NW-134 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-15T23:15:31Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Regional data residency (EU)",
+  "usage": [
+   {
+    "cache_read_tokens": 1344000,
+    "cache_write_tokens": 163200,
+    "input_tokens": 1280,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 28800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

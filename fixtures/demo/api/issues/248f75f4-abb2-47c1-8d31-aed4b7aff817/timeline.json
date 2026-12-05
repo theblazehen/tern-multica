@@ -1,0 +1,51 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-10T06:00:41Z",
+  "details": {},
+  "id": "06c62bf2-8468-42e3-8ca6-cf2edcbbbb72",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-10T06:01:41Z",
+  "details": {
+   "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "to_type": "member"
+  },
+  "id": "907e80d9-5d68-4e34-8e1c-d21b4bce7f6d",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-16T00:18:42Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "3a5aac93-dbb0-414c-8652-893794cddd4b",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-24T15:45:43Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "00207051-1f23-4e7f-8520-1418dc184c17",
+  "type": "activity"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "attachments": [],
+  "author_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "author_type": "member",
+  "content": "Blocked until card tokenisation moves to the new SDK.",
+  "created_at": "2026-12-01T14:00:00Z",
+  "id": "84f9a02b-86f2-453e-8b63-3c8b293c3f1d",
+  "issue_id": "1c57008b-c4b5-4833-8b30-0a56038e1beb",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-01T14:00:00Z"
+ }
+]

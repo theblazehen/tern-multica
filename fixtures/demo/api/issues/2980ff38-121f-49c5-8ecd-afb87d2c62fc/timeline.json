@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-04T20:55:50Z",
+  "details": {},
+  "id": "8ebe4bed-c485-4f4e-8db3-677e4eef212b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-09-04T20:56:50Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "26f15909-4d46-4339-8d04-a7b36a213e71",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-02T02:45:58Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "174d9e9b-279f-49da-8a86-71bc40ed3fe9",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Done. The change is covered by a new test and the existing suite passes.",
+  "created_at": "2026-11-11T23:23:11Z",
+  "id": "9626e48e-5924-4b2d-8db2-f0300e9c3897",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-11T23:23:11Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-11T23:31:10Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "6300e077-a8dc-4c6c-8b27-ac7e248cb197",
+  "type": "activity"
+ }
+]

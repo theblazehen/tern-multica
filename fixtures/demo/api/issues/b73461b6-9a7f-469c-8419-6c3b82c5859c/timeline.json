@@ -1,0 +1,79 @@
+[
+ {
+  "action": "created",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-22T15:02:21Z",
+  "details": {},
+  "id": "a7854d16-d56b-42b0-8c9e-34d76c147906",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-09-22T15:03:21Z",
+  "details": {
+   "to_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "to_type": "member"
+  },
+  "id": "4971cd7c-1aa1-4ae1-8724-22d3f4c2fd70",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-08T02:03:10Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "509b322f-72af-49a3-8f0c-d5f162bbd56f",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-10-08T10:54:52Z",
+  "id": "8c2899a3-4064-4ea3-812c-afdd504b5df3",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-08T10:54:52Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Yes, I'll add it to this PR.",
+  "created_at": "2026-10-08T13:37:17Z",
+  "id": "b4ad4f38-9291-4541-87dc-c486e51f1435",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-08T13:37:17Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-31T06:34:23Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "3faaa586-ddb2-4df6-8d06-1bff2765de21",
+  "type": "activity"
+ }
+]

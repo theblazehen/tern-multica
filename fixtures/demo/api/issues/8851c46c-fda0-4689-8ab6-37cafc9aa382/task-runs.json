@@ -1,0 +1,169 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-12-03T11:58:00Z",
+  "created_at": "2026-12-03T11:34:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-12-03T11:34:00Z",
+  "error": null,
+  "id": "ee74d055-719f-442f-811f-cd5b7934babf",
+  "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+  "issue_identifier": "NW-42",
+  "issue_title": "Ship the v2 onboarding flow",
+  "kind": "comment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #512 with the flag wiring and the rollout config; moved NW-42 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-12-03T11:34:00Z",
+  "status": "completed",
+  "trigger_summary": "[@Atlas](mention://agent/5aec8d8e-7eab-47f2-813a-d00364fcdca4) all stage 2 PRs are merged, can you wrap this up for review?",
+  "usage": [
+   {
+    "cache_read_tokens": 1008000,
+    "cache_write_tokens": 122400,
+    "input_tokens": 960,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 21600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-24T15:11:00Z",
+  "created_at": "2026-11-24T14:40:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-24T14:40:00Z",
+  "error": null,
+  "id": "1d64644c-42a9-4c84-8da0-b0a9a7c14dfd",
+  "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+  "issue_identifier": "NW-42",
+  "issue_title": "Ship the v2 onboarding flow",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Fixed the checklist step count and rebased on main."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-24T14:40:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Ship the v2 onboarding flow",
+  "usage": [
+   {
+    "cache_read_tokens": 1302000,
+    "cache_write_tokens": 158100,
+    "input_tokens": 1240,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 27900,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 2,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-24T14:06:00Z",
+  "created_at": "2026-11-24T14:00:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-24T14:00:00Z",
+  "error": "tests failed: Checklist.test.tsx expected 5 steps, got 4",
+  "failure_reason": "agent_error",
+  "id": "c0ec0ad9-063e-415e-87a2-e9adecfc15b0",
+  "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+  "issue_identifier": "NW-42",
+  "issue_title": "Ship the v2 onboarding flow",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": null,
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-24T14:00:00Z",
+  "status": "failed",
+  "trigger_summary": "Assigned: Ship the v2 onboarding flow",
+  "usage": [
+   {
+    "cache_read_tokens": 252000,
+    "cache_write_tokens": 30600,
+    "input_tokens": 240,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 5400,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-03T14:22:00Z",
+  "created_at": "2026-11-03T14:00:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-03T14:00:00Z",
+  "error": null,
+  "id": "f4a41266-dc7c-4b99-83da-d36289b60a49",
+  "issue_id": "8851c46c-fda0-4689-8ab6-37cafc9aa382",
+  "issue_identifier": "NW-42",
+  "issue_title": "Ship the v2 onboarding flow",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Stage 1 is merged; opened the stage 2 sub-issues."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-03T14:00:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Ship the v2 onboarding flow",
+  "usage": [
+   {
+    "cache_read_tokens": 924000,
+    "cache_write_tokens": 112200,
+    "input_tokens": 880,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 19800,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

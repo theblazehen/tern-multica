@@ -1,0 +1,51 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-07T08:01:03Z",
+  "details": {},
+  "id": "8f54e201-6717-415c-81ce-c68983e677a7",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-07T08:02:03Z",
+  "details": {
+   "to_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+   "to_type": "member"
+  },
+  "id": "714eb9b9-ed5c-484a-833e-8d133945fe8e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-10T11:39:50Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "1cc6e707-abb4-4f2c-822d-5ec106e4d9cb",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-13T15:18:38Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "f4e3e2d1-a832-4823-8c56-48625081964d",
+  "type": "activity"
+ }
+]

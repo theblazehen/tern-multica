@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 153,
+   "author_login": "northwind-bot",
+   "branch": "nw-121-time-zone-shown-as-utc-in-due-dates-o",
+   "changed_files": 12,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-10T04:53:03Z",
+   "deletions": 70,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/mobile/pull/212",
+   "id": "a24e2bcf-c1e2-4fb2-8f31-29b2f50c75c5",
+   "link_source": "branch",
+   "merged_at": "2026-11-10T04:53:03Z",
+   "number": 212,
+   "pr_created_at": "2026-11-09T23:47:04Z",
+   "pr_updated_at": "2026-11-10T04:53:03Z",
+   "provider": "github",
+   "repo_name": "mobile",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Time zone shown as UTC in due dates on iOS",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

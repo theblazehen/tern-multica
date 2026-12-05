@@ -1,0 +1,17 @@
+{
+ "resources": [
+  {
+   "created_at": "2026-09-06T14:00:00Z",
+   "id": "49faebd5-be54-4f83-8fe4-4530ff8c5fe7",
+   "label": null,
+   "position": 0,
+   "project_id": "2423259a-3d4b-461f-8253-47880fa61881",
+   "resource_ref": {
+    "ref": "main",
+    "url": "https://github.com/northwind-demo/web"
+   },
+   "resource_type": "github_repo"
+  }
+ ],
+ "total": 1
+}

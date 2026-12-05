@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-21T07:55:34Z",
+  "details": {},
+  "id": "c17c087e-c554-4667-8db3-3ec534d996a9",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can reproduce on staging with the steps above.",
+  "created_at": "2026-09-22T02:38:42Z",
+  "id": "aff66ecb-a3d7-47fa-854b-62e561f9c2cd",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-09-22T02:38:42Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-09T14:31:57Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "61485923-e1b1-49c8-8fb0-22cb0942e70f",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-06T00:26:33Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "bdb47b39-39e1-49f8-8339-92690576c02f",
+  "type": "activity"
+ }
+]

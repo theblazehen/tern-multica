@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-25T14:00:00Z",
+  "details": {},
+  "id": "e4b4c037-cccb-4b03-8bc5-334a39af9b47",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-11-28T14:00:00Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "4e99b3db-41cb-4c81-8a65-e0e22a835ee3",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "created_at": "2026-12-01T14:00:00Z",
+  "details": {
+   "from": "in_progress",
+   "to": "blocked"
+  },
+  "id": "bdb2e81b-c3ce-472a-80ae-d84655775a60",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Blocked until card tokenisation moves to the new SDK.",
+  "created_at": "2026-12-01T14:00:00Z",
+  "id": "84f9a02b-86f2-453e-8b63-3c8b293c3f1d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-12-01T14:00:00Z"
+ }
+]

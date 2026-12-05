@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-19T01:04:59Z",
+  "created_at": "2026-10-19T00:48:12Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-19T00:48:12Z",
+  "error": null,
+  "id": "cfe8f717-6a08-45a3-8012-4a86c2f6902d",
+  "issue_id": "4f4788ac-2191-44be-8129-96633ee94cfd",
+  "issue_identifier": "NW-8",
+  "issue_title": "Cookie banner covers the Sign up button on small screens",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #471 and moved NW-8 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-19T00:48:12Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Cookie banner covers the Sign up button on small screens",
+  "usage": [
+   {
+    "cache_read_tokens": 672000,
+    "cache_write_tokens": 81600,
+    "input_tokens": 640,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 14400,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

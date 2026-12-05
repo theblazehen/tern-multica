@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-24T23:32:47Z",
+  "details": {},
+  "id": "ceb3d0bf-f4e4-4835-88c3-9cc09de329b2",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-10-24T23:33:47Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "301ee746-a3bc-45d1-83e6-9333e93d7f57",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-30T03:03:07Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "fed77aed-d073-4afa-8dfb-91cf92bb30fd",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-04T06:33:27Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "511c79a0-0e60-430c-871a-eddcc1070dee",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-06T19:59:32Z",
+  "details": {},
+  "id": "30668ad2-458a-4598-8622-181069cdf6ea",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#95](https://github.com/northwind-demo/docs/pull/95).\n\n**Changes**\n- FAQ for billing and plans\n- Added a regression test\n\n**Checks**\n```\nChecked 214 links in 63 files.\n```",
+  "created_at": "2026-11-06T20:00:32Z",
+  "id": "cacda9fb-e19e-4f45-84ab-7f15e6938f89",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-06T20:00:32Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-11-06T20:16:37Z",
+  "id": "ef1f7390-df77-4176-8893-bc73f807da68",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-06T20:16:37Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-06T20:18:37Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "33a7e72f-235a-4931-8848-219e84d91763",
+  "type": "activity"
+ }
+]

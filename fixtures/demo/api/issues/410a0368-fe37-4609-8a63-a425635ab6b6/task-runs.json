@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-12T13:54:00Z",
+  "created_at": "2026-10-12T13:20:00Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-12T13:20:00Z",
+  "error": null,
+  "id": "341b041e-4750-419f-8487-a7d3a877b253",
+  "issue_id": "410a0368-fe37-4609-8a63-a425635ab6b6",
+  "issue_identifier": "NW-21",
+  "issue_title": "Onboarding: welcome screen with workspace name prompt",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #474 and moved NW-21 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-12T13:20:00Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Onboarding: welcome screen with workspace name prompt",
+  "usage": [
+   {
+    "cache_read_tokens": 1428000,
+    "cache_write_tokens": 173400,
+    "input_tokens": 1360,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 30600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

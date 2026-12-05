@@ -1,0 +1,73 @@
+{
+ "total": 1,
+ "workflows": [
+  {
+   "created_at": "2026-08-05T14:00:00Z",
+   "description": "",
+   "id": "47f45f20-b1bf-4696-808e-4c81ba6bd49e",
+   "is_default": true,
+   "name": "Default",
+   "owner_id": null,
+   "project_ids": [
+    "2423259a-3d4b-461f-8253-47880fa61881",
+    "758c6fff-1c1a-47fc-8a24-0895f42af595",
+    "acace6ef-f03f-482d-8b90-b570e05513d9",
+    "1ddc1261-682f-464a-8780-92082546da25",
+    "6d65258b-e97d-4f0e-8898-995bab07d7bd"
+   ],
+   "steps": [
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "backlog"
+    },
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "todo"
+    },
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "in_progress"
+    },
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "in_review"
+    },
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "blocked"
+    },
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "done"
+    },
+    {
+     "handler": {
+      "type": "none"
+     },
+     "instructions": "",
+     "status_key": "cancelled"
+    }
+   ],
+   "updated_at": "2026-08-05T14:00:00Z",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

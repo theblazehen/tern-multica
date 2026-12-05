@@ -1,0 +1,39 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-14T16:34:43Z",
+  "details": {},
+  "id": "d9540ada-67f8-48f2-8ba1-bcaa87fea783",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-05T00:31:24Z",
+  "details": {
+   "from": "backlog",
+   "to": "cancelled"
+  },
+  "id": "20027352-0f47-4444-89d4-9ac571ccd843",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Do we need a migration for existing workspaces?",
+  "created_at": "2026-10-13T00:05:48Z",
+  "id": "b5391b65-b5e1-4fc2-8357-53061626b2d6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-13T00:05:48Z"
+ }
+]

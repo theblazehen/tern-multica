@@ -1,0 +1,52 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-24T09:33:13Z",
+  "details": {},
+  "id": "085f942b-ab13-466e-8352-89c38ac8f84e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-30T04:46:07Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "1f6f5579-6f03-4014-8853-b412c67106e2",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-08T21:35:27Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "277bcd61-a3eb-4b47-8049-f1ebdf3ec40b",
+  "type": "activity"
+ },
+ {
+  "actor_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "actor_name": "Sam Okafor",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks related to last week's dependency bump.",
+  "created_at": "2026-10-10T04:22:47Z",
+  "id": "a78ecfe8-81fd-46ab-8738-f70a4c961ca7",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-10T04:22:47Z"
+ }
+]

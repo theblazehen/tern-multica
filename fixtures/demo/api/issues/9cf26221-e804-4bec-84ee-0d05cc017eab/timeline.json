@@ -1,0 +1,126 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-07T05:12:36Z",
+  "details": {},
+  "id": "7ec7b591-2bb3-46c1-8346-ab8a0509f7ab",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-07T05:13:36Z",
+  "details": {
+   "to_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+   "to_type": "agent"
+  },
+  "id": "515684fc-7274-4476-8942-49c0ea3c1185",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-14T23:39:04Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "3e07711e-1259-4b8e-8f9c-1faa43221444",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-22T18:05:31Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "bfc176f7-e20e-40a4-8011-ff459ee3194f",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-25T22:23:33Z",
+  "details": {},
+  "id": "c1acd77f-b61f-41bb-8787-e291d0ea5b0a",
+  "type": "activity"
+ },
+ {
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: task timed out after 45m0s. Retrying with a narrower change.",
+  "created_at": "2026-11-25T22:24:33Z",
+  "id": "94a1a944-a284-4d4b-8be2-c925b2fb483c",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-25T22:24:33Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-26T15:11:44Z",
+  "details": {},
+  "id": "3770acbf-d67b-492e-8667-c91b48110c06",
+  "type": "activity"
+ },
+ {
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#216](https://github.com/northwind-demo/mobile/pull/216).\n\n**Changes**\n- Calendar view for due dates\n- Added a regression test\n\n**Checks**\n```\nPASS  src/links/deepLink.test.ts\n```",
+  "created_at": "2026-11-26T15:12:44Z",
+  "id": "73ae9773-e542-434f-8048-86b628221ecd",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-26T15:12:44Z"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Left two small comments on the PR; otherwise ready.",
+  "created_at": "2026-11-26T15:16:44Z",
+  "id": "3aa43c38-7d5f-43d5-8788-8efc28fc0d75",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-26T15:16:44Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "actor_name": "Pixel",
+  "actor_type": "agent",
+  "created_at": "2026-11-26T15:18:44Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "82c885f6-b1f9-4d97-8ac3-c56203ed7284",
+  "type": "activity"
+ }
+]

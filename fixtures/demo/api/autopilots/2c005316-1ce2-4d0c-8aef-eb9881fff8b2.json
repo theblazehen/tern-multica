@@ -1,0 +1,67 @@
+{
+ "autopilot": {
+  "assignee_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "assignee_type": "agent",
+  "can_manage_access": true,
+  "can_write": true,
+  "created_at": "2026-11-27T00:42:55Z",
+  "created_by_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "created_by_type": "member",
+  "description": "A new GitHub issue arrived (payload below). Check for duplicates in Northwind, label it, set a priority and assign an owner. Close it as a duplicate when one exists, and say which.",
+  "execution_mode": "create_issue",
+  "id": "2c005316-1ce2-4d0c-8aef-eb9881fff8b2",
+  "issue_title_template": "Triage new issues ({{date}})",
+  "last_run_at": "2026-12-03T13:39:55Z",
+  "pause_reason": null,
+  "project_id": null,
+  "status": "active",
+  "subscribers": [
+   {
+    "created_at": "2026-11-27T00:42:55Z",
+    "user_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "user_type": "member"
+   }
+  ],
+  "title": "Triage new issues",
+  "updated_at": "2026-12-03T13:39:55Z",
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ },
+ "collaborators": [],
+ "triggers": [
+  {
+   "autopilot_id": "2c005316-1ce2-4d0c-8aef-eb9881fff8b2",
+   "created_at": "2026-11-27T00:42:55Z",
+   "cron_expression": null,
+   "enabled": true,
+   "event_filters": [
+    {
+     "actions": [
+      "opened",
+      "reopened"
+     ],
+     "conditions": [
+      {
+       "op": "not_equals",
+       "path": "sender.login",
+       "value": "northwind-bot"
+      }
+     ],
+     "event": "issues"
+    }
+   ],
+   "has_signing_secret": true,
+   "id": "b61570ef-a485-41d8-83c5-70d5f6e3d2e3",
+   "kind": "webhook",
+   "label": "GitHub issues",
+   "last_fired_at": "2026-12-03T13:39:55Z",
+   "next_run_at": null,
+   "provider": "github",
+   "signing_secret_hint": "9f3c",
+   "timezone": null,
+   "updated_at": "2026-11-27T00:42:55Z",
+   "webhook_path": "/api/webhooks/autopilots/awt_0000000000000000demo0000000000000000",
+   "webhook_token": "awt_0000000000000000demo0000000000000000",
+   "webhook_url": "https://multica.example.com/api/webhooks/autopilots/awt_0000000000000000demo0000000000000000"
+  }
+ ]
+}

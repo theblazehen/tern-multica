@@ -1,0 +1,102 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-04T08:14:41Z",
+  "details": {},
+  "id": "cfd83b2f-0ded-4157-8b27-6df1e5b15a0f",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-04T08:15:41Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "fdba01cf-10e6-4138-830b-cae6e5b8e6ce",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-14T00:12:27Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "377f0ae5-3f70-47d7-88a2-456a3dd92249",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-23T16:10:13Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "1482d0c3-a4d4-4266-882e-b4bbede0faf7",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-28T11:47:49Z",
+  "details": {},
+  "id": "e5292046-dbe4-4adf-87bd-7fc193955c53",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#479](https://github.com/northwind-demo/web/pull/479).\n\n**Changes**\n- Document how to add a new landing page\n- Added a regression test\n\n**Checks**\n```\n✓ src/onboarding/steps.test.tsx (14 tests) 412ms\n```",
+  "created_at": "2026-10-28T11:48:49Z",
+  "id": "5d482df4-b974-4154-8b4c-83885e32f41d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-28T11:48:49Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-10-28T12:07:06Z",
+  "id": "f28ab21c-3057-4a9c-84be-33bd07887e39",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-28T12:07:06Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-10-28T12:09:06Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "e8580353-4d46-4877-8af0-d7c60da0ae61",
+  "type": "activity"
+ }
+]

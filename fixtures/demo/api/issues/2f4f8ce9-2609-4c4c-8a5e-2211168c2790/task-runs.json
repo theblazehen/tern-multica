@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+    "name": "Maya Chen"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-10T04:24:10Z",
+  "created_at": "2026-11-10T04:13:19Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-10T04:13:19Z",
+  "error": null,
+  "id": "5b64121f-398c-4b7c-822d-a25fc0d88772",
+  "issue_id": "2f4f8ce9-2609-4c4c-8a5e-2211168c2790",
+  "issue_identifier": "NW-121",
+  "issue_title": "Time zone shown as UTC in due dates on iOS",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #212 and moved NW-121 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-11-10T04:13:19Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Time zone shown as UTC in due dates on iOS",
+  "usage": [
+   {
+    "cache_read_tokens": 420000,
+    "cache_write_tokens": 51000,
+    "input_tokens": 400,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 9000,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

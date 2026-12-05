@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+    "name": "Priya Nair"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-29T09:06:42Z",
+  "created_at": "2026-10-29T08:57:28Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-29T08:57:28Z",
+  "error": null,
+  "id": "089373a2-7478-4004-8990-71c98562534b",
+  "issue_id": "db898033-b40f-4eea-8812-e0a00865d1f0",
+  "issue_identifier": "NW-64",
+  "issue_title": "Guide: assigning issues to agents",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #93 and moved NW-64 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-29T08:57:28Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Guide: assigning issues to agents",
+  "usage": [
+   {
+    "cache_read_tokens": 378000,
+    "cache_write_tokens": 45900,
+    "input_tokens": 360,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 8100,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

@@ -1,0 +1,51 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-12T08:35:13Z",
+  "details": {},
+  "id": "2757896c-a8b9-4464-821b-0989812dfa38",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-19T00:55:27Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "87247359-fc3e-4289-875e-932b41d6e85c",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-25T17:15:40Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "f9b5ebc5-a007-4781-8497-ab60bb6e60e3",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-11-29T01:25:47Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "dc08c073-753c-4edb-84d9-6065504e8d06",
+  "type": "activity"
+ }
+]

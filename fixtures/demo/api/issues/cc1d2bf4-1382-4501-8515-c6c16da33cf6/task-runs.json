@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+    "name": "Tomas Berg"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-10-13T13:46:55Z",
+  "created_at": "2026-10-13T13:22:50Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-10-13T13:22:50Z",
+  "error": null,
+  "id": "8c9b5f5e-e033-4d35-8347-942d5cbe2068",
+  "issue_id": "cc1d2bf4-1382-4501-8515-c6c16da33cf6",
+  "issue_identifier": "NW-15",
+  "issue_title": "Cache workspace settings in Redis",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #864 and moved NW-15 to In Review."
+  },
+  "runtime_id": "93c62586-28d8-487d-8dd7-f3b1a0f5059c",
+  "started_at": "2026-10-13T13:22:50Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Cache workspace settings in Redis",
+  "usage": [
+   {
+    "cache_read_tokens": 1008000,
+    "cache_write_tokens": 122400,
+    "input_tokens": 960,
+    "model": "anthropic/claude-sonnet-4-5",
+    "output_tokens": 21600,
+    "provider": "claude"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

@@ -1,0 +1,19 @@
+[
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Customer confirmed the fix works for them.",
+  "created_at": "2026-10-21T00:12:45Z",
+  "id": "abeaa0dd-d4ec-4a3a-8d20-8a47ffce4651",
+  "issue_id": "64a8bee7-7435-40a2-89ff-3c12ac866dfd",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-21T00:12:45Z"
+ }
+]

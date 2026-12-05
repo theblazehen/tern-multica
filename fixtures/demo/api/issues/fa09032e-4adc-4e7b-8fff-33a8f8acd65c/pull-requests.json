@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 242,
+   "author_login": "northwind-bot",
+   "branch": "nw-132-backfill-missing-invoice-numbers",
+   "changed_files": 4,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-21T05:34:22Z",
+   "deletions": 17,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/billing/pull/145",
+   "id": "064891b6-fc24-4142-80bf-6bc70325ffa8",
+   "link_source": "branch",
+   "merged_at": "2026-11-21T05:34:22Z",
+   "number": 145,
+   "pr_created_at": "2026-11-21T02:30:55Z",
+   "pr_updated_at": "2026-11-21T05:34:22Z",
+   "provider": "github",
+   "repo_name": "billing",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Backfill missing invoice numbers",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

@@ -1,0 +1,65 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-15T00:51:18Z",
+  "details": {},
+  "id": "0b8af006-f365-4bad-8618-05dbcce02186",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-21T14:48:20Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "bca6e95c-ec7c-4942-86c6-254ff1897e64",
+  "type": "activity"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Can reproduce on staging with the steps above.",
+  "created_at": "2026-10-25T16:03:20Z",
+  "id": "78a3b430-7ec1-4f57-86f7-d0c1c9ff12a5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-25T16:03:20Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-28T04:45:21Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "703c8707-5fe9-4ea9-818d-9fa498e4082b",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-31T11:43:52Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "9e6f212c-c601-457d-8664-586447a7c774",
+  "type": "activity"
+ }
+]

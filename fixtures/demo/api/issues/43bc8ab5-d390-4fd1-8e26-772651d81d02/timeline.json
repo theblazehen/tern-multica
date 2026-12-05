@@ -1,0 +1,51 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-15T19:07:17Z",
+  "details": {},
+  "id": "21fa4e44-bb88-4027-83ae-3bd6643e368b",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-09-15T19:08:17Z",
+  "details": {
+   "to_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+   "to_type": "member"
+  },
+  "id": "179e04e3-4060-4dfd-88ef-360d706921d1",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-28T07:48:06Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "b8a0583c-8405-4300-87a3-917f63ccb119",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-10-17T02:49:19Z",
+  "details": {
+   "from": "in_progress",
+   "to": "done"
+  },
+  "id": "1c6b6753-e172-44b0-8583-629cfd83d71b",
+  "type": "activity"
+ }
+]

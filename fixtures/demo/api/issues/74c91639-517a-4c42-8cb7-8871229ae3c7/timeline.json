@@ -1,0 +1,25 @@
+[
+ {
+  "action": "created",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-30T11:47:43Z",
+  "details": {},
+  "id": "0ffd9e00-ec6c-4a69-8223-1cf0dfcc7814",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-31T09:00:38Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "199ad323-1cf8-4513-83fc-b8a09ffb20d8",
+  "type": "activity"
+ }
+]

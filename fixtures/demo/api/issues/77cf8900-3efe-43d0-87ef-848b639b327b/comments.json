@@ -1,0 +1,20 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#99](https://github.com/northwind-demo/docs/pull/99).\n\n**Changes**\n- Security whitepaper\n- Added a regression test\n\n**Checks**\n```\nChecked 214 links in 63 files.\n```",
+  "created_at": "2026-11-25T16:55:38Z",
+  "id": "3fa51ab2-b53c-4611-8577-96a806dde696",
+  "issue_id": "77cf8900-3efe-43d0-87ef-848b639b327b",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "5b07c43f-1713-43e9-8619-65d4dfee3c63",
+  "type": "comment",
+  "updated_at": "2026-11-25T16:55:38Z"
+ }
+]

@@ -1,0 +1,44 @@
+[
+ {
+  "agent_id": "535f4ac9-8389-4001-8cc6-85a57089a6dd",
+  "attempt": 1,
+  "attribution": {
+   "initiator": {
+    "id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+    "name": "Sam Okafor"
+   },
+   "precise": true,
+   "source": "direct_human"
+  },
+  "completed_at": "2026-11-23T21:31:17Z",
+  "created_at": "2026-11-23T21:25:15Z",
+  "delivered_comment_ids": [],
+  "dispatched_at": "2026-11-23T21:25:15Z",
+  "error": null,
+  "id": "bc509ff3-80a8-44e1-8b78-9526054ec896",
+  "issue_id": "1f37d6cc-484d-4b73-84e2-63db9c97643f",
+  "issue_identifier": "NW-169",
+  "issue_title": "Pull to refresh spinner never stops offline",
+  "kind": "assignment",
+  "max_attempts": 2,
+  "priority": 0,
+  "result": {
+   "output": "Opened #215 and moved NW-169 to In Review."
+  },
+  "runtime_id": "520ea5f8-8d52-495c-8c1c-a0ce7db9dbb2",
+  "started_at": "2026-11-23T21:25:15Z",
+  "status": "completed",
+  "trigger_summary": "Assigned: Pull to refresh spinner never stops offline",
+  "usage": [
+   {
+    "cache_read_tokens": 252000,
+    "cache_write_tokens": 30600,
+    "input_tokens": 240,
+    "model": "openai/gpt-5-codex",
+    "output_tokens": 5400,
+    "provider": "codex"
+   }
+  ],
+  "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+ }
+]

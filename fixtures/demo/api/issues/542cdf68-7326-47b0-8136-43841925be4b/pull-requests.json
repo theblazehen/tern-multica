@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 324,
+   "author_login": "northwind-bot",
+   "branch": "nw-153-inbox-swipe-actions-are-configurable",
+   "changed_files": 14,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-19T15:47:08Z",
+   "deletions": 22,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/mobile/pull/214",
+   "id": "355f13bf-5e71-4b26-8c8d-234e6490f866",
+   "link_source": "branch",
+   "merged_at": "2026-11-19T15:47:08Z",
+   "number": 214,
+   "pr_created_at": "2026-11-19T14:12:07Z",
+   "pr_updated_at": "2026-11-19T15:47:08Z",
+   "provider": "github",
+   "repo_name": "mobile",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Inbox swipe actions are configurable",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-24T18:13:15Z",
+  "details": {},
+  "id": "d39885a5-2ee2-405f-8471-2123d6176e39",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-24T18:14:15Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "1e980200-1c8b-41f9-810d-1c4b303f0e28",
+  "type": "activity"
+ },
+ {
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks related to last week's dependency bump.",
+  "created_at": "2026-11-25T20:34:49Z",
+  "id": "a9561747-459d-4ab6-8e0e-e7f198118fb6",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-25T20:34:49Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-26T01:07:11Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "d33730ec-9187-4813-8c74-6274b255db5e",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-27T08:01:07Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "2a3d9f12-344f-4dc7-8b5a-6f036cdc7ef0",
+  "type": "activity"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-27T23:15:34Z",
+  "details": {},
+  "id": "e0bb0fcb-6183-42de-8945-b2f4eeb5e212",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#218](https://github.com/northwind-demo/mobile/pull/218).\n\n**Changes**\n- Swipe to archive triggers on vertical scroll\n- Added a regression test\n\n**Checks**\n```\nPASS  src/links/deepLink.test.ts\n```",
+  "created_at": "2026-11-27T23:16:34Z",
+  "id": "ad38f911-261b-4ac0-80c0-bdc14612b584",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-27T23:16:34Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Looks good to me. Merging after CI.",
+  "created_at": "2026-11-27T23:26:05Z",
+  "id": "07dbe516-a0d8-42de-82ba-5f57d5357c27",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-27T23:26:05Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-27T23:28:05Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "2055d746-6d4e-46e2-8ee3-75d7afbe595e",
+  "type": "activity"
+ }
+]

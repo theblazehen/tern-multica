@@ -1,0 +1,37 @@
+[
+ {
+  "action": "created",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-23T14:00:00Z",
+  "details": {},
+  "id": "5af19e9e-aebd-41dd-8b6e-8a2cf044de7d",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-23T14:01:00Z",
+  "details": {
+   "to_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+   "to_type": "member"
+  },
+  "id": "e4aa444f-6903-4354-8eb0-3a43ee181859",
+  "type": "activity"
+ },
+ {
+  "action": "due_date_changed",
+  "actor_id": "73518083-4ebf-4745-8d9a-1d8ee4efa888",
+  "actor_name": "Priya Nair",
+  "actor_type": "member",
+  "created_at": "2026-11-23T14:30:00Z",
+  "details": {
+   "to": "2026-12-20"
+  },
+  "id": "90e9aa34-8179-45ff-88b7-78695623591a",
+  "type": "activity"
+ }
+]

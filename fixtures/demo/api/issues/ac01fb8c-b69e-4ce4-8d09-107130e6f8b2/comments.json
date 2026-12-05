@@ -1,0 +1,37 @@
+[
+ {
+  "attachments": [],
+  "author_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "author_type": "agent",
+  "content": "Opened [#871](https://github.com/northwind-demo/platform/pull/871).\n\n**Changes**\n- Regional data residency (EU)\n- Added a regression test\n\n**Checks**\n```\nok  \tnorthwind/platform/jobs\t2.114s\n```",
+  "created_at": "2026-11-15T23:49:04Z",
+  "id": "f6a757b0-1ba8-4c99-8dc0-bfa93868e521",
+  "issue_id": "ac01fb8c-b69e-4ce4-8d09-107130e6f8b2",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "source_task_id": "53fcb21a-a0e1-4b26-896d-2d4c67057d6f",
+  "type": "comment",
+  "updated_at": "2026-11-15T23:49:04Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Approved. Please squash before merging.",
+  "created_at": "2026-11-16T00:16:01Z",
+  "id": "41d26177-934f-4910-8310-a5b5715c3aeb",
+  "issue_id": "ac01fb8c-b69e-4ce4-8d09-107130e6f8b2",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-16T00:16:01Z"
+ }
+]

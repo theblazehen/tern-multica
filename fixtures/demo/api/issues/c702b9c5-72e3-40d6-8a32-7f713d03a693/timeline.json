@@ -1,0 +1,78 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-17T12:57:52Z",
+  "details": {},
+  "id": "7bd0b9f1-1ce2-490a-80cc-0dac1c50ef17",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-09-17T12:58:52Z",
+  "details": {
+   "to_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+   "to_type": "member"
+  },
+  "id": "5299dc74-0271-4e23-801c-c25fb21d481a",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-04T13:01:20Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "6941b4fe-789f-47da-8a4e-122bdb5bd471",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-21T13:04:48Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "bc9cdaf3-1446-47d0-8a0c-175e3d5f2c5c",
+  "type": "activity"
+ },
+ {
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Fixed and verified on staging. Closing.",
+  "created_at": "2026-10-30T00:57:02Z",
+  "id": "3475a29e-00a0-4753-8b42-c4544d11640e",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-10-30T00:57:02Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "actor_name": "Maya Chen",
+  "actor_type": "member",
+  "created_at": "2026-10-30T01:06:32Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "1969a6bd-1354-487d-82e2-a4686da6466f",
+  "type": "activity"
+ }
+]

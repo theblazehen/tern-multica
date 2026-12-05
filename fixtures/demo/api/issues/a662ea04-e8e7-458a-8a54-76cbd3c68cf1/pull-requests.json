@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 170,
+   "author_login": "tomas",
+   "branch": "nw-82-update-the-on-call-rotation-for-decem",
+   "changed_files": 8,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-06T00:57:17Z",
+   "deletions": 43,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/ops/pull/30",
+   "id": "8a194ea7-2de5-4c70-8f1a-84432c0ddc62",
+   "link_source": "branch",
+   "merged_at": "2026-11-06T00:57:17Z",
+   "number": 30,
+   "pr_created_at": "2026-11-06T00:05:40Z",
+   "pr_updated_at": "2026-11-06T00:57:17Z",
+   "provider": "github",
+   "repo_name": "ops",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Update the on-call rotation for December",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 319,
+   "author_login": "northwind-bot",
+   "branch": "nw-243-pricing-page-annual-and-monthly-toggl",
+   "changed_files": 11,
+   "checks_conclusion": "failed",
+   "checks_failed": 1,
+   "checks_passed": 4,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": null,
+   "deletions": 70,
+   "failed_check_names": [
+    "lint"
+   ],
+   "html_url": "https://github.com/northwind-demo/web/pull/491",
+   "id": "5615d613-d6b9-4f16-8cbe-eb9ab2443702",
+   "link_source": "branch",
+   "merged_at": null,
+   "number": 491,
+   "pr_created_at": "2026-12-02T11:54:00Z",
+   "pr_updated_at": "2026-12-02T11:54:00Z",
+   "provider": "github",
+   "repo_name": "web",
+   "repo_owner": "northwind-demo",
+   "state": "open",
+   "title": "Pricing page: annual and monthly toggle",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}

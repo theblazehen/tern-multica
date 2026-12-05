@@ -1,0 +1,126 @@
+[
+ {
+  "action": "created",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-03T05:15:33Z",
+  "details": {},
+  "id": "ae77e75b-6b3c-43c4-8c5f-8d26ece0a620",
+  "type": "activity"
+ },
+ {
+  "action": "assignee_changed",
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "created_at": "2026-11-03T05:16:33Z",
+  "details": {
+   "to_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+   "to_type": "agent"
+  },
+  "id": "d931762d-ffe4-46c8-8e0b-8f65d5aeef89",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-09T19:04:11Z",
+  "details": {
+   "from": "todo",
+   "to": "in_progress"
+  },
+  "id": "878c4438-1f79-4c98-88c3-9f60c01c9242",
+  "type": "activity"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-16T08:52:49Z",
+  "details": {
+   "from": "in_progress",
+   "to": "in_review"
+  },
+  "id": "1a3a3cd2-ec79-43fd-8190-d7aacfafeb52",
+  "type": "activity"
+ },
+ {
+  "action": "task_failed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-19T06:13:55Z",
+  "details": {},
+  "id": "c64a8b67-44cd-420c-84ef-dba6892cbe6a",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "The run failed: tests failed: 2 failing in the affected package. Retrying with a narrower change.",
+  "created_at": "2026-11-19T06:14:55Z",
+  "id": "a3c42fff-73e9-4d57-8eba-d2f7ec9a1726",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-19T06:14:55Z"
+ },
+ {
+  "action": "task_completed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-19T15:08:39Z",
+  "details": {},
+  "id": "ae351530-b5dd-452d-885c-d732561832e6",
+  "type": "activity"
+ },
+ {
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "comment_type": "comment",
+  "content": "Opened [#214](https://github.com/northwind-demo/mobile/pull/214).\n\n**Changes**\n- Inbox swipe actions are configurable\n- Added a regression test\n\n**Checks**\n```\nPASS  src/links/deepLink.test.ts\n```",
+  "created_at": "2026-11-19T15:09:39Z",
+  "id": "1f0b95b3-3c3f-4bb2-8c42-4694fa4bcc9d",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-19T15:09:39Z"
+ },
+ {
+  "actor_id": "3a3ac6b7-e1e2-472d-8cdc-f6b7b535a13e",
+  "actor_name": "Tomas Berg",
+  "actor_type": "member",
+  "comment_type": "comment",
+  "content": "Nice, much simpler than the old version.",
+  "created_at": "2026-11-19T15:45:08Z",
+  "id": "20204a05-00c9-4220-886b-e26c998a8cb5",
+  "parent_id": null,
+  "resolved_at": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-19T15:45:08Z"
+ },
+ {
+  "action": "status_changed",
+  "actor_id": "5aec8d8e-7eab-47f2-813a-d00364fcdca4",
+  "actor_name": "Atlas",
+  "actor_type": "agent",
+  "created_at": "2026-11-19T15:47:08Z",
+  "details": {
+   "from": "in_review",
+   "to": "done"
+  },
+  "id": "32ae97d4-5d0a-4095-84b3-0cdbcca0b094",
+  "type": "activity"
+ }
+]

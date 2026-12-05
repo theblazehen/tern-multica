@@ -1,0 +1,36 @@
+[
+ {
+  "attachments": [],
+  "author_id": "c0116656-705d-4996-86d2-1bf3a9cfe949",
+  "author_type": "member",
+  "content": "Is this still needed after the redesign?",
+  "created_at": "2026-11-17T15:56:52Z",
+  "id": "4efb349c-056d-4a6d-8851-e1484b4a964b",
+  "issue_id": "32b7eeeb-7d39-43d3-8b04-67b0c16b0dba",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-17T15:56:52Z"
+ },
+ {
+  "attachments": [],
+  "author_id": "e5f92470-8e6c-4eb9-8b8f-57d887dea220",
+  "author_type": "member",
+  "content": "Good question. Let's decide in standup.",
+  "created_at": "2026-11-17T18:46:24Z",
+  "id": "0bf367a9-f414-4fd7-8f45-d2098fed2303",
+  "issue_id": "32b7eeeb-7d39-43d3-8b04-67b0c16b0dba",
+  "parent_id": null,
+  "reactions": [],
+  "resolved_at": null,
+  "resolved_by_id": null,
+  "resolved_by_type": null,
+  "revision": 1,
+  "type": "comment",
+  "updated_at": "2026-11-17T18:46:24Z"
+ }
+]

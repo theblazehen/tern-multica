@@ -1,0 +1,39 @@
+{
+ "auto_complete": {
+  "issue_disabled": false,
+  "pull_request_ids": [],
+  "state": "none",
+  "target_status": "done",
+  "workspace_enabled": true
+ },
+ "pull_requests": [
+  {
+   "additions": 332,
+   "author_login": "northwind-bot",
+   "branch": "nw-137-memory-leak-in-the-realtime-gateway",
+   "changed_files": 4,
+   "checks_conclusion": "passed",
+   "checks_failed": 0,
+   "checks_passed": 5,
+   "checks_pending": 0,
+   "checks_running": 0,
+   "checks_total": 5,
+   "closed_at": "2026-11-25T05:16:24Z",
+   "deletions": 104,
+   "failed_check_names": [],
+   "html_url": "https://github.com/northwind-demo/platform/pull/873",
+   "id": "abb1f956-e0d6-44b7-853f-102f14522d3a",
+   "link_source": "branch",
+   "merged_at": "2026-11-25T05:16:24Z",
+   "number": 873,
+   "pr_created_at": "2026-11-25T00:28:40Z",
+   "pr_updated_at": "2026-11-25T05:16:24Z",
+   "provider": "github",
+   "repo_name": "platform",
+   "repo_owner": "northwind-demo",
+   "state": "merged",
+   "title": "Memory leak in the realtime gateway",
+   "workspace_id": "a7bb7c49-d6ca-4ac9-8731-70fe328e28ab"
+  }
+ ]
+}
