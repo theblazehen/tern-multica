@@ -4,7 +4,7 @@ go 1.26.0
 
 require (
 	github.com/coder/websocket v1.8.15
-	github.com/stencil-hq/tern-sdk/go/tern v0.2.1-0.20261202112303-ee7f1fd6c7f5
+	github.com/stencil-hq/tern-sdk/go/tern v0.2.1
 	golang.org/x/term v0.48.0
 )
 
